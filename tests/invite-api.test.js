@@ -1,0 +1,6 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';
+import handler from '../api/invite.js';
+function response(){return {headers:{},setHeader(k,v){this.headers[k]=v},status(s){this.code=s;return this},send(v){this.body=v;return this},end(){return this}}}
+test('invalid path never calls backend',async()=>{let r=response();await handler({method:'GET',query:{code:'bad'}},r);assert.equal(r.code,404)});
+test('backend failure never becomes a valid invitation',async()=>{process.env.HOOPCUT_INVITE_PUBLIC_KEY='fixture';const before=global.fetch;global.fetch=async()=>{throw Error('timeout')};try{let r=response();await handler({method:'GET',query:{code:'ABCDEF123456'}},r);assert.equal(r.code,503)}finally{global.fetch=before}});
+test('real lookup data feeds escaped HTML without leaking other fields',async()=>{process.env.HOOPCUT_INVITE_PUBLIC_KEY='fixture';const before=global.fetch;global.fetch=async()=>({ok:true,json:async()=>({code:'ABCDEF123456',name:'Jordan',environment:'payment_test'})});try{let r=response();await handler({method:'GET',query:{code:'ABCDEF123456'}},r);assert.equal(r.code,200);assert.ok(r.body.includes('Jordan invited you'));assert.ok(!r.body.includes('payment_test'));assert.match(r.headers['Content-Security-Policy'],/script-src 'self'/)}finally{global.fetch=before}});

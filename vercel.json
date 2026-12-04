@@ -69,6 +69,9 @@
     "api/tiktok/*.js": {
       "maxDuration": 60,
       "includeFiles": "lib/supabase-ca.crt"
+    },
+    "api/invite.js": {
+      "maxDuration": 10
     }
   },
   "installCommand": "npm ci",
@@ -84,6 +87,10 @@
     {
       "source": "/auth/tiktok/connect",
       "destination": "/api/tiktok/connect"
+    },
+    {
+      "source": "/invite/:code",
+      "destination": "/api/invite?code=:code"
     }
   ]
 }
