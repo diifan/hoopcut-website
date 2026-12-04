@@ -56,7 +56,16 @@
       "regions": [
         "sin1"
       ]
+    },
+    "api/invite.js": {
+      "maxDuration": 10
     }
   },
-  "installCommand": "npm ci"
+  "installCommand": "npm ci",
+  "rewrites": [
+    {
+      "source": "/invite/:code",
+      "destination": "/api/invite?code=:code"
+    }
+  ]
 }

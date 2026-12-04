@@ -79,3 +79,7 @@ Export starts the file download directly (buffered Blob reused; signed download 
 - Display the first decoded frame without waiting for a full-file Blob download. Browser media buffering handles subsequent playback.
 - Preserve cancellation, stale-run protection and one-click signed Export download.
 - Regression tests cover first-frame gating, no eager full fetch, errors and cancellation. Slow-network playback may still buffer; not claiming zero stalls.
+
+## 2026-12-04 — Invite recipient page
+
+Adds /invite/:code recipient H5, real cover, OG metadata and OneLink invitation parameters. Lookup exposes display name only; visits are bounded/idempotent diagnostic events and never award Pro. Uses isolated hc_pro_test RPCs for current Sandbox rollout. Existing homepage/video routes unchanged. Six Node tests and remote build pass. Preview visually checked at 440x956. New-install attribution still requires real-device validation.
