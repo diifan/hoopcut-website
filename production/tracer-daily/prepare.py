@@ -45,7 +45,7 @@ def collect_occupied(worktree,batch_id):
  reservations=[]
  for f in (ROOT/'state').glob('*.reservation.json'):reservations.append(read(f))
  keys,slugs=occupied(reservations,batch_id)
- files=set(PROJECT_ROOT.glob('website*/content/shot-tracer/batches/*/pages.json'))
+ files=set(PROJECT_ROOT.glob('website*/content/shot-tracer/batches/*/*.json'))
  files.update((worktree/'content/shot-tracer').glob('*.json'))
  for f in files:
   if f.parent.name==batch_id:continue
@@ -81,7 +81,7 @@ def main():
   tries=6 if name in ('fetch-main','refresh-main') else 1
   for attempt in range(tries):
    if attempt:time.sleep(min(2 ** (attempt-1),8))
-   try:p=subprocess.run([str(a) for a in argv],cwd=cwd,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,timeout=min(timeout,60) if tries>1 else timeout)
+   try:p=subprocess.run([str(a) for a in argv],cwd=cwd,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,timeout=min(timeout,60) if tries>1 else timeout,env=(dict(os.environ,HTTP_PROXY=cfg['proxy'],HTTPS_PROXY=cfg['proxy'],http_proxy=cfg['proxy'],https_proxy=cfg['proxy']) if str(argv[0])==cfg['vercel'] else None))
    except subprocess.TimeoutExpired as exc:
     if tries==1:raise
     p=subprocess.CompletedProcess(argv,124,'','Transport timeout')
@@ -98,7 +98,10 @@ def main():
    if probe.returncode==0 and len(fields)==2 and fields[1]=='refs/heads/main' and fields[0]==local:
     r['checks']['live_main_fallback']={'commit':local,'verified_at':dt.datetime.now(dt.timezone.utc).isoformat(),'exact_match':True}
     return probe.stdout.strip()
-  if p.returncode:raise RuntimeError(f'{name}: exit {p.returncode}; see {log}')
+  if p.returncode:
+   if 'exceeded our fair use limits' in (p.stdout+p.stderr).lower():
+    raise RuntimeError('vercel_team_fair_use_block: Your Team exceeded our fair use limits and has been blocked.')
+   raise RuntimeError(f'{name}: exit {p.returncode}; see {log}')
   return p.stdout.strip()
  git=['git','-c','http.proxy='+os.environ.get('HOOPCUT_GIT_PROXY',cfg['proxy']),'-c','http.version=HTTP/1.1','-c','http.postBuffer=524288000']
  def api(path,name):return json.loads(run([cfg['vercel'],'api',path,'--scope',cfg['scope']],name=name,timeout=120))
@@ -136,7 +139,8 @@ def main():
    if len(cached_eligible)>=args.target:
     cache_counts={'reused_verified_eligible':len(cached_eligible),'refresh_skipped_sufficient_verified_cache':True}
    else:
-    cache_counts=refresh_cache(snapshot,args.source_manifest,ROOT/cfg['cache_path'],keys,slugs,worktree/'scripts',proxy=cfg['proxy'],max_workers=8)
+    source_proxy=cfg.get('proxy_policy',{}).get('primary') or cfg['proxy']
+    cache_counts=refresh_cache(snapshot,args.source_manifest,ROOT/cfg['cache_path'],keys,slugs,worktree/'scripts',proxy=source_proxy,max_workers=8)
    r['checks']['source_cache_refresh']=cache_counts
    eligible,counts=select_candidates(snapshot,args.source_manifest,ROOT/cfg['cache_path'],keys,slugs,worktree/'scripts')
    reservation=read(reservation_file) if reservation_file.exists() else None
@@ -146,10 +150,11 @@ def main():
    else:selected=eligible[:args.target]
    r.update(eligible_count=len(eligible),shortfall=max(0,args.target-len(selected)),eligible_remaining_after_reservation=max(0,len(eligible)-len(selected)))
    r['checks']['selection_counts']=counts
-   r['next_day_pool_warning']={'required':r['eligible_remaining_after_reservation']<args.target,'for_day':(dt.date.fromisoformat(day)+dt.timedelta(days=1)).isoformat(),'eligible_remaining':r['eligible_remaining_after_reservation'],'shortfall':max(0,args.target-r['eligible_remaining_after_reservation']),'delivery_owner':'controller; SEO-Agent group mention to Cao Shiyu'}
-   if len(selected)<args.target and counts.get('unresolved_source_fetch',0):
+   unresolved=sum(v for k,v in counts.items() if k.startswith('unresolved_') and isinstance(v,int))
+   r['next_day_pool_warning']={'verification_complete':unresolved==0,'unresolved':unresolved,'required':unresolved==0 and r['eligible_remaining_after_reservation']<args.target,'for_day':(dt.date.fromisoformat(day)+dt.timedelta(days=1)).isoformat(),'eligible_remaining':r['eligible_remaining_after_reservation'],'shortfall':max(0,args.target-r['eligible_remaining_after_reservation']),'delivery_owner':'controller; SEO-Agent group mention to Cao Shiyu'}
+   if len(selected)<args.target and unresolved:
     r['next_day_pool_warning']['required']=False
-    checkpoint('source_evidence_incomplete',generated_count=0,error='来源抓取尚未完成，不能判定词池不足',blockers=[{'type':'source_fetch_incomplete','unresolved_keywords':counts['unresolved_source_fetch'],'eligible_count':len(selected)}]);return 2
+    checkpoint('source_evidence_incomplete',generated_count=0,error='来源抓取尚未完成，不能判定词池不足',blockers=[{'type':'source_fetch_incomplete','unresolved_keywords':unresolved,'eligible_count':len(selected)}]);return 2
    if len(selected)<args.target:
     checkpoint('insufficient_pool',generated_count=0,shortfall=args.target-len(selected),blockers=[{'type':'pool_shortfall','eligible_count':len(selected),'shortfall':args.target-len(selected)}]);return 2
    save(reservation_file,{'batch_id':batch,'day':day,'keywords':[x['keyword'] for x in selected],'slugs':[x['slug'] for x in selected],'selected':selected,'pool_sha256':r['pool_sha256'],'receipt':str(args.receipt.resolve())})
@@ -222,7 +227,8 @@ def main():
   return 0
  except Exception as e:
   r.setdefault('failure_history',[]).append({'at':dt.datetime.now(dt.timezone.utc).isoformat(),'stage':r.get('stage'),'error':str(e)})
-  checkpoint('preparation_failed',ready_for_promotion=False,error=str(e),blockers=[{'type':'preparation_error','detail':str(e)}]);return 1
+  external='vercel_team_fair_use_block' in str(e)
+  checkpoint('blocked_vercel_fair_use' if external else 'preparation_failed',ready_for_promotion=False,error=str(e),blockers=[{'type':'vercel_team_fair_use_block' if external else 'preparation_error','detail':str(e),'external_recovery_required':external}]);return 1
  finally:
   lock.close()
 if __name__=='__main__':sys.exit(main())
