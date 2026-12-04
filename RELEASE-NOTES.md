@@ -83,3 +83,6 @@ Export starts the file download directly (buffered Blob reused; signed download 
 ## 2026-12-04 — Invite recipient page
 
 Adds /invite/:code recipient H5, real cover, OG metadata and OneLink invitation parameters. Lookup exposes display name only; visits are bounded/idempotent diagnostic events and never award Pro. Uses isolated hc_pro_test RPCs for current Sandbox rollout. Existing homepage/video routes unchanged. Six Node tests and remote build pass. Preview visually checked at 440x956. New-install attribution still requires real-device validation.
+
+## 2026-12-04 — Figma invitation share icon
+Replace basketball OG cover with the exact Figma gift tile, 512px square. Stable HoopCut invitation title, per-invite canonical URL and attribution preserved. Landing-page hero unchanged. New versioned asset avoids reusing cached image bytes; platforms may retain existing message previews.
