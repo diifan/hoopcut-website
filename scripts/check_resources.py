@@ -24,7 +24,7 @@ class Page(HTMLParser):
     def handle_data(self,data):self.text.append(data)
 def resolve(path):
     p=ROOT/unquote(path).lstrip('/')
-    if p.is_dir():return p/'index.html'
+    if p.is_dir():return p/'index.html' if (p/'index.html').is_file() else p.with_suffix('.html')
     return p if p.is_file() else p.with_suffix('.html')
 
 files=[ROOT/'index.html',ROOT/'terms.html',ROOT/'privacy.html',ROOT/'tools.html',*ROOT.glob('blog/*.html'),*ROOT.glob('templates/*.html'),*ROOT.glob('demo/*.html')]
@@ -74,18 +74,20 @@ for f,p in pages.items():
 urls=[x.text for x in ET.parse(ROOT/'sitemap.xml').getroot().findall('{*}url/{*}loc')]
 video_manifest=ROOT/'content/videos/manifest.json'
 videos=json.loads(video_manifest.read_text()) if video_manifest.exists() else []
-expected_video_urls={'https://hoopcut.ai/videos/'+v['slug'] for v in videos if v['status']=='public_verified'}
+expected_video_urls={'https://hoopcut.ai/videos/'+v['slug'] for v in videos if v['status'] in ('public_verified','unlisted_playback_verified')}
 topics_file=ROOT/'content/videos/topics.json'
 topics=json.loads(topics_file.read_text()) if topics_file.exists() else []
-expected_video_urls.update('https://hoopcut.ai/videos/'+t['slug'] for t in topics if t['video_id'] in {v['video_id'] for v in videos if v['status']=='public_verified'})
+expected_video_urls.update('https://hoopcut.ai/videos/'+t['slug'] for t in topics if t['video_id'] in {v['video_id'] for v in videos if v['status'] in ('public_verified','unlisted_playback_verified')})
 if videos:expected_video_urls.add('https://hoopcut.ai/videos')
 assert {u for u in urls if u.startswith('https://hoopcut.ai/videos')}==expected_video_urls
-assert len(urls)==len(set(urls))==39+len(expected_video_urls)
+assert len(urls)==len(set(urls))
+from check_site_seo import check as check_inventory
+check_inventory()
 assert 'https://hoopcut.ai/tools' in urls
 assert all('https://hoopcut.ai'+p in urls for p in new_paths)
 prior=subprocess.check_output(['git','show','HEAD:sitemap.xml'],cwd=ROOT).decode()
 old_urls=[x.text for x in ET.fromstring(prior).findall('{*}url/{*}loc')]
-legacy_video_urls={'https://hoopcut.ai/videos/'+v['video_id'] for v in videos if v['status']=='public_verified'}
+legacy_video_urls={'https://hoopcut.ai/videos/'+v['video_id'] for v in videos if v['status'] in ('public_verified','unlisted_playback_verified')}
 assert set(old_urls)-legacy_video_urls <= set(urls), 'Existing sitemap URLs dropped'
 for v in videos:
     alias=ROOT/'videos'/(v['video_id']+'.html')
@@ -105,7 +107,7 @@ static=json.loads((ROOT/'content/seo-static.json').read_text())
 assert after.count('id="tools"')==1 and after.count('href="'+static['/assets/tools/home-tools.css']+'"')==1
 hub=pages[ROOT/'tools.html']
 assert sum(t=='h1' for t,a in hub.tags)==1
-assert sum(t=='article' and 'data-tool' in a for t,a in hub.tags)==15
+assert sum(t=='article' and 'data-tool' in a for t,a in hub.tags)==17
 for f,p in pages.items():
     nav=re.search(r'<nav[^>]*aria-label="Main navigation"[^>]*>.*?</nav>',f.read_text(),re.S)
     assert nav and 'href="/tools"' in nav[0] and 'href="/blog"' in nav[0],('Tools/Blog navigation',f)

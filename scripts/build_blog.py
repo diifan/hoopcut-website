@@ -93,7 +93,7 @@ def copy(text, item, selected, cursor):
 def video_example(example):
     media = {v['video_id']:v for v in json.loads((ROOT/'content/videos/manifest.json').read_text())}
     v = media[example['video_id']]
-    if v['status'] != 'public_verified':
+    if v['status'] not in ('public_verified','unlisted_playback_verified'):
         raise ValueError('Article video examples require verified public media')
     return ('<figure class="article-video-example"><div class="example-player"><iframe loading="lazy" '
             'width="315" height="560" src="https://www.youtube-nocookie.com/embed/'+v['video_id']+'?rel=0" '
@@ -226,6 +226,9 @@ def build():
             document = document.replace('<body>', '<body class="visual-story'+(' caption-story' if item.get('captionGroups') else '')+'">')
         if item.get('captionGroups'):
             document = document.replace('</head>', '<script src="/assets/blog/captions.js" defer></script></head>')
+        if slug(item['keyword']) == 'how-to-add-shot-tracer-to-basketball-video':
+            from build_shot_tracer import add_tool_link
+            document = add_tool_link(document)
         (ROOT/'blog'/(slug(item['keyword'])+'.html')).write_text(document)
     categories = list(dict.fromkeys(x['category'] for x in ARTICLES))
     index_url = BASE + '/blog'

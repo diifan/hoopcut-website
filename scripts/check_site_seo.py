@@ -30,10 +30,10 @@ def check(http=False):
     urls=[x.text for x in ET.parse(ROOT/'sitemap.xml').getroot().findall('{*}url/{*}loc')]
     video_manifest=ROOT/'content/videos/manifest.json'
     videos=json.loads(video_manifest.read_text()) if video_manifest.exists() else []
-    expected_video_urls={'https://hoopcut.ai/videos/'+v['slug'] for v in videos if v['status']=='public_verified'}
+    expected_video_urls={'https://hoopcut.ai/videos/'+v['slug'] for v in videos if v['status'] in ('public_verified','unlisted_playback_verified')}
     topics_file=ROOT/'content/videos/topics.json'
     topics=json.loads(topics_file.read_text()) if topics_file.exists() else []
-    expected_video_urls.update('https://hoopcut.ai/videos/'+t['slug'] for t in topics if t['video_id'] in {v['video_id'] for v in videos if v['status']=='public_verified'})
+    expected_video_urls.update('https://hoopcut.ai/videos/'+t['slug'] for t in topics if t['video_id'] in {v['video_id'] for v in videos if v['status'] in ('public_verified','unlisted_playback_verified')})
     if videos:expected_video_urls.add('https://hoopcut.ai/videos')
     assert {u for u in urls if u.startswith('https://hoopcut.ai/videos')}==expected_video_urls
     court_urls={'https://hoopcut.ai/tools/'+p.stem for p in (ROOT/'tools').glob('basketball-*.html')}
@@ -41,7 +41,14 @@ def check(http=False):
     homecourt_urls={BASE+'/homecourt'}|{BASE+'/homecourt/'+p['slug'] for p in json.loads((ROOT/'content/homecourt/pages.json').read_text())['pages']}
     assert homecourt_urls.issubset(set(urls))
     assert BASE+'/shot-tracer' in urls
-    assert len(urls)==len(set(urls))==40+len(expected_video_urls)+len(court_urls)+len(homecourt_urls)
+    from build_shot_tracer import route, directory_path, PAGE_SIZE, load_pages, category_catalog, category_path, category_page_count, load_link_taxonomy
+    tracer_pages=load_pages(ROOT)
+    approved=[p for p in tracer_pages if p['status']=='approved']
+    scene_count=sum(bool(p['slug']) for p in approved)
+    tracer_urls={BASE+route(p) for p in approved}|{BASE+directory_path(n) for n in range(1,(scene_count+PAGE_SIZE-1)//PAGE_SIZE+1)}
+    tracer_urls|={BASE+category_path(c,n) for c in category_catalog(approved,load_link_taxonomy(ROOT)) for n in range(1,category_page_count(c)+1)}
+    assert {u for u in urls if u==BASE+'/shot-tracer' or u.startswith(BASE+'/shot-tracer/')}==tracer_urls
+    assert len(urls)==len(set(urls))==39+len(tracer_urls)+len(expected_video_urls)+len(court_urls)+len(homecourt_urls)
     records={};titles=set();descriptions=set();adjacency={};incoming=Counter()
     for url in urls:
         assert url.startswith(BASE+'/') and not urlsplit(url).query and not urlsplit(url).fragment
@@ -50,7 +57,9 @@ def check(http=False):
         assert sum(t=='h1' for t,a in p.tags)==1,('single H1',path)
         canonical=[a.get('href') for t,a in p.tags if t=='link' and a.get('rel')=='canonical']
         assert canonical==[url],('canonical/sitemap agreement',path)
-        title=html.unescape(re.search(r'<title>(.*?)</title>',source,re.S)[1])
+        head=re.search(r'<head\b[^>]*>(.*?)</head>',source,re.S|re.I)
+        assert head,('missing document head',path)
+        title=html.unescape(re.search(r'<title>(.*?)</title>',head[1],re.S|re.I)[1])
         desc=[a.get('content','') for t,a in p.tags if t=='meta' and a.get('name')=='description']
         assert title.strip() and title not in titles,('unique title',path)
         assert len(desc)==1 and desc[0].strip() and desc[0] not in descriptions,('unique description',path)
@@ -66,7 +75,7 @@ def check(http=False):
         for raw in re.findall(r'<script type="application/ld\+json">(.*?)</script>',source,re.S):
             data=json.loads(raw);assert data.get('@context')=='https://schema.org';graphs+=data.get('@graph',[data])
         assert graphs,('structured data',path)
-        if path.startswith(('/blog/','/templates/','/videos/','/tools/','/homecourt/')) or path in ['/blog','/tools','/homecourt']:
+        if path.startswith(('/blog/','/templates/','/videos/','/tools/','/homecourt/','/shot-tracer/')) or path in ['/blog','/tools','/homecourt','/shot-tracer']:
             assert any(x.get('@type')=='BreadcrumbList' for x in graphs),('breadcrumb schema',path)
             assert any(t=='nav' and a.get('aria-label')=='Breadcrumb' for t,a in p.tags),('visible breadcrumb',path)
         for t,a in p.tags:
