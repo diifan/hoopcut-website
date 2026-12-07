@@ -5,6 +5,8 @@ import json,re,html,hashlib,collections
 from html.parser import HTMLParser
 import studio_equipment_layout as ui
 import equipment_scope as scope
+import equipment_images
+from equipment_editorial import REVISIONS
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://hoopcut.ai'
 DATA=ROOT/'content/studio-equipment'
@@ -46,7 +48,7 @@ def sources(k):
  else:refs=[]
  if ' vs veo' in k:refs.append(('Veo — official recording systems','https://www.veo.com/'))
  return refs
-DIAGRAM='''<figure class="equipment-diagram panel"><div class="eyebrow">CAPTURE → KEEP → EDIT</div><svg viewBox="0 0 480 230" role="img" aria-label="Recording workflow illustration: camera footage becomes a local video file, then an edit"><g fill="none" stroke="#c5a77c" stroke-width="2"><rect x="30" y="55" width="105" height="74" rx="15"/><circle cx="83" cy="92" r="22"/><path d="M60 129v50m-25 20 25-20 25 20M147 92h43m-10-8 10 8-10 8"/><rect x="205" y="45" width="68" height="95" rx="10"/><path d="m227 73 25 18-25 18ZM287 92h43m-10-8 10 8-10 8"/><rect x="344" y="55" width="105" height="74" rx="15"/><path d="M359 112h75M370 102V85m14 17V73m14 29V80m14 22V70m14 32V89"/></g><g fill="#cdbca0" font-family="Arial" font-size="11" text-anchor="middle"><text x="83" y="222">YOUR CAPTURE SETUP</text><text x="239" y="175">LOCAL VIDEO FILE</text><text x="396" y="175">HOOPCUT STUDIO</text></g></svg><figcaption>Workflow illustration · not a product rendering</figcaption></figure>'''
+
 def related(rows,row):
  rank=sorted((r for r in rows if r['path']!=row['path']),key=lambda r:(r['sport']!=row['sport'],r['family']!=row['family'],-len(set(r['modules'])&set(row['modules'])),r['keyword']))[:6]
  return '<section class="section">'+ui.section_head('KEEP EXPLORING','Related equipment workflows.')+'<div class="related-grid">'+''.join(f'<a href="{r["path"]}"><small>{esc((scope.families(FAMILIES) if r["expanded"] else FAMILIES)[r["family"]][0])}</small><strong>{esc(r["display"])}</strong><span>Read the guide ↗</span></a>' for r in rank)+'</div><a class="all-guides" href="/studio/equipment">Browse all equipment guides →</a></section>'
@@ -93,15 +95,25 @@ def build():
   output=ROOT/(row['path'][1:]+'.html')
   assert not output.exists() or row['path'] in owned,('Refusing to overwrite an unowned page',output)
   f=(scope.families(FAMILIES) if row['expanded'] else FAMILIES)[row['family']];selected=[modules[m] for m in row['modules']]
+  revision=REVISIONS.get(row['keyword'])
+  lead=revision['lead'] if revision else f[2]
+  checks=revision['checks'] if revision else [(m['title'],m['body']) for m in selected]
   nav='<nav class="chapter-nav" aria-label="Guide sections"><a href="#capture-guide">The recording workflow</a><a href="#equipment-checks">What to check</a><a href="#file-handoff">Bring your footage</a><a href="#questions">FAQ</a></nav>'
-  visual=DIAGRAM
-  if row['keyword']=='xbotgo chameleon':visual='<figure class="product-visual"><img src="/assets/studio/equipment/xbotgo.png" alt="XbotGo Chameleon product image" width="480" height="360" loading="lazy"><small>XbotGo Chameleon · manufacturer image</small></figure>'
-  content=nav+'<section class="section split" id="capture-guide"><div>'+ui.eye(esc(f[0]).upper())+f'<h2>{esc(row["heading"])}</h2><p>{esc(f[2])}</p><a class="text-link" href="#equipment-checks">Check your setup ↓</a></div>'+visual+'</section>'
-  content+='<section class="section" id="equipment-checks">'+ui.section_head('A PRACTICAL RECORDING BRIEF','Three checks for this workflow.','Use your own basketball recording to evaluate the setup.')+ui.cards([(esc(m['title']),esc(m['body'])) for m in selected])+'</section>'
-  content+='<section class="section split" id="file-handoff"><div>'+ui.eye('FROM YOUR RECORDING TO STUDIO')+f'<h2>{esc(f[1])}</h2><p>Start with a video you have saved on your device. Choose the file above, follow the simulated processing step, then preview and download. The real basketball clipping service is still to be connected.</p><p class="small-note">This preview does not upload or analyse the video. Download saves an unchanged copy of the original.</p></div><div class="panel"><div class="eyebrow">THE FILE HANDOFF</div><dl class="fact-list"><div><dt>Start with</dt><dd>Your own saved video</dd></div><div><dt>File selection</dt><dd>MP4, MOV or WebM</dd></div><div><dt>Import method</dt><dd>Choose or drag one file</dd></div><div><dt>Preview storage</dt><dd>Stays on your device</dd></div></dl></div></section>'
+  visual=equipment_images.render(row)
+  guide_class='section split' if visual else 'section equipment-guide-text'
+  content=nav+f'<section class="{guide_class}" id="capture-guide"><div>'+ui.eye(esc(f[0]).upper())+f'<h2>{esc(row["heading"])}</h2><p>{esc(lead)}</p><a class="text-link" href="#equipment-checks">Check your setup ↓</a></div>'+visual+'</section>'
+  faq_items=[revision['faq']] if revision else [(f[3],f[4])]
+  keyword_words=' '.join(re.findall(r'[a-z0-9]+',row['keyword'].lower()))
+  copy_words=' '.join(re.findall(r'[a-z0-9]+',' '.join([row['display'],row['intro'],row['heading'],lead]+[v for pair in checks+faq_items for v in pair]).lower()))
+  keyword_uses=len(re.findall(r'(?<!\w)'+re.escape(keyword_words)+r'(?!\w)',copy_words))
+  check_label=row['display'] if keyword_uses<2 else 'PUT IT INTO PRACTICE'
+  check_class='section equipment-check-pair' if revision else 'section'
+  content+=f'<section class="{check_class}" id="equipment-checks">'+ui.section_head(esc(check_label),'What to check next.')+ui.cards([(esc(t),esc(b)) for t,b in checks])+'</section>'
+  content+='<section class="section equipment-handoff" id="file-handoff">'+ui.eye('TRY YOUR RECORDING')+'<h2>Bring your footage to Studio.</h2><p>Choose an MP4, MOV or WebM above, preview it, then save it locally.</p><p class="small-note">Interaction demo: processing is simulated. Download saves an unchanged copy of the original; no upload or automatic clipping is performed.</p></section>'
   if row['expanded'] and row['family']=='commercial':content+=scope.price_panel(esc,scope.references(row['keyword'],sources(row['keyword'])))
   if row['expanded'] and row['family']=='commercial':content=content.replace('<a href="#capture-guide">The recording workflow</a>','<a href="#price-guide">Price &amp; total cost</a>')
-  content+=ui.faq([(f[3],f[4]),('What is the first check for this recording workflow?',selected[0]['body']),('Will this preview create a real highlight reel?','Processing is simulated. Preview and download use your original video until the real clipping service is connected. The current interface demonstrates the intended upload, processing, preview and local-download flow.')])
+  faq_items=[revision['faq']] if revision else [(f[3],f[4])]
+  content+=ui.faq([(esc(q),esc(a)) for q,a in faq_items])
   refs=scope.references(row['keyword'],sources(row['keyword'])) if row['expanded'] else sources(row['keyword'])
   if refs:content+=ui.sources(refs)
   else:content+='<p class="source-link">Use the official documentation for your exact equipment model when checking specifications. This guide provides a recording workflow, not a measured product review.</p>'

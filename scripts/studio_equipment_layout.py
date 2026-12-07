@@ -2,7 +2,8 @@
 from pathlib import Path
 import re,json,html
 R=Path(__file__).resolve().parents[1]
-base=(R/'studio/basketball-editor.html').read_text()
+# Equipment pages use the approved demo DOM; the live basketball editor evolves independently.
+base=(R/'content/studio-equipment/workspace-base.html').read_text()
 def header(active=''):
  return '<a class="skip" href="#main">Skip to content</a>'+re.search(r'<header class="site-header">.*?</header>',base).group(0)
 
