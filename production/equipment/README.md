@@ -1,43 +1,37 @@
-# Studio equipment pages — 2026-12-07
+# All-sports Studio equipment pages — 2026-12-07
 
-Local branch: `feat/studio-equipment-20261207`, based on main `e740b839`.
-Preview: http://127.0.0.1:8859/studio/equipment
-Start preview: `python3 scripts/preview_equipment.py --port 8859`.
+Owner scope supersedes the earlier basketball-only exclusion: all sports equipment, brands, prices, buying and product-related queries use individual Studio pages. Basketball rules move to the knowledge/blog group. Official login/support navigation, employment, entity/event lookups and unresolved identities remain separately routed.
 
-## Scope and keyword accounting
+## Current result
 
-The owner approved the XbotGo sample visual direction and asked for the product/equipment category. The historical category has 829 keywords, including many misclassified navigation, employment, non-basketball and non-equipment queries. A clarification was sent; in the absence of a response, the recommended narrow scope was used, as stated in progress updates. This is not a claim that all 829 pages are finished.
+- 555 individual keyword pages (266 earlier + 289 added); one `/studio/equipment` directory.
+- All 829 source keywords accounted for: 555 product, 31 knowledge, 13 event research, 10 entity research, 165 excluded navigation/company, 55 unresolved review.
+- No synonym merging. A colliding punctuation variant receives a stable suffix (`hudl.instat` is `/studio/hudl-instat-0d9790d`); previously generated paths are preserved.
+- Preview: http://127.0.0.1:8859/studio/equipment . Run `python3 scripts/preview_equipment.py --port 8859` if needed.
+- Local branch: `feat/studio-equipment-20261207`. This batch is not deployed or submitted to GSC.
 
-- 266 reviewed basketball/general recording, camera, support and relevant video-workflow keywords: individual `/studio/{keyword}` pages. No synonym merging.
-- One `/studio/equipment` directory, linked from the existing Studio directory.
-- 563 deferred keywords remain in `keyword-audit.csv`, with a reason and route. No original keyword was deleted.
-- Deferred includes 153 other-sport, 128 official login/support/navigation, 113 brand navigation or unresolved product intent, 65 unrelated/ambiguous, 52 commercial/pricing queries requiring current verification, 31 rules/specification knowledge, and 21 company/employment queries.
-- Pricing/deals are deferred for factual verification, not necessarily rejected permanently. Some broad product terms still warrant SERP review before a large SEO release.
+## Content and UI
 
-## Content and rendering
+The approved Studio layout, large upload card and local preview/download flow are retained. New guides have separately authored angles and intros in `expanded-editorial.tsv`, with explicitly chosen sport/product guidance modules. Modules are shared where guidance genuinely applies; these pages are not 555 independently tested hardware reviews. `editorial.tsv` retains the earlier 266 records.
 
-`content/studio-equipment/editorial.tsv`: one manually authored angle and introduction for each selected keyword, plus three explicitly selected editorial modules. `modules.json` contains reusable technical guidance; this is a structured content system, not 266 wholly independently researched product reviews. Each module combination is selected for its query. No fabricated prices, measured ratings, user testimonials or hardware compatibility guarantees.
+Sport-specific guidance covers soccer, volleyball, baseball, American football, hockey, rugby, tennis, pickleball and other equipment contexts. Product pages include brand workflows, care/fit topics and commercial queries. The directory filters by keyword, sport and guide type. New multi-sport UI uses `equipment-workspace.js`, avoiding basketball-specific progress labels; the original Studio script is unchanged.
 
-`source-keywords.json` freezes all 829 input rows and disposition. `pages.json` maps the 266 ready records to URLs and sources. Keywords were taken from the parent's `seo/keywords/clusters/2026-12-03/keywords-classified.csv` product bucket.
+Commercial pages link to official provider information and include a user-input total-cost calculator. No live price or coupon is presented as verified. Hardware/upfront, accessories, monthly equivalent and duration are entered by the user; no currency conversion or automatic tax estimate is claimed. Provider pages were checked; XbotGo's product endpoint returned 429, so no numeric price was inferred. Balltime's official redirect to Hudl's AI volleyball page was verified.
 
-The visual system, large upload card and three-step interaction are based on the approved Studio sample. The two original Studio files `clipping-workspace.css` and `clipping-workspace.js` are unchanged. Manufacturer-specific imagery is used only for the existing sourced Chameleon image; other pages use a labelled workflow illustration, not a fabricated product image.
+The tool remains an explicit interaction demo: processing is simulated, video stays local, preview/download contain the unchanged source. Inclusion in a sport's guide does not establish automatic highlight-detection compatibility. No account integration, stream downloader or backend is added.
 
-The frontend still demonstrates processing. Files stay local; preview/download use the unchanged source. A real clipping service must replace the simulated flow. No direct camera/account integrations are claimed.
+## Classification pipeline
 
-## Build and SEO
+`content/studio-equipment/source-keywords.json` contains the complete 829-row scope. `keyword-audit.csv` is the reviewable ledger. `scripts/export_equipment_classification.py` updates only these keywords in a new full-size classification snapshot, preserving all 143,729 keyword identities and existing publication states.
 
-`npm run build` renders equipment pages before the existing Studio indexing pass, then copies them to dist. All selected pages use index,follow and self-canonicals. Breadcrumbs match the visible route; six related equipment links and the directory keep every generated page reachable.
+Parent-project outputs: `seo/keywords/clusters/2026-12-07-equipment-scope/`. The 31 rules queries are actually reassigned to knowledge; separate product/knowledge/entity/event/excluded/review CSVs are provided. The agent routing config points to the new snapshot. The mapping script consumes the explicit owner overrides, so other-sport and pricing product queries are no longer blocked by the old basketball-only gate. Actual web clipping capability remains marked false. Prior pipeline configuration and mapping source are archived before mutation.
 
-Expected local sitemap: 14,910 URLs, including 375 Studio URLs (previous 108 + 266 keyword pages + 1 equipment directory). The 107 original keyword pages remain. Withdrawn Tracer URLs remain absent.
+## Build and verification
 
-No publish, push or GSC submission performed for this batch. The other four page-type samples are not part of this checkout or release scope.
+`npm run build` renders all equipment pages before the Studio indexing pass. Expected sitemap: 15,199 URLs; 664 Studio URLs = previous 108 + 555 keyword pages + directory. All new pages use index,follow and self-canonicals. Existing 107 editing keyword pages remain; previously withdrawn Tracer URLs are absent.
 
-## Verification and limitations
+Validation: all 556 equipment routes HTTP 200, local links/anchors, IDs/headings, structured breadcrumbs, sitemap membership and dist output. Browser QA: 12 pages × 3 widths (1440/768/390), combined directory filters, cost-input edge cases, and three full upload/preview/download/reset flows with byte-identical original downloads. Prior mapping tests plus owner-scope regressions pass. Full classification check confirms unrelated keyword rows and published states were preserved.
 
-- Full production build passed.
-- `python3 scripts/check_studio_equipment.py --base http://127.0.0.1:8859` checks all 267 generated routes, HTML IDs/headings, local links and anchors, JSON-LD, indexability, canonical URLs, sitemap membership, dist output, original page preservation and withdrawal preservation.
-- Browser QA: 9 representative pages at 1440/768/390px, directory search/empty/reset, invalid file handling and two complete upload/preview/download/reset flows. Download bytes match the original demo file.
-- Source URLs checked where accessible; XbotGo product endpoint returned 429, so the official homepage is linked. Current specifications were not inferred from the inaccessible response. Chameleon image provenance was recorded in the earlier approved sample delivery.
-- `copy-similarity.json` uses five-word shingle Jaccard on the unique intro, angle and three guide modules. It excludes shared UI, family-level explanations and FAQs; its percentages are not whole-page similarity scores.
+`copy-similarity.json` reports five-word-shingle overlap in intro, angle and three guide sections only. It excludes the shared interface, family explanations, calculator and FAQ; its percentages must not be presented as whole-page duplication scores.
 
-QA artifacts: parent project `delivery/equipment-pages-2026-12-07/`.
+Delivery evidence: parent project `delivery/equipment-all-sports-2026-12-07/`.

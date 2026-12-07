@@ -4,6 +4,7 @@ from pathlib import Path
 import json,re,html,hashlib,collections
 from html.parser import HTMLParser
 import studio_equipment_layout as ui
+import equipment_scope as scope
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://hoopcut.ai'
 DATA=ROOT/'content/studio-equipment'
@@ -47,8 +48,8 @@ def sources(k):
  return refs
 DIAGRAM='''<figure class="equipment-diagram panel"><div class="eyebrow">CAPTURE → KEEP → EDIT</div><svg viewBox="0 0 480 230" role="img" aria-label="Recording workflow illustration: camera footage becomes a local video file, then an edit"><g fill="none" stroke="#c5a77c" stroke-width="2"><rect x="30" y="55" width="105" height="74" rx="15"/><circle cx="83" cy="92" r="22"/><path d="M60 129v50m-25 20 25-20 25 20M147 92h43m-10-8 10 8-10 8"/><rect x="205" y="45" width="68" height="95" rx="10"/><path d="m227 73 25 18-25 18ZM287 92h43m-10-8 10 8-10 8"/><rect x="344" y="55" width="105" height="74" rx="15"/><path d="M359 112h75M370 102V85m14 17V73m14 29V80m14 22V70m14 32V89"/></g><g fill="#cdbca0" font-family="Arial" font-size="11" text-anchor="middle"><text x="83" y="222">YOUR CAPTURE SETUP</text><text x="239" y="175">LOCAL VIDEO FILE</text><text x="396" y="175">HOOPCUT STUDIO</text></g></svg><figcaption>Workflow illustration · not a product rendering</figcaption></figure>'''
 def related(rows,row):
- rank=sorted((r for r in rows if r['path']!=row['path']),key=lambda r:(r['family']!=row['family'],-len(set(r['modules'])&set(row['modules'])),r['keyword']))[:6]
- return '<section class="section">'+ui.section_head('KEEP EXPLORING','Related equipment workflows.')+'<div class="related-grid">'+''.join(f'<a href="{r["path"]}"><small>{esc(FAMILIES[r["family"]][0])}</small><strong>{esc(r["display"])}</strong><span>Read the guide ↗</span></a>' for r in rank)+'</div><a class="all-guides" href="/studio/equipment">Browse all equipment guides →</a></section>'
+ rank=sorted((r for r in rows if r['path']!=row['path']),key=lambda r:(r['sport']!=row['sport'],r['family']!=row['family'],-len(set(r['modules'])&set(row['modules'])),r['keyword']))[:6]
+ return '<section class="section">'+ui.section_head('KEEP EXPLORING','Related equipment workflows.')+'<div class="related-grid">'+''.join(f'<a href="{r["path"]}"><small>{esc((scope.families(FAMILIES) if r["expanded"] else FAMILIES)[r["family"]][0])}</small><strong>{esc(r["display"])}</strong><span>Read the guide ↗</span></a>' for r in rank)+'</div><a class="all-guides" href="/studio/equipment">Browse all equipment guides →</a></section>'
 def display(k):
  out=k[0].upper()+k[1:]
  for a,b in [('xbotgo','XbotGo'),('xbot go','Xbot Go'),('hudl','Hudl'),('veo','Veo'),('spiideo','Spiideo'),('sportsvisio','SportsVisio'),('ptz','PTZ'),('4k','4K'),('ai','AI'),('ipad','iPad'),('sd','SD'),('nt4','NT4'),('chameleon','Chameleon'),('falcon','Falcon'),('sportscode','Sportscode')]:out=re.sub(r'\b'+a+r'\b',b,out,flags=re.I)
@@ -74,12 +75,14 @@ def sanitize_document(doc,row):
 def build():
  source=json.loads((DATA/'source-keywords.json').read_text());expected={r['keyword']:r for r in source if r['equipment_route']=='ready'}
  modules=json.loads((DATA/'modules.json').read_text());rows=[]
- for raw in (DATA/'editorial.tsv').read_text().splitlines():
+ expanded_text=(DATA/'expanded-editorial.tsv').read_text()
+ expanded_keys={line.split('|')[0].strip() for line in expanded_text.splitlines() if line.strip()}
+ for raw in ((DATA/'editorial.tsv').read_text()+'\n'+expanded_text).splitlines():
   if not raw.strip():continue
   k,h,intro,ids=[part.strip() for part in raw.split('|')];ids=ids.split(',')
   assert k in expected,('Unaudited keyword',k)
   assert len(ids)==3 and len(set(ids))==3 and all(i in modules for i in ids),(k,ids)
-  rows.append({'keyword':k,'display':display(k),'path':'/studio/'+slug(k),'family':family(k),'heading':h,'intro':intro,'modules':ids,'volume':expected[k]['volume']})
+  rows.append({'keyword':k,'display':display(k),'path':expected[k]['proposed_path'],'family':scope.page_family(k,family(k)) if k in expanded_keys else family(k),'expanded':k in expanded_keys,'sport':scope.sport(k) if k in expanded_keys else 'Basketball','heading':h,'intro':intro,'modules':ids,'volume':expected[k]['volume']})
  assert {r['keyword'] for r in rows}==set(expected),'Missing editorial records'
  assert len(rows)==len({r['path'] for r in rows})==len({r['intro'] for r in rows}),'Duplicate slug or intro'
  existing=json.loads((ROOT/'content/studio/keyword-copy.json').read_text())
@@ -89,44 +92,55 @@ def build():
  for row in rows:
   output=ROOT/(row['path'][1:]+'.html')
   assert not output.exists() or row['path'] in owned,('Refusing to overwrite an unowned page',output)
-  f=FAMILIES[row['family']];selected=[modules[m] for m in row['modules']]
+  f=(scope.families(FAMILIES) if row['expanded'] else FAMILIES)[row['family']];selected=[modules[m] for m in row['modules']]
   nav='<nav class="chapter-nav" aria-label="Guide sections"><a href="#capture-guide">The recording workflow</a><a href="#equipment-checks">What to check</a><a href="#file-handoff">Bring your footage</a><a href="#questions">FAQ</a></nav>'
   visual=DIAGRAM
   if row['keyword']=='xbotgo chameleon':visual='<figure class="product-visual"><img src="/assets/studio/equipment/xbotgo.png" alt="XbotGo Chameleon product image" width="480" height="360" loading="lazy"><small>XbotGo Chameleon · manufacturer image</small></figure>'
   content=nav+'<section class="section split" id="capture-guide"><div>'+ui.eye(esc(f[0]).upper())+f'<h2>{esc(row["heading"])}</h2><p>{esc(f[2])}</p><a class="text-link" href="#equipment-checks">Check your setup ↓</a></div>'+visual+'</section>'
   content+='<section class="section" id="equipment-checks">'+ui.section_head('A PRACTICAL RECORDING BRIEF','Three checks for this workflow.','Use your own basketball recording to evaluate the setup.')+ui.cards([(esc(m['title']),esc(m['body'])) for m in selected])+'</section>'
   content+='<section class="section split" id="file-handoff"><div>'+ui.eye('FROM YOUR RECORDING TO STUDIO')+f'<h2>{esc(f[1])}</h2><p>Start with a video you have saved on your device. Choose the file above, follow the simulated processing step, then preview and download. The real basketball clipping service is still to be connected.</p><p class="small-note">This preview does not upload or analyse the video. Download saves an unchanged copy of the original.</p></div><div class="panel"><div class="eyebrow">THE FILE HANDOFF</div><dl class="fact-list"><div><dt>Start with</dt><dd>Your own saved video</dd></div><div><dt>File selection</dt><dd>MP4, MOV or WebM</dd></div><div><dt>Import method</dt><dd>Choose or drag one file</dd></div><div><dt>Preview storage</dt><dd>Stays on your device</dd></div></dl></div></section>'
+  if row['expanded'] and row['family']=='commercial':content+=scope.price_panel(esc,scope.references(row['keyword'],sources(row['keyword'])))
+  if row['expanded'] and row['family']=='commercial':content=content.replace('<a href="#capture-guide">The recording workflow</a>','<a href="#price-guide">Price &amp; total cost</a>')
   content+=ui.faq([(f[3],f[4]),('What is the first check for this recording workflow?',selected[0]['body']),('Will this preview create a real highlight reel?','Processing is simulated. Preview and download use your original video until the real clipping service is connected. The current interface demonstrates the intended upload, processing, preview and local-download flow.')])
-  refs=sources(row['keyword'])
+  refs=scope.references(row['keyword'],sources(row['keyword'])) if row['expanded'] else sources(row['keyword'])
   if refs:content+=ui.sources(refs)
   else:content+='<p class="source-link">Use the official documentation for your exact equipment model when checking specifications. This guide provides a recording workflow, not a measured product review.</p>'
   content+=related(rows,row)
-  title=row['display']+' — Basketball Recording & Editing Guide | HoopCut'
+  title=row['display']+(' — Sports Recording & Editing Guide | HoopCut' if row['expanded'] else ' — Basketball Recording & Editing Guide | HoopCut')
   p={'kind':'equipment','keyword':row['keyword'],'path':row['path'],'title':title,'description':row['intro']}
   hero_title='Shot with XbotGo Chameleon.<br><span class="accent">Cut with HoopCut.</span>' if row['keyword']=='xbotgo chameleon' else esc(row['display'])
   body=ui.tool(p,'HOOPCUT STUDIO / '+f[0].upper(),'Bring your recording. <br>Make the next move.',(hero_title,esc(row['intro'])),['Your recording','A local video file','Preview & download'],content)
   body=sanitize_document(body,row).replace('href="#guide"','href="#capture-guide"')
   body=body.replace('<strong>Keep the action visible.</strong> Check that the hoop and scoring action stay in frame.','<strong>Keep the action visible.</strong> Use a clear basketball recording with the basket in frame.')
+  if row['expanded']:
+   # Replace only task-specific UI text, never other pages' URLs or keyword labels.
+   body=scope.adapt_workspace(body,row['sport'])
+   body=body.replace('Use your own basketball recording to evaluate the setup.','Use your own match or practice recording to evaluate the setup.').replace('The real basketball clipping service is still to be connected.','A real sport-specific clipping service is still to be connected.')
+   if row['family']=='commercial':body=body.replace('</head>','<script defer src="/assets/studio/equipment-cost.js"></script></head>').replace('href="#capture-guide" class="how-link"','href="#price-guide" class="how-link"')
   output.write_text(body)
   row.update(title=title,description=row['intro'],sources=refs)
  # A crawlable, grouped directory; client search is an enhancement, not the only way to reach pages.
  groups=collections.defaultdict(list)
  for row in rows:groups[row['family']].append(row)
- body='<section class="hub-intro">'+ui.eye('HOOPCUT STUDIO / EQUIPMENT GUIDES')+'<h1>Your camera.<br><span class="accent">Your next highlight.</span></h1><p>Find a basketball recording workflow for your camera, tracking system, support or video software. Start with the guide that matches the job you need to do.</p><label for="equipment-search">Search equipment &amp; workflows</label><input type="search" id="equipment-search" placeholder="Try XbotGo, tripod, tracking or analysis" autocomplete="off" aria-controls="equipment-groups"><p id="equipment-count" role="status">'+str(len(rows))+' equipment guides</p></section><div id="equipment-groups">'
+ body='<section class="hub-intro">'+ui.eye('HOOPCUT STUDIO / EQUIPMENT GUIDES')+'<h1>Your camera.<br><span class="accent">Your next highlight.</span></h1><p>Find a recording workflow for your sport, camera, tracking system, support or video software. Compare equipment, brands and the cost of a complete setup. Start with the guide that matches the job you need to do.</p><label for="equipment-search">Search equipment &amp; workflows</label><input type="search" id="equipment-search" placeholder="Try XbotGo, tripod, tracking or analysis" autocomplete="off" aria-controls="equipment-groups"><p id="equipment-count" role="status">'+str(len(rows))+' equipment guides</p></section><div id="equipment-groups">'
+ sports=sorted({r['sport'] for r in rows})
+ filters='<div class="equipment-filter-row"><label for="equipment-sport">Sport <select id="equipment-sport"><option value="">All sports &amp; workflows</option>'+''.join(f'<option value="{esc(sport)}">{esc(sport)}</option>' for sport in sports)+'</select></label><label for="equipment-family">Guide type <select id="equipment-family"><option value="">All guide types</option>'+''.join(f'<option value="{esc(group)}">{esc(scope.families(FAMILIES)[group][0])}</option>' for group in groups)+'</select></label></div>'
+ body=body.replace('<p id="equipment-count"',filters+'<p id="equipment-count"')
  for group,items in groups.items():
-  body+=f'<section class="hub-group"><h2>{esc(FAMILIES[group][0])}<small>{len(items)}</small></h2><div class="hub-grid">'
-  for row in sorted(items,key=lambda r:r['keyword']):body+=f'<a class="hub-item" href="{row["path"]}" data-keyword="{esc(row["keyword"])}"><b>{esc(row["display"])}</b><span>{esc(row["heading"])}</span></a>'
+  body+=f'<section class="hub-group"><h2>{esc((scope.families(FAMILIES).get(group) or FAMILIES[group])[0])}<small>{len(items)}</small></h2><div class="hub-grid">'
+  for row in sorted(items,key=lambda r:r['keyword']):body+=f'<a class="hub-item" href="{row["path"]}" data-keyword="{esc(row["keyword"])}" data-sport="{esc(row["sport"])}" data-family="{esc(row["family"])}"><b>{esc(row["display"])}</b><span>{esc(row["heading"])}</span></a>'
   body+='</div></section>'
  body+='</div>'
- hp={'kind':'equipment','keyword':'Equipment guides','path':'/studio/equipment','title':'Basketball Camera & Equipment Guides | HoopCut Studio','description':'Explore camera, tracking, tripod and video-software workflows for recording basketball and preparing your own footage for HoopCut Studio.'}
+ hp={'kind':'equipment','keyword':'Equipment guides','path':'/studio/equipment','title':'Sports Camera, Equipment & Pricing Guides | HoopCut Studio','description':'Explore sports equipment, camera, brand and pricing guides. Prepare your own match or practice footage for HoopCut Studio.'}
  doc=sanitize_document(ui.doc(hp,body),{'display':'Equipment guides','path':'/studio/equipment'})
  doc=doc.replace('<script defer src="/assets/studio/clipping-workspace.js"></script>','').replace('</head>','<script defer src="/assets/studio/equipment-directory.js"></script></head>')
  doc=doc.replace('<a href="/studio/equipment">Equipment</a><span>/</span><span aria-current="page">Equipment guides</span>','<span aria-current="page">Equipment guides</span>')
  (ROOT/'studio/equipment.html').write_text(doc)
  # Add one stable discovery link to the existing Studio directory without changing its 107 guide records.
  hub=ROOT/'studio/index.html';original=hub.read_text();marker='id="equipment-discovery"'
- if marker not in original:
-  link=f'<aside id="equipment-discovery" class="hub-intro"><h2>Recording with your own equipment?</h2><p>{len(rows)} guides for capture, transfer and basketball editing.</p><a class="all-guides" href="/studio/equipment">Explore camera &amp; equipment guides →</a></aside>'
+ if True:
+  link=f'<aside id="equipment-discovery" class="hub-intro"><h2>Recording with your own equipment?</h2><p>{len(rows)} guides for equipment, pricing, recording and editing.</p><a class="all-guides" href="/studio/equipment">Explore camera &amp; equipment guides →</a></aside>'
+  original=re.sub(r'<aside id="equipment-discovery".*?</aside>','',original,flags=re.S)
   hub.write_text(original.replace('</main>',link+'</main>'))
  old_manifest.parent.mkdir(parents=True,exist_ok=True);old_manifest.write_text(json.dumps(rows,ensure_ascii=False,indent=2))
  print(f'Built {len(rows)} equipment keyword pages + directory; all original keyword pages preserved.')

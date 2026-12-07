@@ -1,159 +1,160 @@
 {
-  "method": "Five-word shingle Jaccard on intro, heading and three guide sections. Excludes shared UI, family text and FAQs; not whole-page similarity.",
-  "pages": 266,
-  "pairs": 35245,
-  "max": 0.3512396694214876,
-  "mean": 0.03724661411669134,
+  "method": "5-word shingle Jaccard on intro, heading and three guide modules. Excludes shared UI, family explanation, pricing calculator and FAQ; not whole-page similarity.",
+  "pages": 555,
+  "pairs": 153735,
+  "max": 0.6632124352331606,
+  "mean": 0.021134653925813224,
+  "pairs_above_0_7": 0,
   "top_pairs": [
     {
-      "similarity": 0.3512396694214876,
-      "a": "basketball equipment you need",
-      "b": "video equipment for sports"
+      "similarity": 0.6632124352331606,
+      "a": "soccer game recorder",
+      "b": "soccer hudl"
     },
     {
-      "similarity": 0.3512396694214876,
-      "a": "video camera for sport",
-      "b": "video equipment for sports"
+      "similarity": 0.6578947368421053,
+      "a": "best camera for recording football games",
+      "b": "good camera for football games"
     },
     {
-      "similarity": 0.3497942386831276,
-      "a": "best camera to record basketball games",
-      "b": "video equipment for sports"
+      "similarity": 0.6564102564102564,
+      "a": "soccer game cameras",
+      "b": "soccer camera trace"
     },
     {
-      "similarity": 0.3497942386831276,
-      "a": "sports recording camera",
-      "b": "video equipment for sports"
+      "similarity": 0.6530612244897959,
+      "a": "video camera for soccer",
+      "b": "soccer video camera"
     },
     {
-      "similarity": 0.34913793103448276,
-      "a": "best sports tracking camera",
-      "b": "ai sports camera"
+      "similarity": 0.6521739130434783,
+      "a": "best automatic tracking camera for soccer",
+      "b": "camera that follows soccer ball"
     },
     {
-      "similarity": 0.3483606557377049,
-      "a": "camera that follows you as you move",
-      "b": "clip on camera for sports"
+      "similarity": 0.6510416666666666,
+      "a": "lax hudl",
+      "b": "hudl for soccer"
     },
     {
-      "similarity": 0.3483606557377049,
-      "a": "xbotgo 4k",
-      "b": "video camera for sports recording"
+      "similarity": 0.649746192893401,
+      "a": "hudl cost per month",
+      "b": "hudl subscription cost"
     },
     {
-      "similarity": 0.34710743801652894,
-      "a": "live stream sports camera",
-      "b": "sports streaming camera"
+      "similarity": 0.6476683937823834,
+      "a": "sports cameras for football",
+      "b": "hudl sideline cameras"
     },
     {
-      "similarity": 0.3466666666666667,
-      "a": "xbotgo falcon tripod",
-      "b": "xbot go tripod"
+      "similarity": 0.6455026455026455,
+      "a": "game streaming camera",
+      "b": "best camera for game changer"
     },
     {
-      "similarity": 0.3463203463203463,
-      "a": "best ai tracking camera for sports",
-      "b": "hudl focus cameras"
+      "similarity": 0.6443298969072165,
+      "a": "xbotgo falcon discount code",
+      "b": "hudl promo code 2026"
     },
     {
-      "similarity": 0.34615384615384615,
-      "a": "camera for recording sports",
-      "b": "xbotgo falcon camera"
+      "similarity": 0.643979057591623,
+      "a": "pixellot air price",
+      "b": "hudl pricing"
     },
     {
-      "similarity": 0.3458333333333333,
-      "a": "sports streaming camera",
-      "b": "sports streaming software"
+      "similarity": 0.643979057591623,
+      "a": "veo camera price",
+      "b": "hudl focus flex cost"
     },
     {
-      "similarity": 0.345679012345679,
-      "a": "basketball game camera",
-      "b": "basketball recording camera"
+      "similarity": 0.640625,
+      "a": "baller camera",
+      "b": "hudle camera"
     },
     {
-      "similarity": 0.3446808510638298,
-      "a": "best sports video analysis tool for professional coaches",
-      "b": "pro sport camera"
+      "similarity": 0.6402116402116402,
+      "a": "volleyball camera system",
+      "b": "hudl for volleyball"
     },
     {
-      "similarity": 0.3446808510638298,
-      "a": "best basketball tracking camera",
-      "b": "basketball tracking camera"
+      "similarity": 0.6387434554973822,
+      "a": "wyscout hudl",
+      "b": "hudl instat"
     },
     {
-      "similarity": 0.3445378151260504,
-      "a": "camera for recording games",
-      "b": "automated video camera"
+      "similarity": 0.6378378378378379,
+      "a": "buy xbotgo falcon all-in-one 4k sports camera standard",
+      "b": "xbotgo falcon for sale"
     },
     {
-      "similarity": 0.3445378151260504,
-      "a": "best video camera for recording sports",
-      "b": "sport video camera"
+      "similarity": 0.6378378378378379,
+      "a": "xbotgo falcon for sale",
+      "b": "hudl store"
     },
     {
-      "similarity": 0.3442622950819672,
-      "a": "sports stats software",
-      "b": "game video camera"
+      "similarity": 0.6368421052631579,
+      "a": "trace camera soccer",
+      "b": "hudl soccer camera"
     },
     {
-      "similarity": 0.3441295546558704,
-      "a": "basketball equipment you need",
-      "b": "video camera for sport"
+      "similarity": 0.6349206349206349,
+      "a": "hudl volleyball",
+      "b": "balltime"
     },
     {
-      "similarity": 0.34334763948497854,
-      "a": "camera tracking system",
-      "b": "remote for hudl"
+      "similarity": 0.6338797814207651,
+      "a": "xbotgo falcon kickstarter",
+      "b": "xbotgo falcon release date"
     },
     {
-      "similarity": 0.3432203389830508,
-      "a": "sports video analysis app",
-      "b": "auto tracking camera mount for sports"
+      "similarity": 0.6335078534031413,
+      "a": "hudl sideline kit",
+      "b": "hudl sideline camera"
     },
     {
-      "similarity": 0.34309623430962344,
-      "a": "best camera for basketball games",
-      "b": "camera for basketball"
+      "similarity": 0.6276595744680851,
+      "a": "buy xbotgo falcon all-in-one 4k sports camera standard",
+      "b": "hudl store"
     },
     {
-      "similarity": 0.34297520661157027,
-      "a": "live stream sports camera",
-      "b": "sports streaming software"
+      "similarity": 0.6269430051813472,
+      "a": "soccer ai camera",
+      "b": "soccer tracker camera"
     },
     {
-      "similarity": 0.34297520661157027,
-      "a": "best sports recording camera",
-      "b": "download from hudl"
+      "similarity": 0.6269430051813472,
+      "a": "video camera that follows soccer ball",
+      "b": "soccer camera tracker"
     },
     {
-      "similarity": 0.34285714285714286,
-      "a": "basketball game recorder",
-      "b": "basketball recording camera"
+      "similarity": 0.625,
+      "a": "hudl production truck download",
+      "b": "hudl tutorials"
     },
     {
-      "similarity": 0.34274193548387094,
-      "a": "basketball equipment you need",
-      "b": "best camera to record basketball games"
+      "similarity": 0.62,
+      "a": "hudl subscription cost",
+      "b": "how much does hudl cost"
     },
     {
-      "similarity": 0.34274193548387094,
-      "a": "basketball equipment you need",
-      "b": "sports recording camera"
+      "similarity": 0.616580310880829,
+      "a": "veo camera price",
+      "b": "hudl focus flex camera cost"
     },
     {
-      "similarity": 0.34274193548387094,
-      "a": "video camera for sport",
-      "b": "best camera to record basketball games"
+      "similarity": 0.6134020618556701,
+      "a": "soccer field camera",
+      "b": "camera for soccer games"
     },
     {
-      "similarity": 0.34274193548387094,
-      "a": "video camera for sport",
-      "b": "sports recording camera"
+      "similarity": 0.612565445026178,
+      "a": "hudl hockey instat",
+      "b": "hudl instat hockey"
     },
     {
-      "similarity": 0.34210526315789475,
-      "a": "xbotgo falcon tripod",
-      "b": "filming tripod"
+      "similarity": 0.6108374384236454,
+      "a": "hudl cost per month",
+      "b": "how much does hudl cost"
     }
   ]
 }

@@ -258,5 +258,205 @@
   "playbook": {
     "title": "Compare the planned action with its execution",
     "body": "Start with the intended spacing and timing of a play, then review a possession in which the team attempted it. Discuss the observed decision separately from the final score. Video can support that conversation, while the playbook remains the reference for the planned action."
+  },
+  "pitch": {
+    "title": "Preserve the width of the pitch",
+    "body": "A tight view of the ball can hide the next pass, supporting run or defensive line. Test the far side of the field as well as nearby action. Keep an identifiable wide source so a later edit can show how the opportunity developed."
+  },
+  "transition": {
+    "title": "Test a reversal before trusting the tracking",
+    "body": "Record a change of possession and a long pass in your intended filming position. Inspect how the frame recovers when play moves away from the previous subject. A successful tracking demonstration with one isolated athlete is not enough to establish full-match performance."
+  },
+  "setpiece": {
+    "title": "Keep the setup to a restart",
+    "body": "A corner, free kick or similar restart begins before the ball moves. Leave enough lead-in to show positions and runs, and retain the outcome after the first contact. That context makes a short sports clip more useful than the final action alone."
+  },
+  "gridiron": {
+    "title": "Capture the formation and the end of the play",
+    "body": "For American football, a useful recording includes the pre-snap alignment, the play and its finish. Keep the wider source when preparing individual clips. An attractive close-up may leave out the receiver, block or defensive position needed to explain what happened."
+  },
+  "endzone": {
+    "title": "Use the end-zone angle for a defined review task",
+    "body": "An end-zone view can help examine spacing and movement along the field, while a sideline view provides different context. Check venue permission, stability and sightlines before setup. Label each source clearly if your staff reviews both perspectives of the same play."
+  },
+  "volley": {
+    "title": "Keep the serve and the rally connected",
+    "body": "For volleyball, include the serve, reception, set and attack when they explain the point. Test the frame with players near both sidelines and at the net. Save the whole rally before preparing a shorter excerpt for feedback or sharing."
+  },
+  "volley-stats": {
+    "title": "Use consistent volleyball event definitions",
+    "body": "A volleyball statistics workflow needs clear definitions and complete source rallies. Verify how the provider counts events and permits corrections. Do not infer a player's full performance from a montage of successful attacks or assume an export includes every underlying data field."
+  },
+  "baseball": {
+    "title": "Keep the pitch and resulting play together",
+    "body": "For baseball or softball, choose the view for the question you want to review. A batter-focused angle may miss the fielding result. Retain the relevant source sequence from preparation through the outcome, and label innings so later edits are easy to locate."
+  },
+  "rink": {
+    "title": "Check the rink's difficult sightlines",
+    "body": "For ice hockey, test reflections, protective glass and traffic around the recording position. Check visibility at both ends of the rink. A clean view of one nearby player does not establish whether the whole shift remains readable in the saved footage."
+  },
+  "hockey": {
+    "title": "Preserve movement away from the ball",
+    "body": "Field hockey footage benefits from enough width to show supporting players and defensive positions. Test the camera across the usable field, not only near the filming location. Keep the setup to a pass or shot so the final clip explains the decision."
+  },
+  "pickle": {
+    "title": "Record the point from a useful court angle",
+    "body": "For pickleball, include both sides of the net and the court areas that explain positioning. Test lobs and movement toward the baseline. A full-point source provides options for an edit without assuming that an automatic tracker recognises every part of the sport."
+  },
+  "tennis": {
+    "title": "Keep the ball trajectory and players readable",
+    "body": "For tennis, test a rally from the baseline and check the far end of the court. Choose framing that retains the bounce and the player's recovery position. Preserve complete points before making short practice or match-review clips."
+  },
+  "ski": {
+    "title": "Plan the ski viewpoint before the run",
+    "body": "A ski recording may involve a moving camera, changing light and distance from the athlete. Check the equipment's documented operating limits and local filming rules. Agree a safe position and retain the original run rather than judging a tracker from a single close pass."
+  },
+  "cricket": {
+    "title": "Choose which cricket action the view must explain",
+    "body": "A bowling view, batting review and fielding record may need different positions. Define the purpose before placing the camera, and include enough of the action to show the result. Label the source by session or over so a later clip can be identified."
+  },
+  "care": {
+    "title": "Follow the care label before cleaning sports equipment",
+    "body": "Separate removable fabric from protective components and check the manufacturer's cleaning instructions. Do not assume every pad, helmet or shoe can be machine washed or exposed to heat. Allow equipment to dry as directed before storage and inspect it for damage before reuse."
+  },
+  "fit": {
+    "title": "Use the model's fit guide rather than a universal conversion",
+    "body": "Skate and shoe sizing can vary by brand, model and fit system. Measure as the manufacturer instructs and compare both length and width. A general shoe-size conversion is only a starting point; check the return policy and obtain appropriate fitting help when needed."
+  },
+  "shoe": {
+    "title": "Choose footwear for the surface and the player's fit",
+    "body": "Check the intended playing surface, model fit and the venue's requirements before choosing sports shoes. Do not assume a shoe suits a sport because its marketing uses the word athletic. Inspect comfort and stability using the manufacturer's guidance and an appropriate fitting process."
+  },
+  "training": {
+    "title": "Give each training accessory a specific job",
+    "body": "Start with the drill or skill you plan to practise, then choose equipment that supports it. Check suitability for the players, available space and the organiser's rules. If you film the drill, keep the complete action visible so the video can support useful feedback."
+  },
+  "quote": {
+    "title": "Ask for a quote for the exact configuration",
+    "body": "Identify the product, region, number of teams or devices and required services before comparing prices. Record the currency, billing period and quote date. A camera-only price and a complete team package are not equivalent purchases, even when the headline amounts look similar."
+  },
+  "fees": {
+    "title": "Separate one-time and recurring costs",
+    "body": "List hardware, required accessories, service charges and expected ongoing storage or data costs. Check the billing term and renewal conditions in the current official offer. Keep these amounts separate so a low initial price does not hide the cost of a complete recording season."
+  },
+  "coupon": {
+    "title": "Check the discount in the official checkout",
+    "body": "A code found on a third-party list may be expired, restricted or unrelated to the product you want. Confirm eligibility and the final total through the provider before purchasing. This guide does not invent coupon codes or treat an unverified promotion as currently available."
+  },
+  "annual": {
+    "title": "Compare the same subscription period",
+    "body": "A monthly figure may be billed annually or depend on a longer commitment. Check the official terms and compare equivalent time periods, including renewal and cancellation conditions. Count the services you actually need for recording and retrieving footage rather than assuming every feature is included."
+  },
+  "purchase": {
+    "title": "Verify the seller and the included items",
+    "body": "Before buying equipment, identify the exact model, bundle contents and seller. Check the manufacturer's current warranty and return information. Compare the whole usable recording setup, including any required mount or service, rather than treating similarly named listings as identical."
+  },
+  "release": {
+    "title": "Distinguish announcement, crowdfunding and delivery",
+    "body": "An announcement date, campaign launch and first shipment are different milestones. Use dated statements from the manufacturer or the original campaign to identify which one a source describes. Do not turn an estimated delivery date into a confirmed product-release claim."
+  },
+  "trial": {
+    "title": "Check the trial terms before starting",
+    "body": "Verify duration, payment requirements, included features and what happens when the trial ends. Establish whether you can retain or export your own recordings afterwards. A trial described by an older review may not match the current offer for your region or account."
+  },
+  "package": {
+    "title": "Check what the named package includes today",
+    "body": "Package names can persist while features, limits or pricing change. Ask the provider to confirm the specific configuration and the date of the offer. Keep capture, video access, analysis and distribution requirements separate when comparing what your team needs."
+  },
+  "platform": {
+    "title": "Assign each platform feature a clear role",
+    "body": "Capture, storage, statistical analysis and sharing are different jobs. Identify which product or feature handles each step for your team. Keep access to an authorised source recording distinct from app installation or viewer access; they do not automatically grant the same permissions."
+  },
+  "library": {
+    "title": "Keep game recordings identifiable in the library",
+    "body": "Use consistent game, date and team labels, and retain the relationship between full recordings and excerpts. Check who can add, view or export each item. A well-organised library reduces the risk of editing the wrong match or losing the source behind a short clip."
+  },
+  "rights": {
+    "title": "Use the access granted to your team account",
+    "body": "Follow the provider's official options for viewing, exporting and sharing your own or authorised recordings. A viewing entitlement does not necessarily include download rights. If an export is unavailable, check with the account administrator rather than assuming another tool can unlock it."
+  },
+  "team": {
+    "title": "Agree the team's recording handoff",
+    "body": "Decide who collects the recording, checks that it is complete and passes it to the reviewer or editor. Test that process with a short file before a busy match day. Give the original a stable name so different people can locate the same source."
+  },
+  "app-release": {
+    "title": "Check the current app and device requirements",
+    "body": "Use official guidance for the app version, operating system and recording hardware involved. Test a complete save-and-transfer cycle, not only whether the app opens. Interface names and supported features can change without making older tutorials applicable to your present setup."
+  },
+  "viewing": {
+    "title": "Keep fan viewing separate from team editing",
+    "body": "A fan-facing app or television view serves a different role from a team's recording library. Use the official service for the viewing access it provides. Bring only your own or separately authorised local footage into an editing workflow, rather than assuming fan access includes source files."
+  },
+  "api-docs": {
+    "title": "Verify the documented integration before writing code",
+    "body": "Use the provider's current developer information to establish available endpoints, authentication and permitted uses. Do not infer an export API from a working website player. A local file handoff can remain separate from any future account or platform integration."
+  },
+  "wearable-data": {
+    "title": "Separate wearable measurements from the video source",
+    "body": "Wearable performance data and a match recording are different inputs. Check how the provider defines and exports measurements, and use a clear time reference if reviewing them alongside video. Do not claim that a highlight tool can reproduce a sensor's measurements from an unrelated recording."
+  },
+  "playbook-plan": {
+    "title": "Compare the planned action with the recorded attempt",
+    "body": "A play diagram is a plan; match footage is evidence of the attempt. Keep the relevant setup and outcome when discussing execution. Use video alongside the team's own terminology rather than treating an editing workflow as a replacement for a play-design application."
+  },
+  "weather": {
+    "title": "Check the exact environmental rating",
+    "body": "Consult the current documentation for the specific camera and any connected accessories. Weather resistance, water resistance and waterproof use are not interchangeable claims. Follow the stated operating and care limits rather than inferring protection from an outdoor promotional photo."
+  },
+  "mobile-file": {
+    "title": "Test the saved file on the receiving device",
+    "body": "Transfer a short recording and open it in the browser or application you intend to use. A familiar filename extension does not guarantee codec support. Keep the original and use the source workflow's supported export options if the receiving device cannot play the file."
+  },
+  "source-copy": {
+    "title": "Keep an unchanged source before editing",
+    "body": "Retain the complete recording separately from social exports and shortened copies. A reposted video may omit the action that explains the highlight. Check the beginning and end after transfer, and keep enough context to identify the match or practice session later."
+  },
+  "sport-tracking": {
+    "title": "Test the supported sport rather than a generic demonstration",
+    "body": "Use an actual sequence from the sport and venue you plan to record. Include obstruction, direction changes and action away from the initial subject. A tracker following one isolated person does not prove equivalent performance across every team sport."
+  },
+  "sport-setup": {
+    "title": "Rehearse the complete recording kit",
+    "body": "Assemble the camera, support, power and storage you plan to use, then capture and retrieve a test sequence. Check the venue's permitted position and keep access routes clear. Rehearsing the whole workflow exposes gaps that testing the camera alone can miss."
+  },
+  "sport-support": {
+    "title": "Check the support with every component attached",
+    "body": "Include the camera or phone, adapters and cables when checking load and mounting requirements. Level the view after final assembly and test the intended movement range. Choose a permitted, stable position rather than assuming maximum tripod height is the useful filming position."
+  },
+  "sport-cost": {
+    "title": "Compare the whole capture-to-file workflow",
+    "body": "Map the items and services needed to record, retain and retrieve one complete game. Use current official details for the products being compared. Different systems may place costs in hardware, subscriptions or accessories, so a feature list alone is not a like-for-like comparison."
+  },
+  "sport-motion": {
+    "title": "Watch the actual source at normal speed",
+    "body": "Use a fast movement and a crowded passage from your intended sport. Inspect whether focus, blur or abrupt pans make the action difficult to follow. A paused sharp frame or a heavily edited product demo cannot establish the usefulness of a complete match recording."
+  },
+  "sport-power": {
+    "title": "Plan for stoppages and extra playing time",
+    "body": "Estimate the recording session rather than only regulation playing time. Include warm-up, breaks and delays when testing power and storage. If external power is supported, check the arrangement before the event and keep cables from obstructing people or affecting the support."
+  },
+  "sport-stream": {
+    "title": "Retain a source when you also stream",
+    "body": "A live broadcast depends on venue connectivity as well as the camera. If supported, test simultaneous local recording and verify the saved file afterwards. A smooth live preview does not prove that the outgoing broadcast or retained match source is complete."
+  },
+  "sport-analysis": {
+    "title": "Define the review question before selecting clips",
+    "body": "Choose the action, decision or movement you want to discuss and retain enough context to explain it. Use consistent event labels and distinguish a selected highlight from a complete performance sample. Statistics require appropriate inputs beyond a collection of successful plays."
+  },
+  "drone": {
+    "title": "Check the flight rules before planning an aerial view",
+    "body": "A drone's resolution and GPS features do not establish whether filming at a sports venue is permitted. Check applicable flight rules, venue approval and the manufacturer's operating limits. Do not plan flights over players or spectators merely to obtain a dramatic camera angle."
+  },
+  "model-review": {
+    "title": "Separate a product claim from a tested result",
+    "body": "Identify the full model, recording conditions and source of each statement before comparing reviews. Prefer uncut samples from the use case you need. A marketing resolution label or an attractive compilation is not evidence of tracking, reliability or compatibility in every sport."
+  },
+  "product-name": {
+    "title": "Confirm which product the search name refers to",
+    "body": "Brand shorthand and similar model names can lead to different hardware or software. Use the manufacturer's current listing to identify the specific product before applying setup or accessory advice. Keep any unconfirmed feature out of a comparison until its source is clear."
+  },
+  "news": {
+    "title": "Use dated manufacturer information for equipment changes",
+    "body": "Check the publication date and exact model when reading equipment announcements. A new version, availability notice and independent test are different kinds of evidence. Avoid treating an older promotion or a rumour as a current specification or purchasing commitment."
   }
 }

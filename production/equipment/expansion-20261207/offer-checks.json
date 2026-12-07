@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://xbotgo.com/products/xbotgo-falcon-true-4k-ai-camera-for-team-sports.js",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://www.hudl.com/products/assist/volleyball/ai",
+    "status": 200,
+    "resolved": "https://www.hudl.com/products/assist/volleyball/ai"
+  },
+  {
+    "url": "https://traceup.com/pricing",
+    "status": 200,
+    "resolved": "https://traceup.com/pricing"
+  }
+]
