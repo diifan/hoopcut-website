@@ -90,7 +90,9 @@ def build():
  existing=json.loads((ROOT/'content/studio/keyword-copy.json').read_text())
  assert not {r['path'] for r in rows}&{r['path'] for r in existing},'Would overwrite an existing editing keyword'
  old_manifest=ROOT/'production/equipment/pages.json'
- owned={r['path'] for r in json.loads(old_manifest.read_text())} if old_manifest.exists() else {'/studio/xbotgo-chameleon'}
+ # production/ is excluded by .vercelignore; ownership must come from build-time source.
+ owned=set(json.loads((DATA/'generated-paths.json').read_text()))
+ assert owned=={r['path'] for r in rows},'Generated path ownership must match the approved keyword set'
  for row in rows:
   output=ROOT/(row['path'][1:]+'.html')
   assert not output.exists() or row['path'] in owned,('Refusing to overwrite an unowned page',output)
