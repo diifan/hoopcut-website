@@ -33,6 +33,19 @@ class Tests(unittest.TestCase):
             file.write_text(json.dumps(data))
         self.pages=json.loads((self.root/'content/shot-tracer/pages.json').read_text())
         (self.root/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://hoopcut.ai/</loc><lastmod>2026-10-01</lastmod></url></urlset>')
+    def test_withdrawn_keyword_cannot_reappear_in_build_or_preview(self):
+        slug = 'hot-shot-basketball'
+        tracer.build(self.root, preview_slugs=[slug])
+        output = self.root / f'shot-tracer/{slug}.html'
+        self.assertTrue(output.exists())
+        (self.root / 'content/shot-tracer/withdrawn-slugs.json').write_text(json.dumps([slug]))
+        tracer.build(self.root)
+        self.assertFalse(output.exists())
+        self.assertNotIn(slug, (self.root / 'sitemap.xml').read_text())
+        self.assertNotIn(slug, {p['slug'] for p in tracer.load_pages(self.root)})
+        with self.assertRaises(ValueError):
+            tracer.build(self.root, preview_slugs=[slug])
+
     def test_tool_contract_and_idempotence(self):
         tracer.build(self.root);first=(self.root/'shot-tracer.html').read_bytes();sitemap=(self.root/'sitemap.xml').read_bytes()
         tracer.build(self.root);self.assertEqual(first,(self.root/'shot-tracer.html').read_bytes());self.assertEqual(sitemap,(self.root/'sitemap.xml').read_bytes())

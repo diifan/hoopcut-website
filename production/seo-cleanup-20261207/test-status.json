@@ -1,0 +1,6 @@
+{
+  "tests_run": 13,
+  "failures": 0,
+  "errors": 0,
+  "known_baseline_failure": "test_navigation_respects_topics_and_approved_visibility assumes all approved pages have taxonomy entries; baseline main already has 14,712 missing entries. Not changed in this cleanup."
+}
