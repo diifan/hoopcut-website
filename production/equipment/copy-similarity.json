@@ -1,0 +1,159 @@
+{
+  "method": "Five-word shingle Jaccard on intro, heading and three guide sections. Excludes shared UI, family text and FAQs; not whole-page similarity.",
+  "pages": 266,
+  "pairs": 35245,
+  "max": 0.3512396694214876,
+  "mean": 0.03724661411669134,
+  "top_pairs": [
+    {
+      "similarity": 0.3512396694214876,
+      "a": "basketball equipment you need",
+      "b": "video equipment for sports"
+    },
+    {
+      "similarity": 0.3512396694214876,
+      "a": "video camera for sport",
+      "b": "video equipment for sports"
+    },
+    {
+      "similarity": 0.3497942386831276,
+      "a": "best camera to record basketball games",
+      "b": "video equipment for sports"
+    },
+    {
+      "similarity": 0.3497942386831276,
+      "a": "sports recording camera",
+      "b": "video equipment for sports"
+    },
+    {
+      "similarity": 0.34913793103448276,
+      "a": "best sports tracking camera",
+      "b": "ai sports camera"
+    },
+    {
+      "similarity": 0.3483606557377049,
+      "a": "camera that follows you as you move",
+      "b": "clip on camera for sports"
+    },
+    {
+      "similarity": 0.3483606557377049,
+      "a": "xbotgo 4k",
+      "b": "video camera for sports recording"
+    },
+    {
+      "similarity": 0.34710743801652894,
+      "a": "live stream sports camera",
+      "b": "sports streaming camera"
+    },
+    {
+      "similarity": 0.3466666666666667,
+      "a": "xbotgo falcon tripod",
+      "b": "xbot go tripod"
+    },
+    {
+      "similarity": 0.3463203463203463,
+      "a": "best ai tracking camera for sports",
+      "b": "hudl focus cameras"
+    },
+    {
+      "similarity": 0.34615384615384615,
+      "a": "camera for recording sports",
+      "b": "xbotgo falcon camera"
+    },
+    {
+      "similarity": 0.3458333333333333,
+      "a": "sports streaming camera",
+      "b": "sports streaming software"
+    },
+    {
+      "similarity": 0.345679012345679,
+      "a": "basketball game camera",
+      "b": "basketball recording camera"
+    },
+    {
+      "similarity": 0.3446808510638298,
+      "a": "best sports video analysis tool for professional coaches",
+      "b": "pro sport camera"
+    },
+    {
+      "similarity": 0.3446808510638298,
+      "a": "best basketball tracking camera",
+      "b": "basketball tracking camera"
+    },
+    {
+      "similarity": 0.3445378151260504,
+      "a": "camera for recording games",
+      "b": "automated video camera"
+    },
+    {
+      "similarity": 0.3445378151260504,
+      "a": "best video camera for recording sports",
+      "b": "sport video camera"
+    },
+    {
+      "similarity": 0.3442622950819672,
+      "a": "sports stats software",
+      "b": "game video camera"
+    },
+    {
+      "similarity": 0.3441295546558704,
+      "a": "basketball equipment you need",
+      "b": "video camera for sport"
+    },
+    {
+      "similarity": 0.34334763948497854,
+      "a": "camera tracking system",
+      "b": "remote for hudl"
+    },
+    {
+      "similarity": 0.3432203389830508,
+      "a": "sports video analysis app",
+      "b": "auto tracking camera mount for sports"
+    },
+    {
+      "similarity": 0.34309623430962344,
+      "a": "best camera for basketball games",
+      "b": "camera for basketball"
+    },
+    {
+      "similarity": 0.34297520661157027,
+      "a": "live stream sports camera",
+      "b": "sports streaming software"
+    },
+    {
+      "similarity": 0.34297520661157027,
+      "a": "best sports recording camera",
+      "b": "download from hudl"
+    },
+    {
+      "similarity": 0.34285714285714286,
+      "a": "basketball game recorder",
+      "b": "basketball recording camera"
+    },
+    {
+      "similarity": 0.34274193548387094,
+      "a": "basketball equipment you need",
+      "b": "best camera to record basketball games"
+    },
+    {
+      "similarity": 0.34274193548387094,
+      "a": "basketball equipment you need",
+      "b": "sports recording camera"
+    },
+    {
+      "similarity": 0.34274193548387094,
+      "a": "video camera for sport",
+      "b": "best camera to record basketball games"
+    },
+    {
+      "similarity": 0.34274193548387094,
+      "a": "video camera for sport",
+      "b": "sports recording camera"
+    },
+    {
+      "similarity": 0.34210526315789475,
+      "a": "xbotgo falcon tripod",
+      "b": "filming tripod"
+    }
+  ]
+}

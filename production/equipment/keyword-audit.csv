@@ -1,0 +1,830 @@
+keyword,volume,sub_intent,source_row_id,equipment_route,equipment_reason,proposed_path
+balltime,6600,product_discovery,284,other-sport,产品主要运动场景待核实，不能默认篮球兼容,
+soccer camera,1900,product_discovery,3067,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+qwikcut login,1300,official_navigation,5349,official-navigation,登录、注册或官方客服，应直达官方服务,
+best camera for sports videography,1000,product_comparison,6335,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-camera-for-sports-videography
+rapid web app,1000,product_discovery,7228,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+best video camera for sports,720,product_comparison,9600,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-video-camera-for-sports
+football app,720,product_discovery,9958,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+sports video camera,720,product_discovery,10227,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-video-camera
+balltime login,590,official_navigation,15143,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl login,110000,official_navigation,15864,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl sign in,5400,official_navigation,15866,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl football,5400,product_discovery,15867,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl join team,4400,product_discovery,15868,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl fan app,3600,product_discovery,15870,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl valuation funding history billion,2900,product_discovery,15871,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl ',2900,product_discovery,15873,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl instat,2900,product_discovery,15874,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl.com login,2400,official_navigation,15875,official-navigation,登录、注册或官方客服，应直达官方服务,
+fan.hudl.com,2400,product_discovery,15876,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl focus,1900,product_discovery,15877,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-focus
+hudl log in,1900,official_navigation,15878,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl on tv,1900,product_discovery,15879,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl camera,1600,product_discovery,15880,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-camera
+hudl careers,1600,product_discovery,15881,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl com join team,1600,product_discovery,15883,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl.com/jointeam,1600,product_discovery,15884,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl login in,1600,official_navigation,15885,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl jobs,1300,product_discovery,15886,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl fan login,1300,official_navigation,15888,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl sign up,1000,product_discovery,15889,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl instat hockey,880,product_discovery,15894,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl team,880,product_discovery,15895,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl support,880,product_support,15897,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl login.com,880,official_navigation,15899,official-navigation,登录、注册或官方客服，应直达官方服务,
+vcloud hudl,720,product_discovery,15900,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl volleyball,720,product_discovery,15901,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl com jointeam,720,product_discovery,15902,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl assist,590,product_discovery,15903,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl library,590,product_discovery,15904,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl sideline,590,product_discovery,15906,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl remote,590,product_discovery,15907,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-remote
+volleymetrics hudl,480,product_discovery,15909,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl classic,480,product_discovery,15910,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl promo code,480,product_discovery,15916,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl company legal operations team size,480,product_discovery,15917,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl sportscode,480,product_discovery,15918,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-sportscode
+hudl vcloud,480,product_discovery,15919,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl login player,480,official_navigation,15920,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl team login,390,official_navigation,15922,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl.com/join team,390,product_discovery,15926,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl pricing,390,pricing,15927,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl team code,390,product_discovery,15929,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl titan,320,product_discovery,15931,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl/join team,320,product_discovery,15932,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl for athletes,320,product_discovery,15933,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl account,320,product_discovery,15935,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl join,320,product_discovery,15936,official-navigation,登录、注册或官方客服，应直达官方服务,
+team hudl,320,product_discovery,15938,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl soccer,320,product_discovery,15939,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+fan hudl live,320,product_discovery,15940,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl endzone camera,320,product_discovery,15941,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl cameras,320,product_discovery,15942,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-cameras
+hudl login com,320,official_navigation,15943,official-navigation,登录、注册或官方客服，应直达官方服务,
+sideline hudl,320,product_discovery,15944,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+app.hudl,320,product_discovery,15945,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl support phone number,320,official_navigation,15946,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl focus flex,320,product_discovery,15947,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl focus camera,320,product_discovery,15948,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-focus-camera
+hudl job openings,320,product_discovery,15949,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl/join,320,product_discovery,15951,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl lincoln ne,320,product_discovery,15952,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl discount code,320,product_comparison,15953,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl contact number,320,product_discovery,15955,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl code,260,product_discovery,15956,official-navigation,登录、注册或官方客服，应直达官方服务,
+join hudl,260,product_discovery,15957,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl/jointeam,260,product_discovery,15958,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl.com/jointeam hudl.com/jointeam,260,product_discovery,15965,official-navigation,登录、注册或官方客服，应直达官方服务,
+login hudl,260,official_navigation,15966,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl login coach,260,official_navigation,15968,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl support number,260,product_support,15969,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl instat login,260,official_navigation,15970,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl production truck,260,product_discovery,15971,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl headquarters,260,product_discovery,15972,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+creating a hudl account,260,product_discovery,15975,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl admin,260,product_discovery,15976,official-navigation,登录、注册或官方客服，应直达官方服务,
+sign up for hudl,260,product_discovery,15978,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl customer service phone number,260,official_navigation,15980,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl coupon code,260,product_discovery,15982,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl focus login,210,official_navigation,15988,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl support phone number 24/7,210,official_navigation,15990,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl cost,210,pricing,15992,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl.com jointeam,210,product_discovery,15993,official-navigation,登录、注册或官方客服，应直达官方服务,
+volleymetrics by hudl,210,product_discovery,15994,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl for volleyball,210,product_discovery,15995,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl.con/jointeam,210,product_discovery,15996,official-navigation,登录、注册或官方客服，应直达官方服务,
+ridge view hudl fan,210,product_discovery,15998,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+remote for hudl,210,product_discovery,15999,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/remote-for-hudl
+hudl create account,210,product_discovery,16000,official-navigation,登录、注册或官方客服，应直达官方服务,
+make a hudl account,210,product_discovery,16001,official-navigation,登录、注册或官方客服，应直达官方服务,
+instat hudl,210,product_discovery,16004,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl coach login,210,official_navigation,16005,official-navigation,登录、注册或官方客服，应直达官方服务,
+how much does hudl cost,210,pricing,16007,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl join team code,210,product_discovery,16008,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl customer service,210,official_navigation,16009,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl iq,210,product_discovery,16011,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl ticketing,210,product_discovery,16012,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+join team hudl,210,product_discovery,16015,official-navigation,登录、注册或官方客服，应直达官方服务,
+metter high school hudl,170,product_discovery,16022,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl for baseball,170,product_discovery,16025,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl athletes,170,product_discovery,16029,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl cam,170,product_discovery,16030,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-cam
+hudl playbook,170,product_discovery,16032,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl in stat,170,product_discovery,16035,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl customer support,170,product_support,16037,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl.join,170,product_discovery,16038,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl subscription,170,pricing,16039,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl wrestling,170,product_discovery,16040,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl internships,170,product_discovery,16041,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+video hudl,170,product_discovery,16044,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl on youtube,140,product_discovery,16049,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl instat hockey login,140,official_navigation,16050,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl baseball,140,product_discovery,16052,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl for soccer,140,product_discovery,16053,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl bluetooth remote,140,product_discovery,16057,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-bluetooth-remote
+cost of hudl,140,pricing,16060,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl omaha,140,product_discovery,16064,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl jointeam,140,product_discovery,16066,official-navigation,登录、注册或官方客服，应直达官方服务,
+download from hudl,140,product_discovery,16069,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/download-from-hudl
+https://vcloud.hudl.com/auth/code,140,product_discovery,16071,official-navigation,登录、注册或官方客服，应直达官方服务,
+titan hudl,140,product_discovery,16074,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+join hudl team,140,product_discovery,16075,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl fa,140,product_discovery,16076,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl focus app,140,product_discovery,16082,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+https://www.hudl.com/jointeam,140,product_discovery,16084,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl upload,140,product_discovery,16085,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-upload
+create hudl account,140,product_discovery,16088,official-navigation,登录、注册或官方客服，应直达官方服务,
+baseball hudl,140,product_discovery,16089,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl hockey,140,product_discovery,16090,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+how much is hudl,140,product_discovery,16091,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl fan subscription,110,pricing,16094,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl basketball login,110,official_navigation,16096,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl volleymetrics,110,product_discovery,16097,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl flex camera,110,product_discovery,16098,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+you tube hudl,110,product_discovery,16101,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl come jointeam,110,product_discovery,16103,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl subscription cost,110,pricing,16108,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl focus flex camera,110,product_discovery,16109,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+create a hudl account,110,product_discovery,16111,official-navigation,登录、注册或官方客服，应直达官方服务,
+download hudl,110,product_discovery,16113,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl vcloud login,110,official_navigation,16115,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl downloader,110,product_discovery,16116,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-downloader
+hudl academy,110,product_discovery,16120,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl create an account,110,product_discovery,16122,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl remote control,110,product_discovery,16123,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-remote-control
+hudl for fans,110,product_discovery,16126,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl sportscode download,110,product_discovery,16128,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-sportscode-download
+lax hudl,110,product_discovery,16129,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl.join/team,110,product_discovery,16131,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl ipo,110,product_discovery,16133,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+vcloud hudl com,110,product_discovery,16135,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl sideline camera,110,product_discovery,16136,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+https vcloud hudl com auth code,110,product_discovery,16138,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl valuation,110,product_discovery,16140,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl lacrosse,110,product_discovery,16141,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl instat basketball,110,product_discovery,16145,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-instat-basketball
+does hudl cost money,90,pricing,16146,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl tv app,90,product_discovery,16147,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl nebraska,90,product_discovery,16149,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+https www hudl com login,90,official_navigation,16151,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl end zone camera,90,product_discovery,16152,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+how much is a hudl,90,product_discovery,16155,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl.com/join,90,product_discovery,16159,official-navigation,登录、注册或官方客服，应直达官方服务,
+vcloud hudl com auth code,90,product_discovery,16161,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl focus point,90,product_discovery,16163,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl.comjointeam,90,product_discovery,16166,official-navigation,登录、注册或官方客服，应直达官方服务,
+production truck hudl,90,product_discovery,16169,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+shop hudl,90,product_discovery,16171,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl.instat,90,product_discovery,16173,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl promo code 2025,90,product_discovery,16175,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl help,90,product_discovery,16177,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl.come/jointeam,90,product_discovery,16179,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl shop,90,product_discovery,16180,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl portable camera,90,product_discovery,16181,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-portable-camera
+registration page: https://www.hudl.com/jointeam,90,product_discovery,16182,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl balltime,90,product_discovery,16183,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl focus indoor camera,90,product_discovery,16185,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-focus-indoor-camera
+hudl focus indoor,90,product_discovery,16186,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-focus-indoor
+hudl focus cameras,90,product_discovery,16189,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-focus-cameras
+hudl join a team,90,product_discovery,16190,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl classic login,90,official_navigation,16193,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl com join team code,90,product_discovery,16194,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl recruit login,90,official_navigation,16195,official-navigation,登录、注册或官方客服，应直达官方服务,
+is hudl down,90,product_discovery,16196,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl focus outdoor camera,90,product_discovery,16198,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl team join,90,product_discovery,16199,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl recovery app,90,product_discovery,16200,official-navigation,登录、注册或官方客服，应直达官方服务,
+soccer hudl,90,product_discovery,16206,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl competitors,90,product_discovery,16208,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-competitors
+hudl.com join team,90,product_discovery,16211,official-navigation,登录、注册或官方客服，应直达官方服务,
+how much is a hudl subscription,70,pricing,16214,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl sideline cost,70,pricing,16218,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl join code,70,product_discovery,16219,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl sportscode downloads,70,product_discovery,16221,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-sportscode-downloads
+hudl high school basketball,70,product_discovery,16222,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-high-school-basketball
+hudl student login,70,official_navigation,16223,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl login team,70,official_navigation,16225,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl headquarters locati0n,70,product_discovery,16228,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl sideline support,70,product_support,16231,official-navigation,登录、注册或官方客服，应直达官方服务,
+how to use hudl,70,product_support,16232,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+central valley hudl,70,product_discovery,16234,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+www fan hudl,70,product_discovery,16236,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl revenue,70,product_discovery,16240,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl app download,70,product_discovery,16241,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl assist pricing,70,pricing,16244,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hockey hudl,70,product_discovery,16248,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl v cloud,70,product_discovery,16250,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl gan,70,product_discovery,16253,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+fam.hudl,70,product_discovery,16257,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl support phone number 24 7,70,official_navigation,16258,official-navigation,登录、注册或官方客服，应直达官方服务,
+vcloud.hudl.com,70,product_discovery,16260,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+sign in hudl,70,official_navigation,16261,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl free trial,70,product_comparison,16270,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+ecnl hudl,70,product_discovery,16271,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+how do you make a hudl account,70,product_discovery,16272,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl softball,70,product_discovery,16274,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+corey barber hudl,70,product_discovery,16278,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl com sign in,70,official_navigation,16279,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl exchange,70,product_discovery,16280,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl camera system,70,product_discovery,16281,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-camera-system
+instat hudl hockey,70,product_discovery,16283,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl guest,70,product_discovery,16284,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl soccer camera,70,product_discovery,16286,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl focus flex cost,70,pricing,16289,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl promo code 2026,70,product_discovery,16290,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+wyscout hudl,70,product_discovery,16294,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl studio,70,product_discovery,16296,brand-navigation-or-review,具体品牌功能尚未核实，不应与 HoopCut Studio 混同,
+phone number for hudl support phone number 24 7,70,official_navigation,16298,official-navigation,登录、注册或官方客服，应直达官方服务,
+contact hudl,70,product_discovery,16301,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl store,70,product_discovery,16303,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl packages,70,product_discovery,16304,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl/jointeam.com,70,product_discovery,16310,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl hockey instat,50,product_discovery,16314,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl fast draw,50,product_discovery,16318,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+when was hudl created,50,product_discovery,16320,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl fastdraw,50,product_discovery,16321,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+contact hudl support,50,product_support,16322,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl library login,50,official_navigation,16324,official-navigation,登录、注册或官方客服，应直达官方服务,
+vcloud.hudl.com/auth/code,50,product_discovery,16325,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl registration,50,product_discovery,16333,official-navigation,登录、注册或官方客服，应直达官方服务,
+lakeland hudl,50,product_discovery,16337,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl/fan.com,50,product_discovery,16338,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl volleyball live,50,product_discovery,16340,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+vcloud hudl login,50,official_navigation,16343,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl volleyball stats,50,product_discovery,16348,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl wyscout login,50,official_navigation,16350,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl fan app download,50,product_discovery,16351,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+what's hudl,50,product_discovery,16355,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+jobs at hudl,50,product_discovery,16358,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl focus camera price,50,pricing,16359,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl fanpage,50,product_discovery,16360,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl baseball camera,50,product_discovery,16361,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl comjointeam,50,product_discovery,16362,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl tripod,50,product_discovery,16363,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-tripod
+hudl prices,50,product_comparison,16364,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl sideline app,50,product_discovery,16369,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl flex,50,product_discovery,16370,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl cost per month,50,pricing,16371,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+mount vernon hudl,50,product_discovery,16377,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl reports,50,product_discovery,16378,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl focus flex price,50,pricing,16385,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl assist football,50,product_discovery,16389,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hudl customer support phone number live person,50,official_navigation,16391,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl. com/jointeam,50,product_discovery,16398,official-navigation,登录、注册或官方客服，应直达官方服务,
+log in hudl,50,official_navigation,16402,official-navigation,登录、注册或官方客服，应直达官方服务,
+balltime hudl,50,product_discovery,16405,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl sideline setup,50,product_support,16406,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl admin login,50,official_navigation,16407,official-navigation,登录、注册或官方客服，应直达官方服务,
+download hudl app,50,product_discovery,16410,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+join hudl with team code,50,product_discovery,16411,official-navigation,登录、注册或官方客服，应直达官方服务,
+new hudl,50,product_discovery,16416,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl assist plus,50,product_discovery,16418,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+promo code for hudl,50,product_discovery,16421,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl titan login,50,official_navigation,16422,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl tv login,50,official_navigation,16424,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl on ipad,50,product_discovery,16428,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-on-ipad
+download hudl videos free,50,product_comparison,16430,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/download-hudl-videos-free
+join a team hudl,50,product_discovery,16433,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl support email,50,product_support,16437,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl join team login,50,official_navigation,16438,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl support phone number live person,50,official_navigation,16439,official-navigation,登录、注册或官方客服，应直达官方服务,
+jae lamar hudl,50,product_discovery,16442,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl code login,50,official_navigation,16444,official-navigation,登录、注册或官方客服，应直达官方服务,
+do you have to pay for hudl,50,product_discovery,16447,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+https://hudl.com/jointeam,50,product_discovery,16456,official-navigation,登录、注册或官方客服，应直达官方服务,
+www.hudl/jointeam,50,product_discovery,16457,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl focus flex camera cost,50,pricing,16459,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl player account,50,product_discovery,16460,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl address,50,product_discovery,16462,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+https://www.hudl.com login,50,official_navigation,16468,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl career,50,product_discovery,16472,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+pvi hudl,50,product_discovery,16473,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+https vcloud hudl com login,50,official_navigation,16474,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudle camera,50,product_discovery,16475,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl camera price,40,pricing,16478,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl assist cost,40,pricing,16479,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+call hudl support phone number 24 7,40,official_navigation,16483,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl software,40,product_discovery,16488,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-software
+hudl boys basketball,40,product_discovery,16490,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-boys-basketball
+hudl sideline cameras,40,product_discovery,16493,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+https vcloud hudl com,40,product_discovery,16499,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+fan hudl login,40,official_navigation,16504,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl tutorials,40,product_discovery,16507,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl.comjoin/team,40,product_discovery,16508,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl.com sign up,40,product_discovery,16512,official-navigation,登录、注册或官方客服，应直达官方服务,
+vcloud.hudl,40,product_discovery,16529,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+app hudl com join team,40,product_discovery,16530,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl endzone camera setup,40,product_support,16535,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+when did hudl come out,40,product_discovery,16544,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+does hudl show who viewed your profile,40,product_discovery,16547,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+library hudl,40,product_discovery,16549,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl play tools,40,product_discovery,16553,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+how much is hudl subscription,40,pricing,16554,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl.join team,40,product_discovery,16559,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl production truck download,40,product_discovery,16562,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl assit,40,product_discovery,16575,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl basketball live,40,product_discovery,16580,brand-navigation-or-review,观看直播应由官方赛事/直播入口承接,
+hudl.jointeam,40,product_discovery,16581,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl stock,40,product_discovery,16588,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl signup,40,product_discovery,16589,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl api,40,product_discovery,16592,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl login code,40,official_navigation,16594,official-navigation,登录、注册或官方客服，应直达官方服务,
+login to hudl,40,official_navigation,16600,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl register,40,product_discovery,16601,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl support contact,40,product_support,16604,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl signal,40,product_discovery,16605,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl not fan,40,product_discovery,16611,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl price,40,pricing,16615,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+team hudl login,40,official_navigation,16617,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl sideline kit,40,product_discovery,16618,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl fan promo code,40,product_discovery,16629,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+hudl coaches login,40,official_navigation,16634,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl ceo,40,product_discovery,16637,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+hudl fastmodel,40,product_discovery,16638,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+endzone camera hudl,40,product_discovery,16639,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+palmyra hudl,40,product_discovery,16640,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl ipad,40,product_discovery,16642,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-ipad
+https//vcloud.hudl.com/auth/code,40,product_discovery,16643,official-navigation,登录、注册或官方客服，应直达官方服务,
+hudl app for tv,40,product_discovery,16646,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl wimu,40,product_discovery,16649,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl silver package,40,product_discovery,16651,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+hudl focus outdoor,30,product_discovery,16653,brand-navigation-or-review,品牌平台导航或缺少篮球/器材使用语境，需进一步核实,
+xbotgo,8100,product_discovery,16680,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo
+xbotgo chameleon,5400,product_discovery,16694,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-chameleon
+cameras in sport,4400,product_discovery,16702,ready,篮球或通用拍摄器材/视频工作流相关,/studio/cameras-in-sport
+sports camera,3600,product_discovery,16714,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-camera
+sport camera,2400,product_discovery,16761,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sport-camera
+xbotgo falcon,1900,product_discovery,16813,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-falcon
+regulation basketball hoop height,1600,product_discovery,16853,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+how high is a nba basketball hoop,1300,product_discovery,16871,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+xbotgo camera,1300,product_discovery,16892,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-camera
+sports cameras,1000,product_discovery,17012,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-cameras
+what is ptz camera,880,product_discovery,17068,ready,篮球或通用拍摄器材/视频工作流相关,/studio/what-is-ptz-camera
+trace camera soccer,880,product_discovery,17089,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+nba basketball hoop specifications,720,product_discovery,17141,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+sport video camera,720,product_discovery,17222,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sport-video-camera
+veo go,720,product_discovery,17234,ready,篮球或通用拍摄器材/视频工作流相关,/studio/veo-go
+falcon camera,720,product_discovery,17254,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+tennis tv app,720,product_discovery,17268,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+how high are regulation basketball hoops,590,product_discovery,17276,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+xbotgo falcon review,590,product_comparison,17290,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-falcon-review
+tracking camera,590,product_discovery,17305,ready,篮球或通用拍摄器材/视频工作流相关,/studio/tracking-camera
+sports tracking camera,590,product_discovery,17318,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-tracking-camera
+volleyball camera,480,product_discovery,17418,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+camera sport,480,product_discovery,17423,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-sport
+veo camera price,480,pricing,17456,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+xbotgo falcon camera,480,product_discovery,17491,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-falcon-camera
+ai powered sports camera,480,product_discovery,17559,ready,篮球或通用拍摄器材/视频工作流相关,/studio/ai-powered-sports-camera
+how high is a standard basketball hoop,390,product_discovery,17612,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+canon 4k resolution camera,390,product_discovery,17613,ready,篮球或通用拍摄器材/视频工作流相关,/studio/canon-4k-resolution-camera
+ai sports camera,390,product_discovery,17617,ready,篮球或通用拍摄器材/视频工作流相关,/studio/ai-sports-camera
+best tracking video camera for sports,390,product_comparison,17621,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-tracking-video-camera-for-sports
+sports tracking software,390,product_discovery,17629,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-tracking-software
+baseball camera,390,product_discovery,17630,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+sport recording camera,390,product_discovery,17667,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sport-recording-camera
+football camera,390,product_discovery,17676,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+soccer video camera,390,product_discovery,17683,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+sports videographer camera,390,product_discovery,17692,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-videographer-camera
+soccer cameras,390,product_discovery,17718,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+basketball hoop size nba,320,product_discovery,17769,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+good video camera for sports,320,product_discovery,17823,ready,篮球或通用拍摄器材/视频工作流相关,/studio/good-video-camera-for-sports
+sports action cameras,320,product_discovery,17837,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-action-cameras
+video equipment for sports,320,product_discovery,17866,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-equipment-for-sports
+basketball camera,320,product_discovery,17868,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-camera
+what the height of basketball hoop,320,product_discovery,17870,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+camera soccer,320,product_discovery,17891,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+how big is a regulation basketball hoop,320,product_discovery,17901,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+how tall are basketball hoops in the nba,320,product_discovery,17904,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+blue phone ai camera,320,product_discovery,17920,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+video camera for sports,320,product_discovery,17944,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-camera-for-sports
+basketball hoop length,320,product_discovery,17958,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+camera for sports,320,product_discovery,17974,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-for-sports
+sport cameras,320,product_discovery,17981,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sport-cameras
+how high is the rim of a basketball hoop,260,product_discovery,18014,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+xbotgo falcon pricing,260,pricing,18057,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+sports recording camera,260,product_discovery,18079,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-recording-camera
+xbot camera,260,product_discovery,18103,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+xbotgo chameleon review,260,product_comparison,18127,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-chameleon-review
+how do you clean hockey equipment,260,product_discovery,18135,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+xbotgo login,260,official_navigation,18170,official-navigation,登录、注册或官方客服，应直达官方服务,
+how high are the basketball hoops in the nba,260,product_discovery,18200,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+camera for recording soccer games,260,product_discovery,18205,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+standard height for basketball hoop,260,product_discovery,18258,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+xbotgo chameleon ai sports camera,260,product_discovery,18277,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-chameleon-ai-sports-camera
+camera israel live,210,product_discovery,18305,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+regulation for basketball hoop height,210,product_discovery,18334,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+x camera,210,product_discovery,18347,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+soccer camera tracking,210,product_discovery,18416,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+sports camera tracking,210,product_discovery,18453,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-camera-tracking
+xbotgo chameleon ai auto sports motion camera,210,product_discovery,18460,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-chameleon-ai-auto-sports-motion-camera
+sports video cameras,210,product_discovery,18475,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-video-cameras
+xbotgo ai sports gimbal,210,product_discovery,18490,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-ai-sports-gimbal
+soccer recording camera,210,product_discovery,18504,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+camera to record soccer games,210,product_discovery,18528,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+ai tracking camera,210,product_discovery,18536,ready,篮球或通用拍摄器材/视频工作流相关,/studio/ai-tracking-camera
+camera for soccer games,210,product_discovery,18565,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+auto tracking camera for basketball,210,product_discovery,18568,ready,篮球或通用拍摄器材/视频工作流相关,/studio/auto-tracking-camera-for-basketball
+auto tracking camera for sports,210,product_discovery,18577,ready,篮球或通用拍摄器材/视频工作流相关,/studio/auto-tracking-camera-for-sports
+xbotgo reviews,210,product_comparison,18598,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-reviews
+video camera for recording sports,210,product_discovery,18632,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-camera-for-recording-sports
+different size basketballs,210,product_discovery,18637,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+good sports video camera,210,product_discovery,18638,ready,篮球或通用拍摄器材/视频工作流相关,/studio/good-sports-video-camera
+soccer camera system,170,product_discovery,18669,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+auto tracking sports camera,170,product_discovery,18691,ready,篮球或通用拍摄器材/视频工作流相关,/studio/auto-tracking-sports-camera
+rugby camera,170,product_discovery,18704,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+ai camera tracking,170,product_discovery,18707,ready,篮球或通用拍摄器材/视频工作流相关,/studio/ai-camera-tracking
+soccer camera tracker,170,product_discovery,18716,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+motion following camera,170,product_discovery,18724,ready,篮球或通用拍摄器材/视频工作流相关,/studio/motion-following-camera
+ai sports cameras,170,product_discovery,18729,ready,篮球或通用拍摄器材/视频工作流相关,/studio/ai-sports-cameras
+camera to record basketball games,170,product_discovery,18732,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-to-record-basketball-games
+how high is the standard basketball hoop,170,product_discovery,18744,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+best camera for game changer,170,product_comparison,18747,unrelated-or-ambiguous,品牌、产品版本或游戏/篮球语境待核实,
+xbotgo app,170,product_discovery,18753,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-app
+washing hockey equipment,170,product_discovery,18768,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+xbotgo nt4 tripod,170,product_discovery,18784,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-nt4-tripod
+football tracking camera,170,product_discovery,18791,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+veo camera cost,170,pricing,18800,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+basketball tracking camera,170,product_discovery,18802,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-tracking-camera
+basketball hoop specs,170,product_discovery,18809,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+hockey camera,170,product_discovery,18818,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+ai tracking camera for sports,170,product_discovery,18828,ready,篮球或通用拍摄器材/视频工作流相关,/studio/ai-tracking-camera-for-sports
+camera for recording sports,170,product_discovery,18855,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-for-recording-sports
+live israel cameras,170,product_discovery,18860,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+what height is a regulation basketball hoop,170,product_discovery,18871,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+xbotgo app 4.0,170,product_discovery,18893,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-app-4-0
+cameras that track movement,170,product_discovery,18919,ready,篮球或通用拍摄器材/视频工作流相关,/studio/cameras-that-track-movement
+soccer tracking camera,170,product_discovery,18962,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+nba arena camera ai,170,product_discovery,18977,unrelated-or-ambiguous,品牌、产品版本或游戏/篮球语境待核实,
+xbotgo tripod,170,product_discovery,18992,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-tripod
+sport tracking camera,140,product_discovery,19029,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sport-tracking-camera
+game recording device,140,product_discovery,19044,ready,篮球或通用拍摄器材/视频工作流相关,/studio/game-recording-device
+ball tracking camera,140,product_discovery,19051,ready,篮球或通用拍摄器材/视频工作流相关,/studio/ball-tracking-camera
+ai camera for sports,140,product_discovery,19055,ready,篮球或通用拍摄器材/视频工作流相关,/studio/ai-camera-for-sports
+best camera for recording basketball games,140,product_comparison,19061,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-camera-for-recording-basketball-games
+basketball hoop height for 7 year olds,140,product_discovery,19063,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+camera for basketball games,140,product_discovery,19087,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-for-basketball-games
+best soccer cameras,140,product_comparison,19093,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best auto tracking camera for sports,140,product_comparison,19116,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-auto-tracking-camera-for-sports
+trace camera for soccer,140,product_discovery,19137,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+xbotgo falcon price,140,pricing,19159,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+automated sports camera,140,product_discovery,19164,ready,篮球或通用拍摄器材/视频工作流相关,/studio/automated-sports-camera
+best camera to record soccer games,140,product_comparison,19165,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+trace vs veo,140,product_comparison,19180,other-sport,产品主要运动场景待核实，不能默认篮球兼容,
+xbotgo review,140,product_comparison,19188,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-review
+robotic cameras for sports,140,product_discovery,19246,ready,篮球或通用拍摄器材/视频工作流相关,/studio/robotic-cameras-for-sports
+best app to watch live soccer,140,product_comparison,19291,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+cameras for sports videography,140,product_discovery,19322,ready,篮球或通用拍摄器材/视频工作流相关,/studio/cameras-for-sports-videography
+megalodon camera,140,product_discovery,19375,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+clip on camera for sports,140,product_discovery,19388,ready,篮球或通用拍摄器材/视频工作流相关,/studio/clip-on-camera-for-sports
+match camera,140,product_discovery,19392,ready,篮球或通用拍摄器材/视频工作流相关,/studio/match-camera
+automatic tracking camera for sports,140,product_discovery,19393,ready,篮球或通用拍摄器材/视频工作流相关,/studio/automatic-tracking-camera-for-sports
+follow camera,140,product_discovery,19415,ready,篮球或通用拍摄器材/视频工作流相关,/studio/follow-camera
+height of nba basketball hoop,140,product_discovery,19418,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+best camera to record basketball games,140,product_comparison,19442,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-camera-to-record-basketball-games
+baseball streaming camera,140,product_discovery,19449,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+camera football,140,product_discovery,19459,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+trace camera reviews,140,product_comparison,19483,other-sport,产品主要运动场景待核实，不能默认篮球兼容,
+xbotgo chameleon reviews,140,product_comparison,19497,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-chameleon-reviews
+rugby video camera,140,product_discovery,19502,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+sports video recorder,140,product_discovery,19520,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-video-recorder
+tracking video camera for sports,140,product_discovery,19527,ready,篮球或通用拍摄器材/视频工作流相关,/studio/tracking-video-camera-for-sports
+xbotgo cloud,140,product_discovery,19529,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-cloud
+sports video camera with tracker,140,product_discovery,19535,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-video-camera-with-tracker
+baller camera,110,product_discovery,19542,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+video camera for sports recording,110,product_discovery,19546,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-camera-for-sports-recording
+automated video camera,110,product_discovery,19599,ready,篮球或通用拍摄器材/视频工作流相关,/studio/automated-video-camera
+best cameras for gamechanger,110,product_comparison,19633,unrelated-or-ambiguous,品牌、产品版本或游戏/篮球语境待核实,
+soccer camera trace,110,product_discovery,19639,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best camera for live streaming sports,110,product_comparison,19641,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-camera-for-live-streaming-sports
+veo vs trace,110,product_comparison,19657,other-sport,产品主要运动场景待核实，不能默认篮球兼容,
+pogo camera,110,product_discovery,19667,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+pickleball camera,110,product_discovery,19736,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+camera bot,110,product_discovery,19741,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+wearable camera for sports,110,product_discovery,19750,ready,篮球或通用拍摄器材/视频工作流相关,/studio/wearable-camera-for-sports
+best sports broadcasting software,110,product_comparison,19767,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-sports-broadcasting-software
+auto tracking camera mount for soccer,110,product_discovery,19768,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+auto follow camera for soccer,110,product_discovery,19772,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+robotic sports camera,110,product_discovery,19785,ready,篮球或通用拍摄器材/视频工作流相关,/studio/robotic-sports-camera
+xbotgo chameleon tripod,110,product_discovery,19817,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-chameleon-tripod
+ai soccer camera,110,product_discovery,19831,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+chameleon camera,110,product_discovery,19835,unrelated-or-ambiguous,品牌、产品版本或游戏/篮球语境待核实,
+x1 mobile photo app,110,product_discovery,19851,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+xbotgo 4k,110,product_discovery,19855,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-4k
+xbotgo gimbal,110,product_discovery,19859,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-gimbal
+pickleball tv app,110,product_discovery,19879,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+xbotgo falcon release date,110,product_discovery,19882,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+camera ball,110,product_discovery,19883,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+soccer camera without subscription,110,pricing,19895,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+basketball recording camera,110,product_discovery,19896,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-recording-camera
+xbot falcon camera,110,product_discovery,19901,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbot-falcon-camera
+robotic camera for sports,110,product_discovery,19918,ready,篮球或通用拍摄器材/视频工作流相关,/studio/robotic-camera-for-sports
+soccer game camera,110,product_discovery,19923,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+ai sports tracking camera,110,product_discovery,19931,ready,篮球或通用拍摄器材/视频工作流相关,/studio/ai-sports-tracking-camera
+cameron brown camera,110,product_discovery,19938,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+camera with 4k resolution,110,product_discovery,19966,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-with-4k-resolution
+stadium camera,110,product_discovery,19975,ready,篮球或通用拍摄器材/视频工作流相关,/studio/stadium-camera
+camera video sport,110,product_discovery,19976,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-video-sport
+best auto tracking camera for basketball,110,product_comparison,19981,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-auto-tracking-camera-for-basketball
+israel live camera,110,product_discovery,19998,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+falcon xbotgo,110,product_discovery,20016,ready,篮球或通用拍摄器材/视频工作流相关,/studio/falcon-xbotgo
+auto tracking camera for football,110,product_discovery,20020,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+soccer field camera,110,product_discovery,20060,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+veo alternatives,110,product_comparison,20063,ready,篮球或通用拍摄器材/视频工作流相关,/studio/veo-alternatives
+camera for basketball,110,product_discovery,20094,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-for-basketball
+sports auto tracking camera,110,product_discovery,20099,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-auto-tracking-camera
+automatic tracking camera for basketball,90,product_discovery,20128,ready,篮球或通用拍摄器材/视频工作流相关,/studio/automatic-tracking-camera-for-basketball
+sport camera tracker,90,product_discovery,20130,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sport-camera-tracker
+cameras for soccer games,90,product_discovery,20135,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+rolling ball camera,90,product_discovery,20168,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+xbotgo chameleon vs falcon,90,product_comparison,20178,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-chameleon-vs-falcon
+ice skate vs shoe size,90,product_comparison,20179,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+soccer game cameras,90,product_discovery,20183,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+field hockey camera,90,product_discovery,20193,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best camera for soccer games,90,product_comparison,20196,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+tripod x,90,product_discovery,20206,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+camera for sports videography,90,product_discovery,20219,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-for-sports-videography
+video recorder for sports,90,product_discovery,20222,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-recorder-for-sports
+camera for sports video,90,product_discovery,20241,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-for-sports-video
+xbotgo discount code,90,product_comparison,20258,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+best video camera for baseball games,90,product_comparison,20269,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best robotic camera for sports,90,product_comparison,20281,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-robotic-camera-for-sports
+xbotgo sports camera,90,product_discovery,20284,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-sports-camera
+pickleball cameras,90,product_discovery,20310,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+camera go camera,90,product_discovery,20312,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+auto tracking camera for live streaming sports,90,product_discovery,20319,ready,篮球或通用拍摄器材/视频工作流相关,/studio/auto-tracking-camera-for-live-streaming-sports
+best soccer camera,90,product_comparison,20327,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+video camera for basketball games,90,product_discovery,20328,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-camera-for-basketball-games
+soccer game recording camera,90,product_discovery,20329,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+video camera that follows soccer ball,90,product_discovery,20330,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+football ai camera,90,product_discovery,20338,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best camera for game streaming,90,product_comparison,20344,unrelated-or-ambiguous,品牌、产品版本或游戏/篮球语境待核实,
+video camera for sport,90,product_discovery,20352,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-camera-for-sport
+tombogo camera,90,product_discovery,20387,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+xbotgo chameleon ai auto sports action camera,90,product_discovery,20405,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-chameleon-ai-auto-sports-action-camera
+best sports tracking camera,90,product_comparison,20410,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-sports-tracking-camera
+video camera for soccer,90,product_discovery,20415,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+xbotgo cloud login,90,official_navigation,20429,official-navigation,登录、注册或官方客服，应直达官方服务,
+ai sport camera,90,product_discovery,20434,ready,篮球或通用拍摄器材/视频工作流相关,/studio/ai-sport-camera
+equipment needed for basketball,90,product_discovery,20435,ready,篮球或通用拍摄器材/视频工作流相关,/studio/equipment-needed-for-basketball
+best ai sports camera,90,product_comparison,20458,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-ai-sports-camera
+match recorder,90,product_discovery,20463,ready,篮球或通用拍摄器材/视频工作流相关,/studio/match-recorder
+camera chameleon,90,product_discovery,20472,unrelated-or-ambiguous,品牌、产品版本或游戏/篮球语境待核实,
+govision pickleball camera,90,product_discovery,20480,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+robot camera for sports,90,product_discovery,20500,ready,篮球或通用拍摄器材/视频工作流相关,/studio/robot-camera-for-sports
+soccer camera recorder,90,product_discovery,20516,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+xbotgo falcon sd card,90,product_discovery,20537,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-falcon-sd-card
+automated sports camera streaming,90,product_discovery,20576,ready,篮球或通用拍摄器材/视频工作流相关,/studio/automated-sports-camera-streaming
+tracking camera for sports,90,product_discovery,20601,ready,篮球或通用拍摄器材/视频工作流相关,/studio/tracking-camera-for-sports
+auto tracking tripod for sports,90,product_discovery,20602,ready,篮球或通用拍摄器材/视频工作流相关,/studio/auto-tracking-tripod-for-sports
+filming tripod,90,product_discovery,20604,ready,篮球或通用拍摄器材/视频工作流相关,/studio/filming-tripod
+best app for football streaming,90,product_comparison,20609,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+cameras for sports,90,product_discovery,20623,ready,篮球或通用拍摄器材/视频工作流相关,/studio/cameras-for-sports
+xbot go tripod,90,product_discovery,20634,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbot-go-tripod
+falcon camera system,90,product_discovery,20661,unrelated-or-ambiguous,品牌、产品版本或游戏/篮球语境待核实,
+live sports broadcasting software,90,product_discovery,20665,ready,篮球或通用拍摄器材/视频工作流相关,/studio/live-sports-broadcasting-software
+trace ai camera,90,product_discovery,20667,other-sport,产品主要运动场景待核实，不能默认篮球兼容,
+sports camera tracking system,90,product_discovery,20673,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-camera-tracking-system
+cameras to record soccer games,90,product_discovery,20687,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+camera that follows soccer ball,90,product_discovery,20693,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+ai camera sports,90,product_discovery,20698,ready,篮球或通用拍摄器材/视频工作流相关,/studio/ai-camera-sports
+live streaming sports camera,90,product_discovery,20731,ready,篮球或通用拍摄器材/视频工作流相关,/studio/live-streaming-sports-camera
+auto tracking camera mount for basketball,90,product_discovery,20737,ready,篮球或通用拍摄器材/视频工作流相关,/studio/auto-tracking-camera-mount-for-basketball
+camera to record football games,70,product_discovery,20787,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+bo camera,70,product_discovery,20791,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+sports tracking camera system,70,product_discovery,20802,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-tracking-camera-system
+bt volleyball camera,70,product_discovery,20818,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+auto tracking camera mount for sports,70,product_discovery,20834,ready,篮球或通用拍摄器材/视频工作流相关,/studio/auto-tracking-camera-mount-for-sports
+best basketball tracking camera,70,product_comparison,20835,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-basketball-tracking-camera
+basketball game recorder,70,product_discovery,20836,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-game-recorder
+veo camera for sale,70,product_comparison,20853,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+youth sports camera,70,product_discovery,20856,ready,篮球或通用拍摄器材/视频工作流相关,/studio/youth-sports-camera
+game streaming camera,70,product_discovery,20873,brand-navigation-or-review,游戏直播与篮球直播意图未确认,
+best camera for football videography,70,product_comparison,20929,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+professional basketball hoop size,70,product_discovery,20934,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+basketball camera tracker,70,product_discovery,20941,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-camera-tracker
+soccer tracker camera,70,product_discovery,20944,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best camera for filming sports,70,product_comparison,20956,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-camera-for-filming-sports
+best app for tennis,70,product_comparison,20959,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+auto follow camera,70,product_discovery,20987,ready,篮球或通用拍摄器材/视频工作流相关,/studio/auto-follow-camera
+xbot go air sports gimbal,70,product_discovery,20989,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbot-go-air-sports-gimbal
+game recording camera,70,product_discovery,21007,ready,篮球或通用拍摄器材/视频工作流相关,/studio/game-recording-camera
+veo cameras for sale,70,product_comparison,21025,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+pixellot air price,70,pricing,21050,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+best camera for basketball games,70,product_comparison,21056,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-camera-for-basketball-games
+s1 sports camera,70,product_discovery,21063,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+ice hockey camera,70,product_discovery,21072,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+football camera system,70,product_discovery,21092,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+pd tripod,70,product_discovery,21101,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+xbotgo falcon tripod,70,product_discovery,21102,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-falcon-tripod
+sports tripod,70,product_discovery,21116,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-tripod
+cameras to record football games,70,product_discovery,21119,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+tracking video camera,70,product_discovery,21141,ready,篮球或通用拍摄器材/视频工作流相关,/studio/tracking-video-camera
+sports streaming cameras,70,product_discovery,21152,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-streaming-cameras
+best app to watch soccer,70,product_comparison,21167,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+sports streaming software,70,product_discovery,21173,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-streaming-software
+best cameras for sports video,70,product_comparison,21200,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-cameras-for-sports-video
+4k camera sports,70,product_discovery,21224,ready,篮球或通用拍摄器材/视频工作流相关,/studio/4k-camera-sports
+xbotgo falcon 4k all-in-one auto-tracking ai sports camera,70,product_discovery,21230,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-falcon-4k-all-in-one-auto-tracking-ai-sports-camera
+pro sport camera,70,product_discovery,21237,ready,篮球或通用拍摄器材/视频工作流相关,/studio/pro-sport-camera
+best sports camera for soccer,70,product_comparison,21307,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best camera to record volleyball games,70,product_comparison,21318,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+women's basketball hoop height,70,product_discovery,21330,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+best robotic camera for soccer,70,product_comparison,21335,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+average basketball hoop size,70,product_discovery,21367,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+poke camera,70,product_discovery,21397,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+live stream cameras for sports,70,product_discovery,21402,ready,篮球或通用拍摄器材/视频工作流相关,/studio/live-stream-cameras-for-sports
+xbotgo falcon kickstarter,70,product_discovery,21413,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+best ai tracking camera for sports,70,product_comparison,21432,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-ai-tracking-camera-for-sports
+best live blogging software sports coverage,70,product_comparison,21444,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+body camera for sports,70,product_discovery,21449,ready,篮球或通用拍摄器材/视频工作流相关,/studio/body-camera-for-sports
+camera in soccer ball,70,product_discovery,21452,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+camera basketball,70,product_discovery,21465,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-basketball
+camera sports,70,product_discovery,21469,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-sports
+best video camera for football,70,product_comparison,21476,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best video camera for recording sports,70,product_comparison,21500,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-video-camera-for-recording-sports
+basketball hoop height youth,70,product_discovery,21531,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+basketball equipment you need,70,product_discovery,21534,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-equipment-you-need
+motion tracking camera for sports,50,product_discovery,21561,ready,篮球或通用拍摄器材/视频工作流相关,/studio/motion-tracking-camera-for-sports
+automated camera tracking,50,product_discovery,21562,ready,篮球或通用拍摄器材/视频工作流相关,/studio/automated-camera-tracking
+outdoor sports camera,50,product_discovery,21569,ready,篮球或通用拍摄器材/视频工作流相关,/studio/outdoor-sports-camera
+camera that follows you sports,50,product_discovery,21583,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-that-follows-you-sports
+gaming tripod,50,product_discovery,21589,brand-navigation-or-review,游戏/桌面支架与篮球拍摄意图未确认,
+good camera for football games,50,product_discovery,21592,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+video camera for football games,50,product_discovery,21594,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+xbotgo falcon for sale,50,product_comparison,21614,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+sports streaming camera,50,product_discovery,21616,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-streaming-camera
+67 counter game camera,50,product_discovery,21644,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+best video camera for youth sports,50,product_comparison,21650,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-video-camera-for-youth-sports
+camera tracking system,50,product_discovery,21655,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-tracking-system
+sports film camera,50,product_discovery,21662,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-film-camera
+xbotgo falcon discount code,50,product_comparison,21670,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+sports camera recorder,50,product_discovery,21681,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-camera-recorder
+best soccer training equipment for players,50,product_comparison,21685,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+video camera for basketball,50,product_discovery,21694,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-camera-for-basketball
+video camera sports recording,50,product_discovery,21695,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-camera-sports-recording
+small camera sports,50,product_discovery,21706,ready,篮球或通用拍摄器材/视频工作流相关,/studio/small-camera-sports
+gemini veo alternative,50,product_comparison,21708,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+best automatic tracking camera for soccer,50,product_comparison,21715,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+veo camera alternative,50,product_comparison,21717,ready,篮球或通用拍摄器材/视频工作流相关,/studio/veo-camera-alternative
+sports camera app,50,product_discovery,21729,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-camera-app
+basketball game camera,50,product_discovery,21734,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-game-camera
+xbotgo discount codes,50,product_comparison,21750,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+best sports recording camera,50,product_comparison,21786,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-sports-recording-camera
+sports broadcast camera,50,product_discovery,21797,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-broadcast-camera
+softball camera system,50,product_discovery,21805,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+camera that follows you as you move,50,product_discovery,21836,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-that-follows-you-as-you-move
+hockey skate sizes vs shoes,50,product_comparison,21842,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hockey helmet camera,50,product_discovery,21855,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best camera for football games,50,product_comparison,21856,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+xbotgo basketball,50,product_discovery,21867,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-basketball
+baseball video camera,50,product_discovery,21894,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+auto-track cameras for skiing,50,product_discovery,21899,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best cameras for sports videography,50,product_comparison,21904,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-cameras-for-sports-videography
+what height is regulation basketball hoop,50,product_discovery,21916,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+sports cameras for football,50,product_discovery,21928,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+xbotgo vs veo,50,product_comparison,21933,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbotgo-vs-veo
+trace basketball camera,50,product_discovery,21947,other-sport,产品主要运动场景待核实，不能默认篮球兼容,
+camera for recording games,50,product_discovery,21955,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-for-recording-games
+american football camera,50,product_discovery,21956,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+professional sports video camera,50,product_discovery,22003,ready,篮球或通用拍摄器材/视频工作流相关,/studio/professional-sports-video-camera
+xbotgo coupon code,50,product_discovery,22005,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+what's the regulation height for a basketball hoop,50,product_discovery,22044,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+basketball camera tracking,50,product_discovery,22045,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-camera-tracking
+best video camera for football games,50,product_comparison,22051,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+hockey cameras,50,product_discovery,22065,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+sports video equipment,50,product_discovery,22070,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-video-equipment
+xbotgo vs trace,50,product_comparison,22072,other-sport,产品主要运动场景待核实，不能默认篮球兼容,
+best video camera for soccer,50,product_comparison,22084,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+go catch camera,50,product_discovery,22115,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+camera follows movement,50,product_discovery,22138,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-follows-movement
+trace cameras for soccer,50,product_discovery,22142,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+cloud xbotgo net,50,product_discovery,22165,unrelated-or-ambiguous,品牌、产品版本或游戏/篮球语境待核实,
+tv app tennis,50,product_discovery,22184,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+match recording camera,50,product_discovery,22186,ready,篮球或通用拍摄器材/视频工作流相关,/studio/match-recording-camera
+football video camera,50,product_discovery,22191,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+trace camera for sale,50,product_comparison,22203,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+what does ptz stand for camera,50,product_discovery,22251,ready,篮球或通用拍摄器材/视频工作流相关,/studio/what-does-ptz-stand-for-camera
+best video recorder for sports,50,product_comparison,22276,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-video-recorder-for-sports
+what size is a basketball hoop,50,product_discovery,22277,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+soccer game recorder,50,product_discovery,22289,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+live stream sports camera,50,product_discovery,22300,ready,篮球或通用拍摄器材/视频工作流相关,/studio/live-stream-sports-camera
+save my play camera,50,product_discovery,22302,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+cheap veo alternatives,50,product_comparison,22322,ready,篮球或通用拍摄器材/视频工作流相关,/studio/cheap-veo-alternatives
+xbotgo baseball,50,product_discovery,22333,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+live israel camera,50,product_discovery,22362,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+ice graphite software,50,product_discovery,22369,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+basketball video camera,50,product_discovery,22390,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-video-camera
+game video camera,40,product_discovery,22403,ready,篮球或通用拍摄器材/视频工作流相关,/studio/game-video-camera
+list of basketball equipment,40,product_discovery,22410,ready,篮球或通用拍摄器材/视频工作流相关,/studio/list-of-basketball-equipment
+football game camera,40,product_discovery,22434,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+camera for cricket,40,product_discovery,22455,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+height of backboard from floor in meters,40,product_discovery,22457,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+pov soccer camera,40,product_discovery,22459,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+nba basketball hoop height regulations,40,product_discovery,22487,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+nt4 tripod,40,product_discovery,22496,ready,篮球或通用拍摄器材/视频工作流相关,/studio/nt4-tripod
+buy xbotgo falcon all-in-one 4k sports camera standard,40,product_comparison,22502,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+ai sports camera without subscription,40,pricing,22533,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+the go catch camera,40,product_discovery,22538,unrelated-or-ambiguous,实体身份或具体设备含义待核实,
+tracking cameras for sports,40,product_discovery,22559,ready,篮球或通用拍摄器材/视频工作流相关,/studio/tracking-cameras-for-sports
+sports game camera,40,product_discovery,22578,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-game-camera
+hockey skate vs shoe size,40,product_comparison,22589,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+buy trace camera,40,product_comparison,22658,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+lacrosse equipment news,40,product_discovery,22686,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+live streaming cameras for sports,40,product_discovery,22688,ready,篮球或通用拍摄器材/视频工作流相关,/studio/live-streaming-cameras-for-sports
+soccer ai camera,40,product_discovery,22694,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+veo vs trace camera,40,product_comparison,22718,other-sport,产品主要运动场景待核实，不能默认篮球兼容,
+soccer camera systems,40,product_discovery,22726,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+sports camera with tracking,40,product_discovery,22737,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-camera-with-tracking
+best camera for hockey games,40,product_comparison,22741,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+what is ptz on camera,40,product_discovery,22759,ready,篮球或通用拍摄器材/视频工作流相关,/studio/what-is-ptz-on-camera
+best camera for hockey,40,product_comparison,22795,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+veo camera for football,40,product_discovery,22809,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best beginner drone with 4k camera and gps,40,product_comparison,22816,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+hudl alternative,40,product_comparison,22830,ready,拍摄、录像导出或篮球视频软件，可承接真实使用指南,/studio/hudl-alternative
+best camera for recording football games,40,product_comparison,22842,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+veo camera subscription cost,40,pricing,22843,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+soccer game camera recorder,40,product_discovery,22866,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+baller cam vs xbotgo,40,product_comparison,22890,unrelated-or-ambiguous,品牌、产品版本或游戏/篮球语境待核实,
+cameras for soccer,40,product_discovery,22915,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+ice skate to shoe size,40,product_discovery,22925,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+best video camera to record sports,40,product_comparison,22963,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-video-camera-to-record-sports
+what's the official height of a basketball hoop,40,product_discovery,22969,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+how tall are professional basketball hoops,40,product_discovery,22988,knowledge,规则、篮筐规格或球尺寸，需要知识解答,
+x go speaker app,40,product_discovery,23025,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+best camera for streaming baseball games,40,product_comparison,23036,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+sports camera system,40,product_discovery,23053,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-camera-system
+best camera for youth sports,40,product_comparison,23074,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-camera-for-youth-sports
+trace vs xbotgo,40,product_comparison,23080,other-sport,产品主要运动场景待核实，不能默认篮球兼容,
+xbot go app,40,product_discovery,23086,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbot-go-app
+player tracking camera,40,product_discovery,23095,ready,篮球或通用拍摄器材/视频工作流相关,/studio/player-tracking-camera
+xbot gimbal,40,product_discovery,23114,ready,篮球或通用拍摄器材/视频工作流相关,/studio/xbot-gimbal
+camera sports 4k,40,product_discovery,23120,ready,篮球或通用拍摄器材/视频工作流相关,/studio/camera-sports-4k
+what equipment is used for basketball,40,product_discovery,23128,ready,篮球或通用拍摄器材/视频工作流相关,/studio/what-equipment-is-used-for-basketball
+automatic follow camera,40,product_discovery,23150,ready,篮球或通用拍摄器材/视频工作流相关,/studio/automatic-follow-camera
+nbd digital camera 4k 48mp review,40,product_comparison,23163,unrelated-or-ambiguous,品牌、产品版本或游戏/篮球语境待核实,
+veo go subscription,40,pricing,23180,commercial-research,价格/促销/购买查询，需实时官方信息，暂不伪造报价,
+best soccer video camera,40,product_comparison,23182,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+what equipment is used in basketball,40,product_discovery,23186,ready,篮球或通用拍摄器材/视频工作流相关,/studio/what-equipment-is-used-in-basketball
+vertical video production platform multi-camera sports,40,product_discovery,23188,ready,篮球或通用拍摄器材/视频工作流相关,/studio/vertical-video-production-platform-multi-camera-sports
+auto follow camera for sports,40,product_discovery,23200,ready,篮球或通用拍摄器材/视频工作流相关,/studio/auto-follow-camera-for-sports
+are trace cameras waterproof,40,product_discovery,23250,other-sport,产品主要运动场景待核实，不能默认篮球兼容,
+best recording camera for sports,40,product_comparison,23258,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-recording-camera-for-sports
+spiideo,5400,product_discovery,23262,ready,篮球或通用拍摄器材/视频工作流相关,/studio/spiideo
+balltime ai,480,product_discovery,23300,other-sport,产品主要运动场景待核实，不能默认篮球兼容,
+volleyball stats app,480,product_discovery,23311,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+app for volleyball stats,260,product_discovery,23351,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best sports video analysis software,210,product_comparison,23370,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-sports-video-analysis-software
+sportsvisio,210,product_discovery,23387,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sportsvisio
+basketball video analysis software,210,product_discovery,23391,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-video-analysis-software
+sports analysis software for coaches,170,product_discovery,23420,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-analysis-software-for-coaches
+video coaching software,170,product_discovery,23426,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-coaching-software
+sports video analysis app,170,product_discovery,23450,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-video-analysis-app
+volleyball stat apps,170,product_discovery,23451,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+basketball video breakdown software,140,product_discovery,23470,unrelated-or-ambiguous,无法可靠映射到篮球器材工作流,
+volleyball stat app,140,product_discovery,23501,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+basketball video software,140,product_discovery,23504,unrelated-or-ambiguous,无法可靠映射到篮球器材工作流,
+basketball software,110,product_discovery,23532,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-software
+basketball analytics software,90,product_discovery,23578,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-analytics-software
+video review app,90,product_comparison,23582,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-review-app
+video analysis software for sports,90,product_discovery,23583,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-analysis-software-for-sports
+sports statistics software,90,product_discovery,23639,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-statistics-software
+multi-angle sports video analysis tools professional,70,product_discovery,23660,ready,篮球或通用拍摄器材/视频工作流相关,/studio/multi-angle-sports-video-analysis-tools-professional
+best volleyball stats app,70,product_comparison,23664,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+best sports video analysis app for on-field use,70,product_comparison,23691,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-sports-video-analysis-app-for-on-field-use
+best sports analysis software,70,product_comparison,23719,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-sports-analysis-software
+spiideo cameras,70,product_discovery,23732,ready,篮球或通用拍摄器材/视频工作流相关,/studio/spiideo-cameras
+gameplay video analysis coaching software,70,product_discovery,23737,ready,篮球或通用拍摄器材/视频工作流相关,/studio/gameplay-video-analysis-coaching-software
+sports stats software,70,product_discovery,23746,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-stats-software
+software for basketball coaches,50,product_discovery,23757,ready,篮球或通用拍摄器材/视频工作流相关,/studio/software-for-basketball-coaches
+high school coaches video performance analytics software,50,product_discovery,23775,ready,篮球或通用拍摄器材/视频工作流相关,/studio/high-school-coaches-video-performance-analytics-software
+sports video software,50,product_discovery,23778,ready,篮球或通用拍摄器材/视频工作流相关,/studio/sports-video-software
+video analysis apps,50,product_discovery,23783,ready,篮球或通用拍摄器材/视频工作流相关,/studio/video-analysis-apps
+basketball film breakdown software,50,product_discovery,23794,unrelated-or-ambiguous,无法可靠映射到篮球器材工作流,
+volleyball camera system,50,product_discovery,23802,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+youth basketball academies benefits all-in-one sports software,50,product_discovery,23804,unrelated-or-ambiguous,无法可靠映射到篮球器材工作流,
+best video analysis software,50,product_comparison,23805,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-video-analysis-software
+spiideo careers,50,product_discovery,23823,company-information,公司、招聘或财务信息，不是拍摄器材需求,
+volleyball software,50,product_discovery,23834,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+basketball software playbook,40,product_discovery,23855,ready,篮球或通用拍摄器材/视频工作流相关,/studio/basketball-software-playbook
+best sports video analysis tool for professional coaches,40,product_comparison,23904,ready,篮球或通用拍摄器材/视频工作流相关,/studio/best-sports-video-analysis-tool-for-professional-coaches
+volleyball software stats,30,product_discovery,23958,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+alonzo tracy mourning vs north miami soccer veo,170,product_comparison,29397,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+collegiate student placement software,90,product_discovery,38352,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+apps.anselm.edu,70,product_discovery,42382,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+batten app,50,product_discovery,47226,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+my apps ncaa,590,product_discovery,54089,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+ncaa apps,5400,product_discovery,87053,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+shoe mill - cascades parkway,590,product_discovery,88806,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+my ncaa apps,320,product_discovery,91989,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+usf app gateway,210,product_discovery,94855,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+my scsu apps,110,product_discovery,102729,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+indiana university mobile app,70,product_discovery,110943,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+best softball shoes,70,product_comparison,112275,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+aau basketball app,50,product_discovery,117518,unrelated-or-ambiguous,无法可靠映射到篮球器材工作流,
+ncaa my apps,1300,product_discovery,122696,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+lsu app deadline,260,product_discovery,128268,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+apps.ncaa,140,product_discovery,132930,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+ncaa basketballs treams,110,product_discovery,133809,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
+academy sports women's tennis shoes,110,product_discovery,134127,other-sport,明确为其他运动，篮球剪辑页不能满足主要需求,
+ncaa team basketballs,90,product_discovery,136314,unrelated-or-ambiguous,非篮球器材或实体/用途无法确认,
