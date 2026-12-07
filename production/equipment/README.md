@@ -35,3 +35,8 @@ Validation: all 556 equipment routes HTTP 200, local links/anchors, IDs/headings
 `copy-similarity.json` reports five-word-shingle overlap in intro, angle and three guide sections only. It excludes the shared interface, family explanations, calculator and FAQ; its percentages must not be presented as whole-page duplication scores.
 
 Delivery evidence: parent project `delivery/equipment-all-sports-2026-12-07/`.
+
+
+## December 7 publication revision
+
+The owner authorized deploying the optimized equipment pages and submitting the sitemap to GSC. All 555 keyword pages retain independent indexable URLs and now use local sourced photographs. The 113 highest-similarity pages have individually authored leads, checks and FAQs in revised-editorial.tsv. Shared duplicate paragraphs were trimmed across the batch. See copy-similarity.json for the full 5-word Jaccard audit; nearest-page similarity, not unrelated-pair average, is the primary measure. Keyword-frequency.csv records exact phrase occurrences in editorial text. The original live basketball editor and API from main are preserved; equipment pages retain their explicit interaction-demo behavior.
