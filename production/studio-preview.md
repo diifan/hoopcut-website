@@ -26,3 +26,7 @@ Current verification: python3 studio-qa.py and node simple-flow-qa.cjs. Earlier 
 
 ## Release scope
 107 independent keyword pages and Studio directory. Interaction demo only; noindex retained and sitemap unchanged until real processing is integrated.
+
+## Indexing policy update — 2026-12-07
+
+The owner explicitly requested SEO indexing and GSC submission for all 107 keyword pages and the directory. This supersedes earlier noindex guidance: Studio now uses index,follow, no restrictive HTTP header, and 108 self-canonical sitemap entries. The interaction demo disclosures remain accurate and visible. This indexing release does not implement AI processing or guarantee Google inclusion.
