@@ -6,6 +6,7 @@ execFileSync('python3',[fileURLToPath(new URL('../scripts/build_homecourt.py',im
 execFileSync('python3',[fileURLToPath(new URL('../scripts/build_shot_tracer.py',import.meta.url))],{stdio:'inherit'});
 execFileSync('python3',[fileURLToPath(new URL('../scripts/build_studio_equipment.py',import.meta.url))],{stdio:'inherit'});
 execFileSync('python3',[fileURLToPath(new URL('../scripts/build_studio_indexing.py',import.meta.url))],{stdio:'inherit'});
+execFileSync('python3',[fileURLToPath(new URL('../scripts/build_studio_clips.py',import.meta.url))],{stdio:'inherit'});
 // Public assets only. Server source, tests, credentials and SQL never enter the static output.
 import {readdir,cp,mkdir,rm} from 'node:fs/promises';
 import {constants as fsConstants} from 'node:fs';
