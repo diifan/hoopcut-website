@@ -1,3 +1,10 @@
+## 2026-12-08 — All Studio routes use native clips
+
+- Connect all 664 Studio routes, including both directories, to one real upload/queue/download controller. Preserve per-route SEO metadata and directory navigation.
+- Run the wiring step after Studio generation so regenerated/new pages do not fall back to demo downloads. Limits remain 5 minutes / 512 MiB, clips only, no tracers.
+- Verified: production build; 664-page metadata/DOM/controller/dist/idempotency checks; browser directory and equipment-leaf upload bindings, no JS errors.
+- Operational caveat: production admission currently reports worker_offline. New end-to-end clipping cannot be claimed until the office native worker reconnects; no fake result fallback.
+
 # Native basketball clips — 2026-12-07
 
 Owner approved the functional preview and requested deployment. Only /studio/basketball-editor changes; all other Studio guides keep their existing implementation.
