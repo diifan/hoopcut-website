@@ -1,0 +1,2255 @@
+{
+  "pages": 555,
+  "new_expansion_pages": 289,
+  "pairs": 153735,
+  "method": "Exact Jaccard similarity of unique consecutive 5-word shingles; case and punctuation normalized. No semantic or external-web plagiarism detection.",
+  "scope": {
+    "authored_core": "Intro, unique heading, three selected guide modules only (same scope as prior report).",
+    "editorial_body": "H1 and intro plus full guide copy, shared explanations and FAQ; excludes upload UI, navigation, related links, image credits, sources, calculator form and CTA.",
+    "whole_page": "All body text including shared UI, navigation, related links and image captions; excludes scripts/styles/SVG and hidden states; includes expandable FAQ."
+  },
+  "metrics": {
+    "authored_core": {
+      "all_pair_mean": 0.013676899644605693,
+      "all_pair_median": 0.0,
+      "maximum": 0.6233183856502242,
+      "nearest_page_mean": 0.28063420411399026,
+      "nearest_page_median": 0.3484848484848485,
+      "nearest_page_p90": 0.3687437560575561,
+      "pages_by_nearest_threshold": {
+        "0.5": 2,
+        "0.6": 2,
+        "0.7": 0,
+        "0.8": 0,
+        "0.9": 0
+      },
+      "pairs_by_threshold": {
+        "0.5": 1,
+        "0.6": 1,
+        "0.7": 0,
+        "0.8": 0,
+        "0.9": 0
+      },
+      "expanded289_nearest_page_mean": 0.22069932388152116,
+      "expanded289_pages_nearest_ge70": 0,
+      "mean_words": 177.57477477477477,
+      "top_pairs": [
+        {
+          "similarity": 0.6233183856502242,
+          "a": "how much is hudl",
+          "b": "hudl focus camera price",
+          "a_path": "/studio/how-much-is-hudl",
+          "b_path": "/studio/hudl-focus-camera-price"
+        },
+        {
+          "similarity": 0.38223938223938225,
+          "a": "hudl cost",
+          "b": "hudl packages",
+          "a_path": "/studio/hudl-cost",
+          "b_path": "/studio/hudl-packages"
+        },
+        {
+          "similarity": 0.3815261044176707,
+          "a": "hudl focus outdoor camera",
+          "b": "trace camera for soccer",
+          "a_path": "/studio/hudl-focus-outdoor-camera",
+          "b_path": "/studio/trace-camera-for-soccer"
+        },
+        {
+          "similarity": 0.38132295719844356,
+          "a": "pickleball cameras",
+          "b": "best camera to record volleyball games",
+          "a_path": "/studio/pickleball-cameras",
+          "b_path": "/studio/best-camera-to-record-volleyball-games"
+        },
+        {
+          "similarity": 0.38132295719844356,
+          "a": "trace vs veo",
+          "b": "veo cameras for sale",
+          "a_path": "/studio/trace-vs-veo",
+          "b_path": "/studio/veo-cameras-for-sale"
+        },
+        {
+          "similarity": 0.3798449612403101,
+          "a": "baseball hudl",
+          "b": "hudl softball",
+          "a_path": "/studio/baseball-hudl",
+          "b_path": "/studio/hudl-softball"
+        },
+        {
+          "similarity": 0.3793103448275862,
+          "a": "football camera",
+          "b": "camera football",
+          "a_path": "/studio/football-camera",
+          "b_path": "/studio/camera-football"
+        },
+        {
+          "similarity": 0.3793103448275862,
+          "a": "hudl packages",
+          "b": "hudl focus flex price",
+          "a_path": "/studio/hudl-packages",
+          "b_path": "/studio/hudl-focus-flex-price"
+        },
+        {
+          "similarity": 0.3793103448275862,
+          "a": "cost of hudl",
+          "b": "hudl packages",
+          "a_path": "/studio/cost-of-hudl",
+          "b_path": "/studio/hudl-packages"
+        },
+        {
+          "similarity": 0.3793103448275862,
+          "a": "hudl cost",
+          "b": "hudl focus flex price",
+          "a_path": "/studio/hudl-cost",
+          "b_path": "/studio/hudl-focus-flex-price"
+        },
+        {
+          "similarity": 0.3793103448275862,
+          "a": "hudl cost",
+          "b": "cost of hudl",
+          "a_path": "/studio/hudl-cost",
+          "b_path": "/studio/cost-of-hudl"
+        },
+        {
+          "similarity": 0.3793103448275862,
+          "a": "hudl on tv",
+          "b": "hudl app for tv",
+          "a_path": "/studio/hudl-on-tv",
+          "b_path": "/studio/hudl-app-for-tv"
+        },
+        {
+          "similarity": 0.37890625,
+          "a": "lacrosse equipment news",
+          "b": "ncaa team basketballs",
+          "a_path": "/studio/lacrosse-equipment-news",
+          "b_path": "/studio/ncaa-team-basketballs"
+        },
+        {
+          "similarity": 0.3784860557768924,
+          "a": "trace camera for soccer",
+          "b": "buy trace camera",
+          "a_path": "/studio/trace-camera-for-soccer",
+          "b_path": "/studio/buy-trace-camera"
+        },
+        {
+          "similarity": 0.3784860557768924,
+          "a": "hudl focus outdoor camera",
+          "b": "buy trace camera",
+          "a_path": "/studio/hudl-focus-outdoor-camera",
+          "b_path": "/studio/buy-trace-camera"
+        },
+        {
+          "similarity": 0.3783783783783784,
+          "a": "veo cameras for sale",
+          "b": "xbotgo vs trace",
+          "a_path": "/studio/veo-cameras-for-sale",
+          "b_path": "/studio/xbotgo-vs-trace"
+        },
+        {
+          "similarity": 0.3783783783783784,
+          "a": "veo vs trace",
+          "b": "veo vs trace camera",
+          "a_path": "/studio/veo-vs-trace",
+          "b_path": "/studio/veo-vs-trace-camera"
+        },
+        {
+          "similarity": 0.37786259541984735,
+          "a": "camera football",
+          "b": "best camera for football videography",
+          "a_path": "/studio/camera-football",
+          "b_path": "/studio/best-camera-for-football-videography"
+        },
+        {
+          "similarity": 0.37786259541984735,
+          "a": "hockey camera",
+          "b": "baseball video camera",
+          "a_path": "/studio/hockey-camera",
+          "b_path": "/studio/baseball-video-camera"
+        },
+        {
+          "similarity": 0.37786259541984735,
+          "a": "football camera",
+          "b": "best camera for football videography",
+          "a_path": "/studio/football-camera",
+          "b_path": "/studio/best-camera-for-football-videography"
+        },
+        {
+          "similarity": 0.377431906614786,
+          "a": "ai sports camera",
+          "b": "best sports tracking camera",
+          "a_path": "/studio/ai-sports-camera",
+          "b_path": "/studio/best-sports-tracking-camera"
+        },
+        {
+          "similarity": 0.3769230769230769,
+          "a": "trace vs veo",
+          "b": "xbotgo vs trace",
+          "a_path": "/studio/trace-vs-veo",
+          "b_path": "/studio/xbotgo-vs-trace"
+        },
+        {
+          "similarity": 0.3769230769230769,
+          "a": "hudl baseball",
+          "b": "baseball hudl",
+          "a_path": "/studio/hudl-baseball",
+          "b_path": "/studio/baseball-hudl"
+        },
+        {
+          "similarity": 0.376425855513308,
+          "a": "cost of hudl",
+          "b": "hudl focus flex price",
+          "a_path": "/studio/cost-of-hudl",
+          "b_path": "/studio/hudl-focus-flex-price"
+        },
+        {
+          "similarity": 0.375968992248062,
+          "a": "cameras for soccer games",
+          "b": "soccer camera recorder",
+          "a_path": "/studio/cameras-for-soccer-games",
+          "b_path": "/studio/soccer-camera-recorder"
+        },
+        {
+          "similarity": 0.375,
+          "a": "camera football",
+          "b": "football camera system",
+          "a_path": "/studio/camera-football",
+          "b_path": "/studio/football-camera-system"
+        },
+        {
+          "similarity": 0.375,
+          "a": "football camera",
+          "b": "football camera system",
+          "a_path": "/studio/football-camera",
+          "b_path": "/studio/football-camera-system"
+        },
+        {
+          "similarity": 0.375,
+          "a": "hudl on tv",
+          "b": "hudl tv app",
+          "a_path": "/studio/hudl-on-tv",
+          "b_path": "/studio/hudl-tv-app"
+        },
+        {
+          "similarity": 0.37404580152671757,
+          "a": "hudl baseball",
+          "b": "hudl softball",
+          "a_path": "/studio/hudl-baseball",
+          "b_path": "/studio/hudl-softball"
+        },
+        {
+          "similarity": 0.37401574803149606,
+          "a": "baseball hudl",
+          "b": "basketball film breakdown software",
+          "a_path": "/studio/baseball-hudl",
+          "b_path": "/studio/basketball-film-breakdown-software"
+        },
+        {
+          "similarity": 0.37358490566037733,
+          "a": "best camera for football videography",
+          "b": "football camera system",
+          "a_path": "/studio/best-camera-for-football-videography",
+          "b_path": "/studio/football-camera-system"
+        },
+        {
+          "similarity": 0.37358490566037733,
+          "a": "hockey camera",
+          "b": "best video camera for football",
+          "a_path": "/studio/hockey-camera",
+          "b_path": "/studio/best-video-camera-for-football"
+        },
+        {
+          "similarity": 0.3730769230769231,
+          "a": "hudl shop",
+          "b": "best soccer camera",
+          "a_path": "/studio/hudl-shop",
+          "b_path": "/studio/best-soccer-camera"
+        },
+        {
+          "similarity": 0.3716475095785441,
+          "a": "cameras for soccer games",
+          "b": "best video camera for soccer",
+          "a_path": "/studio/cameras-for-soccer-games",
+          "b_path": "/studio/best-video-camera-for-soccer"
+        },
+        {
+          "similarity": 0.3716475095785441,
+          "a": "how do you clean hockey equipment",
+          "b": "lacrosse equipment news",
+          "a_path": "/studio/how-do-you-clean-hockey-equipment",
+          "b_path": "/studio/lacrosse-equipment-news"
+        },
+        {
+          "similarity": 0.3716475095785441,
+          "a": "how much is hudl",
+          "b": "how much is a hudl",
+          "a_path": "/studio/how-much-is-hudl",
+          "b_path": "/studio/how-much-is-a-hudl"
+        },
+        {
+          "similarity": 0.3712121212121212,
+          "a": "veo cameras for sale",
+          "b": "baller cam vs xbotgo",
+          "a_path": "/studio/veo-cameras-for-sale",
+          "b_path": "/studio/baller-cam-vs-xbotgo"
+        },
+        {
+          "similarity": 0.3712121212121212,
+          "a": "video equipment for sports",
+          "b": "best camera to record basketball games",
+          "a_path": "/studio/video-equipment-for-sports",
+          "b_path": "/studio/best-camera-to-record-basketball-games"
+        },
+        {
+          "similarity": 0.3707865168539326,
+          "a": "camera football",
+          "b": "best camera for football games",
+          "a_path": "/studio/camera-football",
+          "b_path": "/studio/best-camera-for-football-games"
+        },
+        {
+          "similarity": 0.3707865168539326,
+          "a": "football camera",
+          "b": "best camera for football games",
+          "a_path": "/studio/football-camera",
+          "b_path": "/studio/best-camera-for-football-games"
+        },
+        {
+          "similarity": 0.37065637065637064,
+          "a": "xbotgo falcon camera",
+          "b": "camera for recording sports",
+          "a_path": "/studio/xbotgo-falcon-camera",
+          "b_path": "/studio/camera-for-recording-sports"
+        },
+        {
+          "similarity": 0.3702290076335878,
+          "a": "hudl focus camera price",
+          "b": "hudl silver package",
+          "a_path": "/studio/hudl-focus-camera-price",
+          "b_path": "/studio/hudl-silver-package"
+        },
+        {
+          "similarity": 0.3700787401574803,
+          "a": "hudl iq",
+          "b": "hudl assit",
+          "a_path": "/studio/hudl-iq",
+          "b_path": "/studio/hudl-assit"
+        },
+        {
+          "similarity": 0.36981132075471695,
+          "a": "trace vs veo",
+          "b": "baller cam vs xbotgo",
+          "a_path": "/studio/trace-vs-veo",
+          "b_path": "/studio/baller-cam-vs-xbotgo"
+        },
+        {
+          "similarity": 0.3694029850746269,
+          "a": "best camera for football videography",
+          "b": "best camera for football games",
+          "a_path": "/studio/best-camera-for-football-videography",
+          "b_path": "/studio/best-camera-for-football-games"
+        },
+        {
+          "similarity": 0.3694029850746269,
+          "a": "hudl tv app",
+          "b": "hudl app for tv",
+          "a_path": "/studio/hudl-tv-app",
+          "b_path": "/studio/hudl-app-for-tv"
+        },
+        {
+          "similarity": 0.3688212927756654,
+          "a": "best video camera for baseball games",
+          "b": "best camera for hockey games",
+          "a_path": "/studio/best-video-camera-for-baseball-games",
+          "b_path": "/studio/best-camera-for-hockey-games"
+        },
+        {
+          "similarity": 0.3688212927756654,
+          "a": "best camera to record soccer games",
+          "b": "best soccer camera",
+          "a_path": "/studio/best-camera-to-record-soccer-games",
+          "b_path": "/studio/best-soccer-camera"
+        },
+        {
+          "similarity": 0.3688212927756654,
+          "a": "football tracking camera",
+          "b": "auto tracking camera for football",
+          "a_path": "/studio/football-tracking-camera",
+          "b_path": "/studio/auto-tracking-camera-for-football"
+        },
+        {
+          "similarity": 0.3688212927756654,
+          "a": "baseball camera",
+          "b": "best video camera for baseball games",
+          "a_path": "/studio/baseball-camera",
+          "b_path": "/studio/best-video-camera-for-baseball-games"
+        },
+        {
+          "similarity": 0.3686274509803922,
+          "a": "soccer game camera",
+          "b": "soccer camera systems",
+          "a_path": "/studio/soccer-game-camera",
+          "b_path": "/studio/soccer-camera-systems"
+        },
+        {
+          "similarity": 0.3684210526315789,
+          "a": "video equipment for sports",
+          "b": "basketball equipment you need",
+          "a_path": "/studio/video-equipment-for-sports",
+          "b_path": "/studio/basketball-equipment-you-need"
+        },
+        {
+          "similarity": 0.3684210526315789,
+          "a": "video equipment for sports",
+          "b": "sports recording camera",
+          "a_path": "/studio/video-equipment-for-sports",
+          "b_path": "/studio/sports-recording-camera"
+        },
+        {
+          "similarity": 0.3684210526315789,
+          "a": "download from hudl",
+          "b": "best sports recording camera",
+          "a_path": "/studio/download-from-hudl",
+          "b_path": "/studio/best-sports-recording-camera"
+        },
+        {
+          "similarity": 0.3682170542635659,
+          "a": "trace camera for soccer",
+          "b": "trace camera reviews",
+          "a_path": "/studio/trace-camera-for-soccer",
+          "b_path": "/studio/trace-camera-reviews"
+        },
+        {
+          "similarity": 0.3682170542635659,
+          "a": "hudl focus outdoor camera",
+          "b": "trace camera reviews",
+          "a_path": "/studio/hudl-focus-outdoor-camera",
+          "b_path": "/studio/trace-camera-reviews"
+        },
+        {
+          "similarity": 0.3682170542635659,
+          "a": "soccer camera",
+          "b": "cameras for soccer",
+          "a_path": "/studio/soccer-camera",
+          "b_path": "/studio/cameras-for-soccer"
+        },
+        {
+          "similarity": 0.367816091954023,
+          "a": "camera to record soccer games",
+          "b": "best soccer video camera",
+          "a_path": "/studio/camera-to-record-soccer-games",
+          "b_path": "/studio/best-soccer-video-camera"
+        },
+        {
+          "similarity": 0.367816091954023,
+          "a": "sport cameras",
+          "b": "xbotgo sports camera",
+          "a_path": "/studio/sport-cameras",
+          "b_path": "/studio/xbotgo-sports-camera"
+        },
+        {
+          "similarity": 0.36742424242424243,
+          "a": "lacrosse equipment news",
+          "b": "ice skate to shoe size",
+          "a_path": "/studio/lacrosse-equipment-news",
+          "b_path": "/studio/ice-skate-to-shoe-size"
+        },
+        {
+          "similarity": 0.36742424242424243,
+          "a": "how do you clean hockey equipment",
+          "b": "ncaa team basketballs",
+          "a_path": "/studio/how-do-you-clean-hockey-equipment",
+          "b_path": "/studio/ncaa-team-basketballs"
+        },
+        {
+          "similarity": 0.3671875,
+          "a": "soccer tracking camera",
+          "b": "best robotic camera for soccer",
+          "a_path": "/studio/soccer-tracking-camera",
+          "b_path": "/studio/best-robotic-camera-for-soccer"
+        },
+        {
+          "similarity": 0.3671875,
+          "a": "basketball tracking camera",
+          "b": "best basketball tracking camera",
+          "a_path": "/studio/basketball-tracking-camera",
+          "b_path": "/studio/best-basketball-tracking-camera"
+        },
+        {
+          "similarity": 0.36704119850187267,
+          "a": "xbotgo vs trace",
+          "b": "baller cam vs xbotgo",
+          "a_path": "/studio/xbotgo-vs-trace",
+          "b_path": "/studio/baller-cam-vs-xbotgo"
+        },
+        {
+          "similarity": 0.36704119850187267,
+          "a": "video equipment for sports",
+          "b": "video camera for sport",
+          "a_path": "/studio/video-equipment-for-sports",
+          "b_path": "/studio/video-camera-for-sport"
+        },
+        {
+          "similarity": 0.3667953667953668,
+          "a": "hudl playbook",
+          "b": "hudl assist football",
+          "a_path": "/studio/hudl-playbook",
+          "b_path": "/studio/hudl-assist-football"
+        },
+        {
+          "similarity": 0.3667953667953668,
+          "a": "volleymetrics by hudl",
+          "b": "hudl in stat",
+          "a_path": "/studio/volleymetrics-by-hudl",
+          "b_path": "/studio/hudl-in-stat"
+        },
+        {
+          "similarity": 0.36666666666666664,
+          "a": "football camera system",
+          "b": "best camera for football games",
+          "a_path": "/studio/football-camera-system",
+          "b_path": "/studio/best-camera-for-football-games"
+        },
+        {
+          "similarity": 0.366412213740458,
+          "a": "camera for recording sports",
+          "b": "best video recorder for sports",
+          "a_path": "/studio/camera-for-recording-sports",
+          "b_path": "/studio/best-video-recorder-for-sports"
+        },
+        {
+          "similarity": 0.366412213740458,
+          "a": "hudl upload",
+          "b": "professional sports video camera",
+          "a_path": "/studio/hudl-upload",
+          "b_path": "/studio/professional-sports-video-camera"
+        },
+        {
+          "similarity": 0.3661417322834646,
+          "a": "team hudl",
+          "b": "trace camera for soccer",
+          "a_path": "/studio/team-hudl",
+          "b_path": "/studio/trace-camera-for-soccer"
+        },
+        {
+          "similarity": 0.3660377358490566,
+          "a": "baseball camera",
+          "b": "baseball video camera",
+          "a_path": "/studio/baseball-camera",
+          "b_path": "/studio/baseball-video-camera"
+        },
+        {
+          "similarity": 0.3660377358490566,
+          "a": "hudl titan",
+          "b": "video hudl",
+          "a_path": "/studio/hudl-titan",
+          "b_path": "/studio/video-hudl"
+        },
+        {
+          "similarity": 0.3657587548638132,
+          "a": "softball camera system",
+          "b": "basketball video software",
+          "a_path": "/studio/softball-camera-system",
+          "b_path": "/studio/basketball-video-software"
+        },
+        {
+          "similarity": 0.36538461538461536,
+          "a": "trace camera reviews",
+          "b": "buy trace camera",
+          "a_path": "/studio/trace-camera-reviews",
+          "b_path": "/studio/buy-trace-camera"
+        },
+        {
+          "similarity": 0.36531365313653136,
+          "a": "ai camera sports",
+          "b": "tracking video camera",
+          "a_path": "/studio/ai-camera-sports",
+          "b_path": "/studio/tracking-video-camera"
+        },
+        {
+          "similarity": 0.36507936507936506,
+          "a": "production truck hudl",
+          "b": "hudl balltime",
+          "a_path": "/studio/production-truck-hudl",
+          "b_path": "/studio/hudl-balltime"
+        },
+        {
+          "similarity": 0.3650190114068441,
+          "a": "camera in soccer ball",
+          "b": "are trace cameras waterproof",
+          "a_path": "/studio/camera-in-soccer-ball",
+          "b_path": "/studio/are-trace-cameras-waterproof"
+        },
+        {
+          "similarity": 0.3650190114068441,
+          "a": "hudl for athletes",
+          "b": "hudl softball",
+          "a_path": "/studio/hudl-for-athletes",
+          "b_path": "/studio/hudl-softball"
+        },
+        {
+          "similarity": 0.3650190114068441,
+          "a": "sports streaming software",
+          "b": "sports streaming camera",
+          "a_path": "/studio/sports-streaming-software",
+          "b_path": "/studio/sports-streaming-camera"
+        },
+        {
+          "similarity": 0.3650190114068441,
+          "a": "sports camera tracking",
+          "b": "sports auto tracking camera",
+          "a_path": "/studio/sports-camera-tracking",
+          "b_path": "/studio/sports-auto-tracking-camera"
+        },
+        {
+          "similarity": 0.3650190114068441,
+          "a": "xbotgo falcon camera",
+          "b": "best video recorder for sports",
+          "a_path": "/studio/xbotgo-falcon-camera",
+          "b_path": "/studio/best-video-recorder-for-sports"
+        },
+        {
+          "similarity": 0.36470588235294116,
+          "a": "hudl for baseball",
+          "b": "trace camera for soccer",
+          "a_path": "/studio/hudl-for-baseball",
+          "b_path": "/studio/trace-camera-for-soccer"
+        },
+        {
+          "similarity": 0.36466165413533835,
+          "a": "sports streaming camera",
+          "b": "live stream sports camera",
+          "a_path": "/studio/sports-streaming-camera",
+          "b_path": "/studio/live-stream-sports-camera"
+        },
+        {
+          "similarity": 0.3643410852713178,
+          "a": "field hockey camera",
+          "b": "ice hockey camera",
+          "a_path": "/studio/field-hockey-camera",
+          "b_path": "/studio/ice-hockey-camera"
+        },
+        {
+          "similarity": 0.3643410852713178,
+          "a": "camera for recording soccer games",
+          "b": "soccer game recording camera",
+          "a_path": "/studio/camera-for-recording-soccer-games",
+          "b_path": "/studio/soccer-game-recording-camera"
+        },
+        {
+          "similarity": 0.3643410852713178,
+          "a": "hudl focus flex",
+          "b": "hudl flex camera",
+          "a_path": "/studio/hudl-focus-flex",
+          "b_path": "/studio/hudl-flex-camera"
+        },
+        {
+          "similarity": 0.3643410852713178,
+          "a": "sport video camera",
+          "b": "best video camera for recording sports",
+          "a_path": "/studio/sport-video-camera",
+          "b_path": "/studio/best-video-camera-for-recording-sports"
+        },
+        {
+          "similarity": 0.3643122676579926,
+          "a": "best video camera for football",
+          "b": "best video camera for football games",
+          "a_path": "/studio/best-video-camera-for-football",
+          "b_path": "/studio/best-video-camera-for-football-games"
+        },
+        {
+          "similarity": 0.3643122676579926,
+          "a": "xbotgo chameleon ai sports camera",
+          "b": "video camera sports recording",
+          "a_path": "/studio/xbotgo-chameleon-ai-sports-camera",
+          "b_path": "/studio/video-camera-sports-recording"
+        },
+        {
+          "similarity": 0.36398467432950193,
+          "a": "hudl classic",
+          "b": "chameleon camera",
+          "a_path": "/studio/hudl-classic",
+          "b_path": "/studio/chameleon-camera"
+        },
+        {
+          "similarity": 0.3639705882352941,
+          "a": "best video camera for football",
+          "b": "baseball video camera",
+          "a_path": "/studio/best-video-camera-for-football",
+          "b_path": "/studio/baseball-video-camera"
+        },
+        {
+          "similarity": 0.36363636363636365,
+          "a": "camera to record soccer games",
+          "b": "best sports camera for soccer",
+          "a_path": "/studio/camera-to-record-soccer-games",
+          "b_path": "/studio/best-sports-camera-for-soccer"
+        },
+        {
+          "similarity": 0.36363636363636365,
+          "a": "volleymetrics by hudl",
+          "b": "hudl balltime",
+          "a_path": "/studio/volleymetrics-by-hudl",
+          "b_path": "/studio/hudl-balltime"
+        },
+        {
+          "similarity": 0.36363636363636365,
+          "a": "sports streaming software",
+          "b": "live stream sports camera",
+          "a_path": "/studio/sports-streaming-software",
+          "b_path": "/studio/live-stream-sports-camera"
+        },
+        {
+          "similarity": 0.36363636363636365,
+          "a": "xbotgo app",
+          "b": "xbotgo sports camera",
+          "a_path": "/studio/xbotgo-app",
+          "b_path": "/studio/xbotgo-sports-camera"
+        },
+        {
+          "similarity": 0.36329588014981273,
+          "a": "ice skate to shoe size",
+          "b": "ncaa team basketballs",
+          "a_path": "/studio/ice-skate-to-shoe-size",
+          "b_path": "/studio/ncaa-team-basketballs"
+        },
+        {
+          "similarity": 0.36329588014981273,
+          "a": "pickleball cameras",
+          "b": "govision pickleball camera",
+          "a_path": "/studio/pickleball-cameras",
+          "b_path": "/studio/govision-pickleball-camera"
+        },
+        {
+          "similarity": 0.362962962962963,
+          "a": "basketball game recorder",
+          "b": "basketball game camera",
+          "a_path": "/studio/basketball-game-recorder",
+          "b_path": "/studio/basketball-game-camera"
+        },
+        {
+          "similarity": 0.362962962962963,
+          "a": "basketball recording camera",
+          "b": "basketball game camera",
+          "a_path": "/studio/basketball-recording-camera",
+          "b_path": "/studio/basketball-game-camera"
+        }
+      ]
+    },
+    "editorial_body": {
+      "all_pair_mean": 0.11354855913355241,
+      "all_pair_median": 0.08450704225352113,
+      "maximum": 0.6267190569744597,
+      "nearest_page_mean": 0.44956827732153276,
+      "nearest_page_median": 0.5125858123569794,
+      "nearest_page_p90": 0.5633935918876589,
+      "pages_by_nearest_threshold": {
+        "0.5": 332,
+        "0.6": 9,
+        "0.7": 0,
+        "0.8": 0,
+        "0.9": 0
+      },
+      "pairs_by_threshold": {
+        "0.5": 609,
+        "0.6": 7,
+        "0.7": 0,
+        "0.8": 0,
+        "0.9": 0
+      },
+      "expanded289_nearest_page_mean": 0.4058387092071047,
+      "expanded289_pages_nearest_ge70": 0,
+      "mean_words": 317.2918918918919,
+      "top_pairs": [
+        {
+          "similarity": 0.6267190569744597,
+          "a": "hudl fan subscription",
+          "b": "hudl free trial",
+          "a_path": "/studio/hudl-fan-subscription",
+          "b_path": "/studio/hudl-free-trial"
+        },
+        {
+          "similarity": 0.615686274509804,
+          "a": "hudl cost",
+          "b": "cost of hudl",
+          "a_path": "/studio/hudl-cost",
+          "b_path": "/studio/cost-of-hudl"
+        },
+        {
+          "similarity": 0.61328125,
+          "a": "hudl cost",
+          "b": "hudl focus flex price",
+          "a_path": "/studio/hudl-cost",
+          "b_path": "/studio/hudl-focus-flex-price"
+        },
+        {
+          "similarity": 0.6108949416342413,
+          "a": "cost of hudl",
+          "b": "hudl focus flex price",
+          "a_path": "/studio/cost-of-hudl",
+          "b_path": "/studio/hudl-focus-flex-price"
+        },
+        {
+          "similarity": 0.6065891472868217,
+          "a": "hudl discount code",
+          "b": "promo code for hudl",
+          "a_path": "/studio/hudl-discount-code",
+          "b_path": "/studio/promo-code-for-hudl"
+        },
+        {
+          "similarity": 0.6027131782945736,
+          "a": "hudl cost",
+          "b": "veo camera cost",
+          "a_path": "/studio/hudl-cost",
+          "b_path": "/studio/veo-camera-cost"
+        },
+        {
+          "similarity": 0.6023391812865497,
+          "a": "hudl coupon code",
+          "b": "promo code for hudl",
+          "a_path": "/studio/hudl-coupon-code",
+          "b_path": "/studio/promo-code-for-hudl"
+        },
+        {
+          "similarity": 0.5941747572815534,
+          "a": "how much is a hudl subscription",
+          "b": "hudl free trial",
+          "a_path": "/studio/how-much-is-a-hudl-subscription",
+          "b_path": "/studio/hudl-free-trial"
+        },
+        {
+          "similarity": 0.5885714285714285,
+          "a": "hudl discount code",
+          "b": "hudl promo code 2025",
+          "a_path": "/studio/hudl-discount-code",
+          "b_path": "/studio/hudl-promo-code-2025"
+        },
+        {
+          "similarity": 0.5873320537428023,
+          "a": "hudl fan subscription",
+          "b": "how much is a hudl subscription",
+          "a_path": "/studio/hudl-fan-subscription",
+          "b_path": "/studio/how-much-is-a-hudl-subscription"
+        },
+        {
+          "similarity": 0.5866666666666667,
+          "a": "hudl promo code 2025",
+          "b": "promo code for hudl",
+          "a_path": "/studio/hudl-promo-code-2025",
+          "b_path": "/studio/promo-code-for-hudl"
+        },
+        {
+          "similarity": 0.586073500967118,
+          "a": "hudl cost",
+          "b": "ai sports camera without subscription",
+          "a_path": "/studio/hudl-cost",
+          "b_path": "/studio/ai-sports-camera-without-subscription"
+        },
+        {
+          "similarity": 0.5849056603773585,
+          "a": "hudl fan subscription",
+          "b": "hudl fan promo code",
+          "a_path": "/studio/hudl-fan-subscription",
+          "b_path": "/studio/hudl-fan-promo-code"
+        },
+        {
+          "similarity": 0.5837209302325581,
+          "a": "hudl volleymetrics",
+          "b": "volleyball stat app",
+          "a_path": "/studio/hudl-volleymetrics",
+          "b_path": "/studio/volleyball-stat-app"
+        },
+        {
+          "similarity": 0.5834932821497121,
+          "a": "veo camera cost",
+          "b": "ai sports camera without subscription",
+          "a_path": "/studio/veo-camera-cost",
+          "b_path": "/studio/ai-sports-camera-without-subscription"
+        },
+        {
+          "similarity": 0.5831381733021077,
+          "a": "hudl iq",
+          "b": "hudl assit",
+          "a_path": "/studio/hudl-iq",
+          "b_path": "/studio/hudl-assit"
+        },
+        {
+          "similarity": 0.5817757009345794,
+          "a": "hudl focus flex",
+          "b": "bt volleyball camera",
+          "a_path": "/studio/hudl-focus-flex",
+          "b_path": "/studio/bt-volleyball-camera"
+        },
+        {
+          "similarity": 0.5816091954022988,
+          "a": "hudl flex camera",
+          "b": "hudl flex",
+          "a_path": "/studio/hudl-flex-camera",
+          "b_path": "/studio/hudl-flex"
+        },
+        {
+          "similarity": 0.5816091954022988,
+          "a": "hudl titan",
+          "b": "hudl flex camera",
+          "a_path": "/studio/hudl-titan",
+          "b_path": "/studio/hudl-flex-camera"
+        },
+        {
+          "similarity": 0.5813953488372093,
+          "a": "soccer camera",
+          "b": "cameras for soccer",
+          "a_path": "/studio/soccer-camera",
+          "b_path": "/studio/cameras-for-soccer"
+        },
+        {
+          "similarity": 0.5790697674418605,
+          "a": "softball camera system",
+          "b": "basketball video software",
+          "a_path": "/studio/softball-camera-system",
+          "b_path": "/studio/basketball-video-software"
+        },
+        {
+          "similarity": 0.5789473684210527,
+          "a": "hudl titan",
+          "b": "hudl flex",
+          "a_path": "/studio/hudl-titan",
+          "b_path": "/studio/hudl-flex"
+        },
+        {
+          "similarity": 0.5783410138248848,
+          "a": "hudl sideline",
+          "b": "football camera system",
+          "a_path": "/studio/hudl-sideline",
+          "b_path": "/studio/football-camera-system"
+        },
+        {
+          "similarity": 0.5777262180974478,
+          "a": "field hockey camera",
+          "b": "ice hockey camera",
+          "a_path": "/studio/field-hockey-camera",
+          "b_path": "/studio/ice-hockey-camera"
+        },
+        {
+          "similarity": 0.5774378585086042,
+          "a": "hudl cost",
+          "b": "hudl focus camera price",
+          "a_path": "/studio/hudl-cost",
+          "b_path": "/studio/hudl-focus-camera-price"
+        },
+        {
+          "similarity": 0.5770114942528736,
+          "a": "hudl football",
+          "b": "football game camera",
+          "a_path": "/studio/hudl-football",
+          "b_path": "/studio/football-game-camera"
+        },
+        {
+          "similarity": 0.5766590389016019,
+          "a": "baseball camera",
+          "b": "baseball video camera",
+          "a_path": "/studio/baseball-camera",
+          "b_path": "/studio/baseball-video-camera"
+        },
+        {
+          "similarity": 0.5763888888888888,
+          "a": "baseball camera",
+          "b": "ice hockey camera",
+          "a_path": "/studio/baseball-camera",
+          "b_path": "/studio/ice-hockey-camera"
+        },
+        {
+          "similarity": 0.5763888888888888,
+          "a": "baseball camera",
+          "b": "field hockey camera",
+          "a_path": "/studio/baseball-camera",
+          "b_path": "/studio/field-hockey-camera"
+        },
+        {
+          "similarity": 0.576036866359447,
+          "a": "volleymetrics by hudl",
+          "b": "hudl in stat",
+          "a_path": "/studio/volleymetrics-by-hudl",
+          "b_path": "/studio/hudl-in-stat"
+        },
+        {
+          "similarity": 0.576036866359447,
+          "a": "hudl classic",
+          "b": "chameleon camera",
+          "a_path": "/studio/hudl-classic",
+          "b_path": "/studio/chameleon-camera"
+        },
+        {
+          "similarity": 0.5750577367205543,
+          "a": "pickleball camera",
+          "b": "ice hockey camera",
+          "a_path": "/studio/pickleball-camera",
+          "b_path": "/studio/ice-hockey-camera"
+        },
+        {
+          "similarity": 0.5750577367205543,
+          "a": "pickleball camera",
+          "b": "field hockey camera",
+          "a_path": "/studio/pickleball-camera",
+          "b_path": "/studio/field-hockey-camera"
+        },
+        {
+          "similarity": 0.5750577367205543,
+          "a": "hudl focus flex",
+          "b": "hudl flex camera",
+          "a_path": "/studio/hudl-focus-flex",
+          "b_path": "/studio/hudl-flex-camera"
+        },
+        {
+          "similarity": 0.5747126436781609,
+          "a": "soccer camera",
+          "b": "rugby video camera",
+          "a_path": "/studio/soccer-camera",
+          "b_path": "/studio/rugby-video-camera"
+        },
+        {
+          "similarity": 0.5744186046511628,
+          "a": "volleyball stats app",
+          "b": "best volleyball stats app",
+          "a_path": "/studio/volleyball-stats-app",
+          "b_path": "/studio/best-volleyball-stats-app"
+        },
+        {
+          "similarity": 0.5744186046511628,
+          "a": "camera for recording soccer games",
+          "b": "soccer game camera",
+          "a_path": "/studio/camera-for-recording-soccer-games",
+          "b_path": "/studio/soccer-game-camera"
+        },
+        {
+          "similarity": 0.5744186046511628,
+          "a": "soccer camera",
+          "b": "soccer game camera",
+          "a_path": "/studio/soccer-camera",
+          "b_path": "/studio/soccer-game-camera"
+        },
+        {
+          "similarity": 0.5743707093821511,
+          "a": "hudl classic",
+          "b": "hudl in stat",
+          "a_path": "/studio/hudl-classic",
+          "b_path": "/studio/hudl-in-stat"
+        },
+        {
+          "similarity": 0.5740740740740741,
+          "a": "baseball camera",
+          "b": "baseball streaming camera",
+          "a_path": "/studio/baseball-camera",
+          "b_path": "/studio/baseball-streaming-camera"
+        },
+        {
+          "similarity": 0.5737327188940092,
+          "a": "baseball camera",
+          "b": "pickleball camera",
+          "a_path": "/studio/baseball-camera",
+          "b_path": "/studio/pickleball-camera"
+        },
+        {
+          "similarity": 0.5730858468677494,
+          "a": "soccer camera",
+          "b": "camera for recording soccer games",
+          "a_path": "/studio/soccer-camera",
+          "b_path": "/studio/camera-for-recording-soccer-games"
+        },
+        {
+          "similarity": 0.5720823798627003,
+          "a": "rugby video camera",
+          "b": "cameras for soccer",
+          "a_path": "/studio/rugby-video-camera",
+          "b_path": "/studio/cameras-for-soccer"
+        },
+        {
+          "similarity": 0.5701149425287356,
+          "a": "hudl iq",
+          "b": "hudl wimu",
+          "a_path": "/studio/hudl-iq",
+          "b_path": "/studio/hudl-wimu"
+        },
+        {
+          "similarity": 0.569811320754717,
+          "a": "cost of hudl",
+          "b": "hudl promo code 2025",
+          "a_path": "/studio/cost-of-hudl",
+          "b_path": "/studio/hudl-promo-code-2025"
+        },
+        {
+          "similarity": 0.5697940503432495,
+          "a": "best volleyball stats app",
+          "b": "aau basketball app",
+          "a_path": "/studio/best-volleyball-stats-app",
+          "b_path": "/studio/aau-basketball-app"
+        },
+        {
+          "similarity": 0.5695238095238095,
+          "a": "how much is a hudl subscription",
+          "b": "promo code for hudl",
+          "a_path": "/studio/how-much-is-a-hudl-subscription",
+          "b_path": "/studio/promo-code-for-hudl"
+        },
+        {
+          "similarity": 0.568445475638051,
+          "a": "hudl assist football",
+          "b": "hudl assit",
+          "a_path": "/studio/hudl-assist-football",
+          "b_path": "/studio/hudl-assit"
+        },
+        {
+          "similarity": 0.5684410646387833,
+          "a": "hudl focus flex price",
+          "b": "veo cameras for sale",
+          "a_path": "/studio/hudl-focus-flex-price",
+          "b_path": "/studio/veo-cameras-for-sale"
+        },
+        {
+          "similarity": 0.5681818181818182,
+          "a": "hudl titan",
+          "b": "hudl in stat",
+          "a_path": "/studio/hudl-titan",
+          "b_path": "/studio/hudl-in-stat"
+        },
+        {
+          "similarity": 0.5678160919540229,
+          "a": "chameleon camera",
+          "b": "gaming tripod",
+          "a_path": "/studio/chameleon-camera",
+          "b_path": "/studio/gaming-tripod"
+        },
+        {
+          "similarity": 0.5675057208237986,
+          "a": "veo vs trace",
+          "b": "veo vs trace camera",
+          "a_path": "/studio/veo-vs-trace",
+          "b_path": "/studio/veo-vs-trace-camera"
+        },
+        {
+          "similarity": 0.5642201834862385,
+          "a": "football camera",
+          "b": "camera football",
+          "a_path": "/studio/football-camera",
+          "b_path": "/studio/camera-football"
+        },
+        {
+          "similarity": 0.5641509433962264,
+          "a": "cost of hudl",
+          "b": "veo camera cost",
+          "a_path": "/studio/cost-of-hudl",
+          "b_path": "/studio/veo-camera-cost"
+        },
+        {
+          "similarity": 0.5635103926096998,
+          "a": "hudl focus app",
+          "b": "best volleyball stats app",
+          "a_path": "/studio/hudl-focus-app",
+          "b_path": "/studio/best-volleyball-stats-app"
+        },
+        {
+          "similarity": 0.5632183908045977,
+          "a": "baseball hudl",
+          "b": "hudl softball",
+          "a_path": "/studio/baseball-hudl",
+          "b_path": "/studio/hudl-softball"
+        },
+        {
+          "similarity": 0.5632183908045977,
+          "a": "hudl soccer",
+          "b": "hudl focus outdoor camera",
+          "a_path": "/studio/hudl-soccer",
+          "b_path": "/studio/hudl-focus-outdoor-camera"
+        },
+        {
+          "similarity": 0.5616438356164384,
+          "a": "trace vs veo",
+          "b": "xbotgo vs trace",
+          "a_path": "/studio/trace-vs-veo",
+          "b_path": "/studio/xbotgo-vs-trace"
+        },
+        {
+          "similarity": 0.5616438356164384,
+          "a": "hudl baseball",
+          "b": "hudl softball",
+          "a_path": "/studio/hudl-baseball",
+          "b_path": "/studio/hudl-softball"
+        },
+        {
+          "similarity": 0.5610859728506787,
+          "a": "hudl on tv",
+          "b": "hudl app for tv",
+          "a_path": "/studio/hudl-on-tv",
+          "b_path": "/studio/hudl-app-for-tv"
+        },
+        {
+          "similarity": 0.5606407322654462,
+          "a": "hudl baseball",
+          "b": "baseball hudl",
+          "a_path": "/studio/hudl-baseball",
+          "b_path": "/studio/baseball-hudl"
+        },
+        {
+          "similarity": 0.5598194130925508,
+          "a": "how much is hudl",
+          "b": "how much is a hudl",
+          "a_path": "/studio/how-much-is-hudl",
+          "b_path": "/studio/how-much-is-a-hudl"
+        },
+        {
+          "similarity": 0.5597189695550351,
+          "a": "hudl hockey",
+          "b": "instat hudl hockey",
+          "a_path": "/studio/hudl-hockey",
+          "b_path": "/studio/instat-hudl-hockey"
+        },
+        {
+          "similarity": 0.5593607305936074,
+          "a": "titan hudl",
+          "b": "hudl flex camera",
+          "a_path": "/studio/titan-hudl",
+          "b_path": "/studio/hudl-flex-camera"
+        },
+        {
+          "similarity": 0.5590909090909091,
+          "a": "hockey camera",
+          "b": "baseball video camera",
+          "a_path": "/studio/hockey-camera",
+          "b_path": "/studio/baseball-video-camera"
+        },
+        {
+          "similarity": 0.5587121212121212,
+          "a": "promo code for hudl",
+          "b": "veo go subscription",
+          "a_path": "/studio/promo-code-for-hudl",
+          "b_path": "/studio/veo-go-subscription"
+        },
+        {
+          "similarity": 0.5584905660377358,
+          "a": "does hudl cost money",
+          "b": "do you have to pay for hudl",
+          "a_path": "/studio/does-hudl-cost-money",
+          "b_path": "/studio/do-you-have-to-pay-for-hudl"
+        },
+        {
+          "similarity": 0.5580865603644647,
+          "a": "hudl iq",
+          "b": "hudl in stat",
+          "a_path": "/studio/hudl-iq",
+          "b_path": "/studio/hudl-in-stat"
+        },
+        {
+          "similarity": 0.5580865603644647,
+          "a": "hudl titan",
+          "b": "hudl iq",
+          "a_path": "/studio/hudl-titan",
+          "b_path": "/studio/hudl-iq"
+        },
+        {
+          "similarity": 0.5576036866359447,
+          "a": "baseball hudl",
+          "b": "basketball film breakdown software",
+          "a_path": "/studio/baseball-hudl",
+          "b_path": "/studio/basketball-film-breakdown-software"
+        },
+        {
+          "similarity": 0.5573394495412844,
+          "a": "soccer camera",
+          "b": "soccer tracking camera",
+          "a_path": "/studio/soccer-camera",
+          "b_path": "/studio/soccer-tracking-camera"
+        },
+        {
+          "similarity": 0.5570776255707762,
+          "a": "basketball video software",
+          "b": "aau basketball app",
+          "a_path": "/studio/basketball-video-software",
+          "b_path": "/studio/aau-basketball-app"
+        },
+        {
+          "similarity": 0.5570342205323194,
+          "a": "how much is a hudl subscription",
+          "b": "veo go subscription",
+          "a_path": "/studio/how-much-is-a-hudl-subscription",
+          "b_path": "/studio/veo-go-subscription"
+        },
+        {
+          "similarity": 0.5568181818181818,
+          "a": "pickleball cameras",
+          "b": "best camera to record volleyball games",
+          "a_path": "/studio/pickleball-cameras",
+          "b_path": "/studio/best-camera-to-record-volleyball-games"
+        },
+        {
+          "similarity": 0.5568181818181818,
+          "a": "titan hudl",
+          "b": "hudl flex",
+          "a_path": "/studio/titan-hudl",
+          "b_path": "/studio/hudl-flex"
+        },
+        {
+          "similarity": 0.5568181818181818,
+          "a": "hudl titan",
+          "b": "titan hudl",
+          "a_path": "/studio/hudl-titan",
+          "b_path": "/studio/titan-hudl"
+        },
+        {
+          "similarity": 0.5567928730512249,
+          "a": "best camera for football videography",
+          "b": "best camera for football games",
+          "a_path": "/studio/best-camera-for-football-videography",
+          "b_path": "/studio/best-camera-for-football-games"
+        },
+        {
+          "similarity": 0.5565610859728507,
+          "a": "camera football",
+          "b": "football camera system",
+          "a_path": "/studio/camera-football",
+          "b_path": "/studio/football-camera-system"
+        },
+        {
+          "similarity": 0.5565610859728507,
+          "a": "camera football",
+          "b": "best camera for football videography",
+          "a_path": "/studio/camera-football",
+          "b_path": "/studio/best-camera-for-football-videography"
+        },
+        {
+          "similarity": 0.5565610859728507,
+          "a": "football camera",
+          "b": "football camera system",
+          "a_path": "/studio/football-camera",
+          "b_path": "/studio/football-camera-system"
+        },
+        {
+          "similarity": 0.5565610859728507,
+          "a": "football camera",
+          "b": "best camera for football videography",
+          "a_path": "/studio/football-camera",
+          "b_path": "/studio/best-camera-for-football-videography"
+        },
+        {
+          "similarity": 0.5563218390804597,
+          "a": "volleyball stats app",
+          "b": "volleyball stat apps",
+          "a_path": "/studio/volleyball-stats-app",
+          "b_path": "/studio/volleyball-stat-apps"
+        },
+        {
+          "similarity": 0.5563063063063063,
+          "a": "hudl on tv",
+          "b": "hudl tv app",
+          "a_path": "/studio/hudl-on-tv",
+          "b_path": "/studio/hudl-tv-app"
+        },
+        {
+          "similarity": 0.5560640732265446,
+          "a": "trace vs veo",
+          "b": "trace ai camera",
+          "a_path": "/studio/trace-vs-veo",
+          "b_path": "/studio/trace-ai-camera"
+        },
+        {
+          "similarity": 0.5558086560364465,
+          "a": "hudl flex",
+          "b": "bt volleyball camera",
+          "a_path": "/studio/hudl-flex",
+          "b_path": "/studio/bt-volleyball-camera"
+        },
+        {
+          "similarity": 0.5555555555555556,
+          "a": "best video camera for football",
+          "b": "best video camera for football games",
+          "a_path": "/studio/best-video-camera-for-football",
+          "b_path": "/studio/best-video-camera-for-football-games"
+        },
+        {
+          "similarity": 0.5552995391705069,
+          "a": "production truck hudl",
+          "b": "soccer camera systems",
+          "a_path": "/studio/production-truck-hudl",
+          "b_path": "/studio/soccer-camera-systems"
+        },
+        {
+          "similarity": 0.5552995391705069,
+          "a": "hudl assist",
+          "b": "hudl wrestling",
+          "a_path": "/studio/hudl-assist",
+          "b_path": "/studio/hudl-wrestling"
+        },
+        {
+          "similarity": 0.5551330798479087,
+          "a": "do you have to pay for hudl",
+          "b": "veo camera for sale",
+          "a_path": "/studio/do-you-have-to-pay-for-hudl",
+          "b_path": "/studio/veo-camera-for-sale"
+        },
+        {
+          "similarity": 0.555045871559633,
+          "a": "volleyball stat apps",
+          "b": "best volleyball stats app",
+          "a_path": "/studio/volleyball-stat-apps",
+          "b_path": "/studio/best-volleyball-stats-app"
+        },
+        {
+          "similarity": 0.5545454545454546,
+          "a": "hudl shop",
+          "b": "best soccer camera",
+          "a_path": "/studio/hudl-shop",
+          "b_path": "/studio/best-soccer-camera"
+        },
+        {
+          "similarity": 0.5545454545454546,
+          "a": "hudl focus flex",
+          "b": "hudl flex",
+          "a_path": "/studio/hudl-focus-flex",
+          "b_path": "/studio/hudl-flex"
+        },
+        {
+          "similarity": 0.5542725173210161,
+          "a": "hudl balltime",
+          "b": "hudl fastdraw",
+          "a_path": "/studio/hudl-balltime",
+          "b_path": "/studio/hudl-fastdraw"
+        },
+        {
+          "similarity": 0.5534883720930233,
+          "a": "volleymetrics hudl",
+          "b": "volleyball stats app",
+          "a_path": "/studio/volleymetrics-hudl",
+          "b_path": "/studio/volleyball-stats-app"
+        },
+        {
+          "similarity": 0.5534351145038168,
+          "a": "soccer camera without subscription",
+          "b": "buy trace camera",
+          "a_path": "/studio/soccer-camera-without-subscription",
+          "b_path": "/studio/buy-trace-camera"
+        },
+        {
+          "similarity": 0.5532879818594104,
+          "a": "hudl focus app",
+          "b": "aau basketball app",
+          "a_path": "/studio/hudl-focus-app",
+          "b_path": "/studio/aau-basketball-app"
+        },
+        {
+          "similarity": 0.5532879818594104,
+          "a": "hudl for athletes",
+          "b": "hudl softball",
+          "a_path": "/studio/hudl-for-athletes",
+          "b_path": "/studio/hudl-softball"
+        },
+        {
+          "similarity": 0.5532407407407407,
+          "a": "hudl production truck",
+          "b": "soccer camera system",
+          "a_path": "/studio/hudl-production-truck",
+          "b_path": "/studio/soccer-camera-system"
+        },
+        {
+          "similarity": 0.5529953917050692,
+          "a": "team hudl",
+          "b": "trace camera for soccer",
+          "a_path": "/studio/team-hudl",
+          "b_path": "/studio/trace-camera-for-soccer"
+        },
+        {
+          "similarity": 0.5528089887640449,
+          "a": "hockey camera",
+          "b": "best video camera for football",
+          "a_path": "/studio/hockey-camera",
+          "b_path": "/studio/best-video-camera-for-football"
+        }
+      ]
+    },
+    "whole_page": {
+      "all_pair_mean": 0.22149525626369515,
+      "all_pair_median": 0.19978401727861772,
+      "maximum": 0.6897058823529412,
+      "nearest_page_mean": 0.5582580332350406,
+      "nearest_page_median": 0.5988700564971752,
+      "nearest_page_p90": 0.635045975017349,
+      "pages_by_nearest_threshold": {
+        "0.5": 428,
+        "0.6": 273,
+        "0.7": 0,
+        "0.8": 0,
+        "0.9": 0
+      },
+      "pairs_by_threshold": {
+        "0.5": 1140,
+        "0.6": 282,
+        "0.7": 0,
+        "0.8": 0,
+        "0.9": 0
+      },
+      "expanded289_nearest_page_mean": 0.5209537877191385,
+      "expanded289_pages_nearest_ge70": 0,
+      "mean_words": 549.6594594594594,
+      "top_pairs": [
+        {
+          "similarity": 0.6897058823529412,
+          "a": "baseball camera",
+          "b": "baseball video camera",
+          "a_path": "/studio/baseball-camera",
+          "b_path": "/studio/baseball-video-camera"
+        },
+        {
+          "similarity": 0.6873111782477341,
+          "a": "volleyball stats app",
+          "b": "best volleyball stats app",
+          "a_path": "/studio/volleyball-stats-app",
+          "b_path": "/studio/best-volleyball-stats-app"
+        },
+        {
+          "similarity": 0.6797583081570997,
+          "a": "veo vs trace",
+          "b": "veo vs trace camera",
+          "a_path": "/studio/veo-vs-trace",
+          "b_path": "/studio/veo-vs-trace-camera"
+        },
+        {
+          "similarity": 0.6690962099125365,
+          "a": "best video camera for football",
+          "b": "best video camera for football games",
+          "a_path": "/studio/best-video-camera-for-football",
+          "b_path": "/studio/best-video-camera-for-football-games"
+        },
+        {
+          "similarity": 0.6686303387334315,
+          "a": "football camera",
+          "b": "best camera for football videography",
+          "a_path": "/studio/football-camera",
+          "b_path": "/studio/best-camera-for-football-videography"
+        },
+        {
+          "similarity": 0.6666666666666666,
+          "a": "hudl flex camera",
+          "b": "hudl flex",
+          "a_path": "/studio/hudl-flex-camera",
+          "b_path": "/studio/hudl-flex"
+        },
+        {
+          "similarity": 0.6641337386018237,
+          "a": "hudl baseball",
+          "b": "baseball hudl",
+          "a_path": "/studio/hudl-baseball",
+          "b_path": "/studio/baseball-hudl"
+        },
+        {
+          "similarity": 0.663093415007657,
+          "a": "best video camera for youth sports",
+          "b": "best camera for youth sports",
+          "a_path": "/studio/best-video-camera-for-youth-sports",
+          "b_path": "/studio/best-camera-for-youth-sports"
+        },
+        {
+          "similarity": 0.6615853658536586,
+          "a": "volleymetrics hudl",
+          "b": "hudl volleymetrics",
+          "a_path": "/studio/volleymetrics-hudl",
+          "b_path": "/studio/hudl-volleymetrics"
+        },
+        {
+          "similarity": 0.6607929515418502,
+          "a": "how do you clean hockey equipment",
+          "b": "washing hockey equipment",
+          "a_path": "/studio/how-do-you-clean-hockey-equipment",
+          "b_path": "/studio/washing-hockey-equipment"
+        },
+        {
+          "similarity": 0.6598837209302325,
+          "a": "best camera for football videography",
+          "b": "best camera for football games",
+          "a_path": "/studio/best-camera-for-football-videography",
+          "b_path": "/studio/best-camera-for-football-games"
+        },
+        {
+          "similarity": 0.6596385542168675,
+          "a": "basketball game recorder",
+          "b": "basketball game camera",
+          "a_path": "/studio/basketball-game-recorder",
+          "b_path": "/studio/basketball-game-camera"
+        },
+        {
+          "similarity": 0.6593567251461988,
+          "a": "football camera",
+          "b": "football camera system",
+          "a_path": "/studio/football-camera",
+          "b_path": "/studio/football-camera-system"
+        },
+        {
+          "similarity": 0.657856093979442,
+          "a": "soccer tracking camera",
+          "b": "best robotic camera for soccer",
+          "a_path": "/studio/soccer-tracking-camera",
+          "b_path": "/studio/best-robotic-camera-for-soccer"
+        },
+        {
+          "similarity": 0.657856093979442,
+          "a": "hockey camera",
+          "b": "best camera for hockey games",
+          "a_path": "/studio/hockey-camera",
+          "b_path": "/studio/best-camera-for-hockey-games"
+        },
+        {
+          "similarity": 0.6562962962962963,
+          "a": "soccer camera",
+          "b": "soccer game camera",
+          "a_path": "/studio/soccer-camera",
+          "b_path": "/studio/soccer-game-camera"
+        },
+        {
+          "similarity": 0.6555716353111433,
+          "a": "football camera system",
+          "b": "best camera for football games",
+          "a_path": "/studio/football-camera-system",
+          "b_path": "/studio/best-camera-for-football-games"
+        },
+        {
+          "similarity": 0.6545454545454545,
+          "a": "hudl for baseball",
+          "b": "baseball hudl",
+          "a_path": "/studio/hudl-for-baseball",
+          "b_path": "/studio/baseball-hudl"
+        },
+        {
+          "similarity": 0.6539050535987749,
+          "a": "hudl focus flex",
+          "b": "hudl flex camera",
+          "a_path": "/studio/hudl-focus-flex",
+          "b_path": "/studio/hudl-flex-camera"
+        },
+        {
+          "similarity": 0.6524926686217009,
+          "a": "hockey camera",
+          "b": "ice hockey camera",
+          "a_path": "/studio/hockey-camera",
+          "b_path": "/studio/ice-hockey-camera"
+        },
+        {
+          "similarity": 0.6519823788546255,
+          "a": "football camera",
+          "b": "camera football",
+          "a_path": "/studio/football-camera",
+          "b_path": "/studio/camera-football"
+        },
+        {
+          "similarity": 0.65,
+          "a": "hudl fan subscription",
+          "b": "hudl free trial",
+          "a_path": "/studio/hudl-fan-subscription",
+          "b_path": "/studio/hudl-free-trial"
+        },
+        {
+          "similarity": 0.6492537313432836,
+          "a": "hudl packages",
+          "b": "hudl assist plus",
+          "a_path": "/studio/hudl-packages",
+          "b_path": "/studio/hudl-assist-plus"
+        },
+        {
+          "similarity": 0.6491228070175439,
+          "a": "camera football",
+          "b": "best camera for football videography",
+          "a_path": "/studio/camera-football",
+          "b_path": "/studio/best-camera-for-football-videography"
+        },
+        {
+          "similarity": 0.6484490398818316,
+          "a": "camera for recording soccer games",
+          "b": "soccer game camera",
+          "a_path": "/studio/camera-for-recording-soccer-games",
+          "b_path": "/studio/soccer-game-camera"
+        },
+        {
+          "similarity": 0.6467153284671533,
+          "a": "hudl titan",
+          "b": "hudl iq",
+          "a_path": "/studio/hudl-titan",
+          "b_path": "/studio/hudl-iq"
+        },
+        {
+          "similarity": 0.6451612903225806,
+          "a": "soccer camera",
+          "b": "camera for recording soccer games",
+          "a_path": "/studio/soccer-camera",
+          "b_path": "/studio/camera-for-recording-soccer-games"
+        },
+        {
+          "similarity": 0.6448326055312955,
+          "a": "camera football",
+          "b": "football camera system",
+          "a_path": "/studio/camera-football",
+          "b_path": "/studio/football-camera-system"
+        },
+        {
+          "similarity": 0.6448326055312955,
+          "a": "soccer camera",
+          "b": "soccer camera recorder",
+          "a_path": "/studio/soccer-camera",
+          "b_path": "/studio/soccer-camera-recorder"
+        },
+        {
+          "similarity": 0.644122383252818,
+          "a": "xbotgo nt4 tripod",
+          "b": "xbotgo chameleon tripod",
+          "a_path": "/studio/xbotgo-nt4-tripod",
+          "b_path": "/studio/xbotgo-chameleon-tripod"
+        },
+        {
+          "similarity": 0.6435786435786436,
+          "a": "football camera",
+          "b": "best camera for football games",
+          "a_path": "/studio/football-camera",
+          "b_path": "/studio/best-camera-for-football-games"
+        },
+        {
+          "similarity": 0.6421356421356421,
+          "a": "best camera for football videography",
+          "b": "football camera system",
+          "a_path": "/studio/best-camera-for-football-videography",
+          "b_path": "/studio/football-camera-system"
+        },
+        {
+          "similarity": 0.641566265060241,
+          "a": "auto follow camera",
+          "b": "auto follow camera for sports",
+          "a_path": "/studio/auto-follow-camera",
+          "b_path": "/studio/auto-follow-camera-for-sports"
+        },
+        {
+          "similarity": 0.6412884333821376,
+          "a": "pickleball camera",
+          "b": "field hockey camera",
+          "a_path": "/studio/pickleball-camera",
+          "b_path": "/studio/field-hockey-camera"
+        },
+        {
+          "similarity": 0.6410998552821997,
+          "a": "camera football",
+          "b": "best camera for football games",
+          "a_path": "/studio/camera-football",
+          "b_path": "/studio/best-camera-for-football-games"
+        },
+        {
+          "similarity": 0.6410256410256411,
+          "a": "best auto tracking camera for sports",
+          "b": "best ai tracking camera for sports",
+          "a_path": "/studio/best-auto-tracking-camera-for-sports",
+          "b_path": "/studio/best-ai-tracking-camera-for-sports"
+        },
+        {
+          "similarity": 0.6399394856278366,
+          "a": "hudl focus flex",
+          "b": "hudl flex",
+          "a_path": "/studio/hudl-focus-flex",
+          "b_path": "/studio/hudl-flex"
+        },
+        {
+          "similarity": 0.6377245508982036,
+          "a": "hudl for baseball",
+          "b": "hudl baseball camera",
+          "a_path": "/studio/hudl-for-baseball",
+          "b_path": "/studio/hudl-baseball-camera"
+        },
+        {
+          "similarity": 0.637444279346211,
+          "a": "camera to record basketball games",
+          "b": "camera basketball",
+          "a_path": "/studio/camera-to-record-basketball-games",
+          "b_path": "/studio/camera-basketball"
+        },
+        {
+          "similarity": 0.6353111432706223,
+          "a": "ice hockey camera",
+          "b": "best camera for hockey games",
+          "a_path": "/studio/ice-hockey-camera",
+          "b_path": "/studio/best-camera-for-hockey-games"
+        },
+        {
+          "similarity": 0.6351550960118169,
+          "a": "sports video camera",
+          "b": "basketball game camera",
+          "a_path": "/studio/sports-video-camera",
+          "b_path": "/studio/basketball-game-camera"
+        },
+        {
+          "similarity": 0.6351145038167939,
+          "a": "best sports tracking camera",
+          "b": "best basketball tracking camera",
+          "a_path": "/studio/best-sports-tracking-camera",
+          "b_path": "/studio/best-basketball-tracking-camera"
+        },
+        {
+          "similarity": 0.6349431818181818,
+          "a": "baseball camera",
+          "b": "best video camera for baseball games",
+          "a_path": "/studio/baseball-camera",
+          "b_path": "/studio/best-video-camera-for-baseball-games"
+        },
+        {
+          "similarity": 0.6347826086956522,
+          "a": "hockey cameras",
+          "b": "best camera for hockey games",
+          "a_path": "/studio/hockey-cameras",
+          "b_path": "/studio/best-camera-for-hockey-games"
+        },
+        {
+          "similarity": 0.6345864661654136,
+          "a": "best camera for sports videography",
+          "b": "camera for sports videography",
+          "a_path": "/studio/best-camera-for-sports-videography",
+          "b_path": "/studio/camera-for-sports-videography"
+        },
+        {
+          "similarity": 0.634375,
+          "a": "hudl remote",
+          "b": "hudl bluetooth remote",
+          "a_path": "/studio/hudl-remote",
+          "b_path": "/studio/hudl-bluetooth-remote"
+        },
+        {
+          "similarity": 0.6340361445783133,
+          "a": "ai powered sports camera",
+          "b": "auto follow camera for sports",
+          "a_path": "/studio/ai-powered-sports-camera",
+          "b_path": "/studio/auto-follow-camera-for-sports"
+        },
+        {
+          "similarity": 0.6336336336336337,
+          "a": "sport tracking camera",
+          "b": "ai sports tracking camera",
+          "a_path": "/studio/sport-tracking-camera",
+          "b_path": "/studio/ai-sports-tracking-camera"
+        },
+        {
+          "similarity": 0.6331444759206799,
+          "a": "best video camera for baseball games",
+          "b": "best camera for streaming baseball games",
+          "a_path": "/studio/best-video-camera-for-baseball-games",
+          "b_path": "/studio/best-camera-for-streaming-baseball-games"
+        },
+        {
+          "similarity": 0.6327769347496206,
+          "a": "sport camera tracker",
+          "b": "camera tracking system",
+          "a_path": "/studio/sport-camera-tracker",
+          "b_path": "/studio/camera-tracking-system"
+        },
+        {
+          "similarity": 0.6327433628318584,
+          "a": "camera soccer",
+          "b": "soccer camera systems",
+          "a_path": "/studio/camera-soccer",
+          "b_path": "/studio/soccer-camera-systems"
+        },
+        {
+          "similarity": 0.6325648414985591,
+          "a": "best camera for soccer games",
+          "b": "best video camera for soccer",
+          "a_path": "/studio/best-camera-for-soccer-games",
+          "b_path": "/studio/best-video-camera-for-soccer"
+        },
+        {
+          "similarity": 0.6324257425742574,
+          "a": "hudl cost",
+          "b": "cost of hudl",
+          "a_path": "/studio/hudl-cost",
+          "b_path": "/studio/cost-of-hudl"
+        },
+        {
+          "similarity": 0.6324167872648335,
+          "a": "basketball video breakdown software",
+          "b": "basketball film breakdown software",
+          "a_path": "/studio/basketball-video-breakdown-software",
+          "b_path": "/studio/basketball-film-breakdown-software"
+        },
+        {
+          "similarity": 0.632375189107413,
+          "a": "motion following camera",
+          "b": "automatic follow camera",
+          "a_path": "/studio/motion-following-camera",
+          "b_path": "/studio/automatic-follow-camera"
+        },
+        {
+          "similarity": 0.632375189107413,
+          "a": "motion following camera",
+          "b": "automatic tracking camera for sports",
+          "a_path": "/studio/motion-following-camera",
+          "b_path": "/studio/automatic-tracking-camera-for-sports"
+        },
+        {
+          "similarity": 0.632183908045977,
+          "a": "football tracking camera",
+          "b": "auto tracking camera for football",
+          "a_path": "/studio/football-tracking-camera",
+          "b_path": "/studio/auto-tracking-camera-for-football"
+        },
+        {
+          "similarity": 0.6314285714285715,
+          "a": "best video camera for football games",
+          "b": "football game camera",
+          "a_path": "/studio/best-video-camera-for-football-games",
+          "b_path": "/studio/football-game-camera"
+        },
+        {
+          "similarity": 0.6313497822931785,
+          "a": "soccer game camera",
+          "b": "soccer camera recorder",
+          "a_path": "/studio/soccer-game-camera",
+          "b_path": "/studio/soccer-camera-recorder"
+        },
+        {
+          "similarity": 0.631184407796102,
+          "a": "automatic tracking camera for sports",
+          "b": "auto follow camera for sports",
+          "a_path": "/studio/automatic-tracking-camera-for-sports",
+          "b_path": "/studio/auto-follow-camera-for-sports"
+        },
+        {
+          "similarity": 0.6309859154929578,
+          "a": "best video camera for baseball games",
+          "b": "baseball video camera",
+          "a_path": "/studio/best-video-camera-for-baseball-games",
+          "b_path": "/studio/baseball-video-camera"
+        },
+        {
+          "similarity": 0.6309696092619392,
+          "a": "best camera to record basketball games",
+          "b": "video camera for sport",
+          "a_path": "/studio/best-camera-to-record-basketball-games",
+          "b_path": "/studio/video-camera-for-sport"
+        },
+        {
+          "similarity": 0.6309226932668329,
+          "a": "hudl cost",
+          "b": "hudl focus flex price",
+          "a_path": "/studio/hudl-cost",
+          "b_path": "/studio/hudl-focus-flex-price"
+        },
+        {
+          "similarity": 0.6308823529411764,
+          "a": "sports video camera",
+          "b": "basketball recording camera",
+          "a_path": "/studio/sports-video-camera",
+          "b_path": "/studio/basketball-recording-camera"
+        },
+        {
+          "similarity": 0.6305170239596469,
+          "a": "cost of hudl",
+          "b": "hudl focus flex price",
+          "a_path": "/studio/cost-of-hudl",
+          "b_path": "/studio/hudl-focus-flex-price"
+        },
+        {
+          "similarity": 0.629570747217806,
+          "a": "xbotgo ai sports gimbal",
+          "b": "xbotgo gimbal",
+          "a_path": "/studio/xbotgo-ai-sports-gimbal",
+          "b_path": "/studio/xbotgo-gimbal"
+        },
+        {
+          "similarity": 0.6293494704992436,
+          "a": "ai tracking camera",
+          "b": "motion following camera",
+          "a_path": "/studio/ai-tracking-camera",
+          "b_path": "/studio/motion-following-camera"
+        },
+        {
+          "similarity": 0.6291012838801712,
+          "a": "hudl titan",
+          "b": "hudl in stat",
+          "a_path": "/studio/hudl-titan",
+          "b_path": "/studio/hudl-in-stat"
+        },
+        {
+          "similarity": 0.6287425149700598,
+          "a": "video recorder for sports",
+          "b": "sports video equipment",
+          "a_path": "/studio/video-recorder-for-sports",
+          "b_path": "/studio/sports-video-equipment"
+        },
+        {
+          "similarity": 0.6285714285714286,
+          "a": "best camera for sports videography",
+          "b": "sports videographer camera",
+          "a_path": "/studio/best-camera-for-sports-videography",
+          "b_path": "/studio/sports-videographer-camera"
+        },
+        {
+          "similarity": 0.6284875183553598,
+          "a": "video coaching software",
+          "b": "video review app",
+          "a_path": "/studio/video-coaching-software",
+          "b_path": "/studio/video-review-app"
+        },
+        {
+          "similarity": 0.6284470246734397,
+          "a": "soccer game camera",
+          "b": "best soccer video camera",
+          "a_path": "/studio/soccer-game-camera",
+          "b_path": "/studio/best-soccer-video-camera"
+        },
+        {
+          "similarity": 0.6284470246734397,
+          "a": "soccer game camera",
+          "b": "soccer game recording camera",
+          "a_path": "/studio/soccer-game-camera",
+          "b_path": "/studio/soccer-game-recording-camera"
+        },
+        {
+          "similarity": 0.6283582089552239,
+          "a": "tracking video camera for sports",
+          "b": "tracking video camera",
+          "a_path": "/studio/tracking-video-camera-for-sports",
+          "b_path": "/studio/tracking-video-camera"
+        },
+        {
+          "similarity": 0.627831715210356,
+          "a": "xbotgo nt4 tripod",
+          "b": "xbotgo falcon tripod",
+          "a_path": "/studio/xbotgo-nt4-tripod",
+          "b_path": "/studio/xbotgo-falcon-tripod"
+        },
+        {
+          "similarity": 0.6277056277056277,
+          "a": "hudl titan",
+          "b": "titan hudl",
+          "a_path": "/studio/hudl-titan",
+          "b_path": "/studio/titan-hudl"
+        },
+        {
+          "similarity": 0.6273006134969326,
+          "a": "download from hudl",
+          "b": "download hudl videos free",
+          "a_path": "/studio/download-from-hudl",
+          "b_path": "/studio/download-hudl-videos-free"
+        },
+        {
+          "similarity": 0.6272189349112426,
+          "a": "basketball recording camera",
+          "b": "basketball game camera",
+          "a_path": "/studio/basketball-recording-camera",
+          "b_path": "/studio/basketball-game-camera"
+        },
+        {
+          "similarity": 0.6270676691729323,
+          "a": "tracking camera for sports",
+          "b": "camera follows movement",
+          "a_path": "/studio/tracking-camera-for-sports",
+          "b_path": "/studio/camera-follows-movement"
+        },
+        {
+          "similarity": 0.6270096463022508,
+          "a": "hudl competitors",
+          "b": "hudl alternative",
+          "a_path": "/studio/hudl-competitors",
+          "b_path": "/studio/hudl-alternative"
+        },
+        {
+          "similarity": 0.6268656716417911,
+          "a": "hudl focus app",
+          "b": "download hudl app",
+          "a_path": "/studio/hudl-focus-app",
+          "b_path": "/studio/download-hudl-app"
+        },
+        {
+          "similarity": 0.6265060240963856,
+          "a": "ai tracking camera",
+          "b": "automatic follow camera",
+          "a_path": "/studio/ai-tracking-camera",
+          "b_path": "/studio/automatic-follow-camera"
+        },
+        {
+          "similarity": 0.6261261261261262,
+          "a": "best camera for sports videography",
+          "b": "cameras for sports videography",
+          "a_path": "/studio/best-camera-for-sports-videography",
+          "b_path": "/studio/cameras-for-sports-videography"
+        },
+        {
+          "similarity": 0.6260744985673352,
+          "a": "basketball video software",
+          "b": "youth basketball academies benefits all-in-one sports software",
+          "a_path": "/studio/basketball-video-software",
+          "b_path": "/studio/youth-basketball-academies-benefits-all-in-one-sports-software"
+        },
+        {
+          "similarity": 0.6260744985673352,
+          "a": "best camera for football videography",
+          "b": "cameras to record football games",
+          "a_path": "/studio/best-camera-for-football-videography",
+          "b_path": "/studio/cameras-to-record-football-games"
+        },
+        {
+          "similarity": 0.6257396449704142,
+          "a": "video camera for sports",
+          "b": "camera for recording games",
+          "a_path": "/studio/video-camera-for-sports",
+          "b_path": "/studio/camera-for-recording-games"
+        },
+        {
+          "similarity": 0.6255380200860832,
+          "a": "best sports camera for soccer",
+          "b": "best soccer video camera",
+          "a_path": "/studio/best-sports-camera-for-soccer",
+          "b_path": "/studio/best-soccer-video-camera"
+        },
+        {
+          "similarity": 0.6255380200860832,
+          "a": "best soccer camera",
+          "b": "soccer game recording camera",
+          "a_path": "/studio/best-soccer-camera",
+          "b_path": "/studio/soccer-game-recording-camera"
+        },
+        {
+          "similarity": 0.6255380200860832,
+          "a": "camera to record soccer games",
+          "b": "best soccer video camera",
+          "a_path": "/studio/camera-to-record-soccer-games",
+          "b_path": "/studio/best-soccer-video-camera"
+        },
+        {
+          "similarity": 0.6253071253071253,
+          "a": "hudl fan subscription",
+          "b": "hudl fan promo code",
+          "a_path": "/studio/hudl-fan-subscription",
+          "b_path": "/studio/hudl-fan-promo-code"
+        },
+        {
+          "similarity": 0.6251944012441679,
+          "a": "hudl remote",
+          "b": "remote for hudl",
+          "a_path": "/studio/hudl-remote",
+          "b_path": "/studio/remote-for-hudl"
+        },
+        {
+          "similarity": 0.6251808972503617,
+          "a": "cameras for soccer games",
+          "b": "cameras to record soccer games",
+          "a_path": "/studio/cameras-for-soccer-games",
+          "b_path": "/studio/cameras-to-record-soccer-games"
+        },
+        {
+          "similarity": 0.6248216833095578,
+          "a": "baseball camera",
+          "b": "baseball streaming camera",
+          "a_path": "/studio/baseball-camera",
+          "b_path": "/studio/baseball-streaming-camera"
+        },
+        {
+          "similarity": 0.6248196248196248,
+          "a": "camera for recording soccer games",
+          "b": "soccer game recording camera",
+          "a_path": "/studio/camera-for-recording-soccer-games",
+          "b_path": "/studio/soccer-game-recording-camera"
+        },
+        {
+          "similarity": 0.6246290801186943,
+          "a": "cameras in sport",
+          "b": "camera to record basketball games",
+          "a_path": "/studio/cameras-in-sport",
+          "b_path": "/studio/camera-to-record-basketball-games"
+        },
+        {
+          "similarity": 0.624441132637854,
+          "a": "match camera",
+          "b": "sports game camera",
+          "a_path": "/studio/match-camera",
+          "b_path": "/studio/sports-game-camera"
+        },
+        {
+          "similarity": 0.6239193083573487,
+          "a": "cameras for soccer games",
+          "b": "best camera for soccer games",
+          "a_path": "/studio/cameras-for-soccer-games",
+          "b_path": "/studio/best-camera-for-soccer-games"
+        },
+        {
+          "similarity": 0.6238670694864048,
+          "a": "motion following camera",
+          "b": "sports camera tracking system",
+          "a_path": "/studio/motion-following-camera",
+          "b_path": "/studio/sports-camera-tracking-system"
+        },
+        {
+          "similarity": 0.6238670694864048,
+          "a": "camera for sports",
+          "b": "camera sports",
+          "a_path": "/studio/camera-for-sports",
+          "b_path": "/studio/camera-sports"
+        },
+        {
+          "similarity": 0.6235294117647059,
+          "a": "basketball recording camera",
+          "b": "basketball game recorder",
+          "a_path": "/studio/basketball-recording-camera",
+          "b_path": "/studio/basketball-game-recorder"
+        }
+      ]
+    }
+  },
+  "repeated_paragraphs": {
+    "definition": "Share of paragraph words in exact paragraphs reused by at least 10 pages; excludes non-paragraph UI and headings.",
+    "median_page_word_share": 0.7518518518518519,
+    "mean_page_word_share": 0.6810260791384459,
+    "top_blocks": [
+      {
+        "pages": 555,
+        "text": "choose an mp4 mov or webm above preview it then save it locally"
+      },
+      {
+        "pages": 555,
+        "text": "interaction demo processing is simulated download saves an unchanged copy of the original no upload or automatic clipping is performed"
+      },
+      {
+        "pages": 147,
+        "text": "no the current interface is a local interaction preview it does not upload detect sport specific actions or render an edited reel source files are previewed and downloaded unchanged until a real service is connected and validated"
+      },
+      {
+        "pages": 147,
+        "text": "start with the exact equipment or service used for your sport keep the complete match or practice recording and use the provider's official options to obtain a permitted local file the editing handoff starts after that file exists it is separate from product setup viewing access and statistical analysis"
+      },
+      {
+        "pages": 79,
+        "text": "no single camera fits every venue or recording role use the checks in this guide and current product documentation to compare the setup you will actually use"
+      },
+      {
+        "pages": 79,
+        "text": "record enough basketball context to understand a possession then keep the full source before creating shorter versions a fixed view with a clear basket is the intended starting point for the clipping workflow other views need separate validation"
+      },
+      {
+        "pages": 60,
+        "text": "no tracking and scoring detection solve different problems frame movement and missing action can affect the footage and compatibility needs testing with the real clipping service"
+      },
+      {
+        "pages": 60,
+        "text": "tracking a player or ball is not the same as detecting made baskets a moving frame can miss the hoop or supporting action so check the original game video the intended clipping service must be validated against the camera's actual output"
+      },
+      {
+        "pages": 49,
+        "text": "this estimator is independent of the provider it performs arithmetic on your inputs it does not convert currencies calculate tax or confirm product availability"
+      },
+      {
+        "pages": 49,
+        "text": "no live price or valid coupon has been verified for this page use the official offer for your model region and billing period"
+      },
+      {
+        "pages": 49,
+        "text": "enter your current official quote keep every amount in the same currency"
+      },
+      {
+        "pages": 48,
+        "text": "write down what each option requires to capture store export and review a game include any phone mount network or subscription needed for that workflow compare the steps you will actually use rather than treating every product's headline feature as equivalent"
+      }
+    ]
+  },
+  "metadata": {
+    "unique_exact_titles": 555,
+    "unique_normalized_titles": 554,
+    "unique_descriptions": 555
+  },
+  "image_assets": 32
+}

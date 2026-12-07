@@ -1,0 +1,2236 @@
+{
+  "keyword_pages": 555,
+  "directory_pages": 1,
+  "sitemap_urls": 15199,
+  "studio_urls": 664,
+  "original_keyword_pages_preserved": 107,
+  "withdrawn_urls_reintroduced": 0,
+  "audit_rows": 829,
+  "deferred_keywords": 274,
+  "http_checks": [
+    {
+      "path": "/studio/best-camera-for-sports-videography",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-video-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-remote",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-sportscode",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/remote-for-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-cam",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-bluetooth-remote",
+      "status": 200
+    },
+    {
+      "path": "/studio/download-from-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-upload",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-downloader",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-remote-control",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-sportscode-download",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-instat-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-portable-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-indoor-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-indoor",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-competitors",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-sportscode-downloads",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-high-school-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-camera-system",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-tripod",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-on-ipad",
+      "status": 200
+    },
+    {
+      "path": "/studio/download-hudl-videos-free",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-boys-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-ipad",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-chameleon",
+      "status": 200
+    },
+    {
+      "path": "/studio/cameras-in-sport",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/sport-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/what-is-ptz-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/sport-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-go",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon-review",
+      "status": 200
+    },
+    {
+      "path": "/studio/tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-sport",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-powered-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/canon-4k-resolution-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-tracking-video-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-tracking-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/sport-recording-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-videographer-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/good-video-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-action-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-equipment-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/sport-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-recording-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-chameleon-review",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-chameleon-ai-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-camera-tracking",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-chameleon-ai-auto-sports-motion-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-video-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-ai-sports-gimbal",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-tracking-camera-for-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-tracking-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-reviews",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-camera-for-recording-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/good-sports-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-tracking-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-camera-tracking",
+      "status": 200
+    },
+    {
+      "path": "/studio/motion-following-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-sports-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-to-record-basketball-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-nt4-tripod",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-tracking-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-for-recording-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-app-4-0",
+      "status": 200
+    },
+    {
+      "path": "/studio/cameras-that-track-movement",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-tripod",
+      "status": 200
+    },
+    {
+      "path": "/studio/sport-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/game-recording-device",
+      "status": 200
+    },
+    {
+      "path": "/studio/ball-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-recording-basketball-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-for-basketball-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-auto-tracking-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/automated-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-review",
+      "status": 200
+    },
+    {
+      "path": "/studio/robotic-cameras-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/cameras-for-sports-videography",
+      "status": 200
+    },
+    {
+      "path": "/studio/clip-on-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/match-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/automatic-tracking-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/follow-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-to-record-basketball-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-chameleon-reviews",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-video-recorder",
+      "status": 200
+    },
+    {
+      "path": "/studio/tracking-video-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-cloud",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-video-camera-with-tracker",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-camera-for-sports-recording",
+      "status": 200
+    },
+    {
+      "path": "/studio/automated-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-live-streaming-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/wearable-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-sports-broadcasting-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/robotic-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-chameleon-tripod",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-4k",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-gimbal",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-recording-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbot-falcon-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/robotic-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-sports-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-with-4k-resolution",
+      "status": 200
+    },
+    {
+      "path": "/studio/stadium-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-video-sport",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-auto-tracking-camera-for-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/falcon-xbotgo",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-alternatives",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-for-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-auto-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/automatic-tracking-camera-for-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/sport-camera-tracker",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-chameleon-vs-falcon",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-for-sports-videography",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-recorder-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-for-sports-video",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-robotic-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-tracking-camera-for-live-streaming-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-camera-for-basketball-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-camera-for-sport",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-chameleon-ai-auto-sports-action-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-sports-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-sport-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/equipment-needed-for-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-ai-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/match-recorder",
+      "status": 200
+    },
+    {
+      "path": "/studio/robot-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon-sd-card",
+      "status": 200
+    },
+    {
+      "path": "/studio/automated-sports-camera-streaming",
+      "status": 200
+    },
+    {
+      "path": "/studio/tracking-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-tracking-tripod-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/filming-tripod",
+      "status": 200
+    },
+    {
+      "path": "/studio/cameras-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbot-go-tripod",
+      "status": 200
+    },
+    {
+      "path": "/studio/live-sports-broadcasting-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-camera-tracking-system",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-camera-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/live-streaming-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-tracking-camera-mount-for-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-tracking-camera-system",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-tracking-camera-mount-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-basketball-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-game-recorder",
+      "status": 200
+    },
+    {
+      "path": "/studio/youth-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-camera-tracker",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-filming-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-follow-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbot-go-air-sports-gimbal",
+      "status": 200
+    },
+    {
+      "path": "/studio/game-recording-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-basketball-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon-tripod",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-tripod",
+      "status": 200
+    },
+    {
+      "path": "/studio/tracking-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-streaming-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-streaming-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-cameras-for-sports-video",
+      "status": 200
+    },
+    {
+      "path": "/studio/4k-camera-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon-4k-all-in-one-auto-tracking-ai-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/pro-sport-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/live-stream-cameras-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-ai-tracking-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/body-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-video-camera-for-recording-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-equipment-you-need",
+      "status": 200
+    },
+    {
+      "path": "/studio/motion-tracking-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/automated-camera-tracking",
+      "status": 200
+    },
+    {
+      "path": "/studio/outdoor-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-that-follows-you-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-streaming-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-video-camera-for-youth-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-tracking-system",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-film-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-camera-recorder",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-camera-for-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-camera-sports-recording",
+      "status": 200
+    },
+    {
+      "path": "/studio/small-camera-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-camera-alternative",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-camera-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-game-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-sports-recording-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-broadcast-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-that-follows-you-as-you-move",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-cameras-for-sports-videography",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-vs-veo",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-for-recording-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/professional-sports-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-camera-tracking",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-video-equipment",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-follows-movement",
+      "status": 200
+    },
+    {
+      "path": "/studio/match-recording-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/what-does-ptz-stand-for-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-video-recorder-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/live-stream-sports-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/cheap-veo-alternatives",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/game-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/list-of-basketball-equipment",
+      "status": 200
+    },
+    {
+      "path": "/studio/nt4-tripod",
+      "status": 200
+    },
+    {
+      "path": "/studio/tracking-cameras-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-game-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/live-streaming-cameras-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-camera-with-tracking",
+      "status": 200
+    },
+    {
+      "path": "/studio/what-is-ptz-on-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-alternative",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-video-camera-to-record-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-camera-system",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-youth-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbot-go-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/player-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbot-gimbal",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-sports-4k",
+      "status": 200
+    },
+    {
+      "path": "/studio/what-equipment-is-used-for-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/automatic-follow-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/what-equipment-is-used-in-basketball",
+      "status": 200
+    },
+    {
+      "path": "/studio/vertical-video-production-platform-multi-camera-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-follow-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-recording-camera-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/spiideo",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-sports-video-analysis-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/sportsvisio",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-video-analysis-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-analysis-software-for-coaches",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-coaching-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-video-analysis-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-analytics-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-review-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-analysis-software-for-sports",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-statistics-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/multi-angle-sports-video-analysis-tools-professional",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-sports-video-analysis-app-for-on-field-use",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-sports-analysis-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/spiideo-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/gameplay-video-analysis-coaching-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-stats-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/software-for-basketball-coaches",
+      "status": 200
+    },
+    {
+      "path": "/studio/high-school-coaches-video-performance-analytics-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-video-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-analysis-apps",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-video-analysis-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-software-playbook",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-sports-video-analysis-tool-for-professional-coaches",
+      "status": 200
+    },
+    {
+      "path": "/studio/balltime",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/football-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-football",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-fan-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-instat",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-on-tv",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-instat-hockey",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-team",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-volleyball",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-assist",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-library",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-sideline",
+      "status": 200
+    },
+    {
+      "path": "/studio/volleymetrics-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-classic",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-promo-code",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-pricing",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-titan",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-for-athletes",
+      "status": 200
+    },
+    {
+      "path": "/studio/team-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-endzone-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/sideline-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-flex",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-discount-code",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-production-truck",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-coupon-code",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-cost",
+      "status": 200
+    },
+    {
+      "path": "/studio/volleymetrics-by-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-for-volleyball",
+      "status": 200
+    },
+    {
+      "path": "/studio/instat-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/how-much-does-hudl-cost",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-iq",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-ticketing",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-for-baseball",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-athletes",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-playbook",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-in-stat",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-subscription",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-wrestling",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-baseball",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-for-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/cost-of-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/titan-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/baseball-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-hockey",
+      "status": 200
+    },
+    {
+      "path": "/studio/how-much-is-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-fan-subscription",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-volleymetrics",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-flex-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-subscription-cost",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-flex-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/download-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-academy",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-for-fans",
+      "status": 200
+    },
+    {
+      "path": "/studio/lax-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-sideline-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-lacrosse",
+      "status": 200
+    },
+    {
+      "path": "/studio/does-hudl-cost-money",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-tv-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-end-zone-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/how-much-is-a-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/production-truck-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/shop-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-instat-0d9790d",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-promo-code-2025",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-shop",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-balltime",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-outdoor-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/how-much-is-a-hudl-subscription",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-sideline-cost",
+      "status": 200
+    },
+    {
+      "path": "/studio/how-to-use-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-app-download",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-assist-pricing",
+      "status": 200
+    },
+    {
+      "path": "/studio/hockey-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-free-trial",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-softball",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-exchange",
+      "status": 200
+    },
+    {
+      "path": "/studio/instat-hudl-hockey",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-soccer-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-flex-cost",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-promo-code-2026",
+      "status": 200
+    },
+    {
+      "path": "/studio/wyscout-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-store",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-packages",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-hockey-instat",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-fast-draw",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-fastdraw",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-volleyball-stats",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-fan-app-download",
+      "status": 200
+    },
+    {
+      "path": "/studio/what-s-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-camera-price",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-fanpage",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-baseball-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-prices",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-sideline-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-flex",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-cost-per-month",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-reports",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-flex-price",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-assist-football",
+      "status": 200
+    },
+    {
+      "path": "/studio/balltime-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-sideline-setup",
+      "status": 200
+    },
+    {
+      "path": "/studio/download-hudl-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-assist-plus",
+      "status": 200
+    },
+    {
+      "path": "/studio/promo-code-for-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/do-you-have-to-pay-for-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-flex-camera-cost",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudle-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-camera-price",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-assist-cost",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-sideline-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-tutorials",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-endzone-camera-setup",
+      "status": 200
+    },
+    {
+      "path": "/studio/does-hudl-show-who-viewed-your-profile",
+      "status": 200
+    },
+    {
+      "path": "/studio/library-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-play-tools",
+      "status": 200
+    },
+    {
+      "path": "/studio/how-much-is-hudl-subscription",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-production-truck-download",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-assit",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-api",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-price",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-sideline-kit",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-fan-promo-code",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-fastmodel",
+      "status": 200
+    },
+    {
+      "path": "/studio/endzone-camera-hudl",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-app-for-tv",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-wimu",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-silver-package",
+      "status": 200
+    },
+    {
+      "path": "/studio/hudl-focus-outdoor",
+      "status": 200
+    },
+    {
+      "path": "/studio/trace-camera-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/volleyball-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-camera-price",
+      "status": 200
+    },
+    {
+      "path": "/studio/baseball-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/football-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon-pricing",
+      "status": 200
+    },
+    {
+      "path": "/studio/how-do-you-clean-hockey-equipment",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-for-recording-soccer-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-camera-tracking",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-recording-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-to-record-soccer-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-for-soccer-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-camera-system",
+      "status": 200
+    },
+    {
+      "path": "/studio/rugby-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-camera-tracker",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-game-changer",
+      "status": 200
+    },
+    {
+      "path": "/studio/washing-hockey-equipment",
+      "status": 200
+    },
+    {
+      "path": "/studio/football-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-camera-cost",
+      "status": 200
+    },
+    {
+      "path": "/studio/hockey-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-tracking-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-soccer-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/trace-camera-for-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon-price",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-to-record-soccer-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/trace-vs-veo",
+      "status": 200
+    },
+    {
+      "path": "/studio/megalodon-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/baseball-streaming-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-football",
+      "status": 200
+    },
+    {
+      "path": "/studio/trace-camera-reviews",
+      "status": 200
+    },
+    {
+      "path": "/studio/rugby-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/baller-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-cameras-for-gamechanger",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-camera-trace",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-vs-trace",
+      "status": 200
+    },
+    {
+      "path": "/studio/pickleball-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-tracking-camera-mount-for-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-follow-camera-for-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-soccer-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/chameleon-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon-release-date",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-camera-without-subscription",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-game-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-tracking-camera-for-football",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-field-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/cameras-for-soccer-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/ice-skate-vs-shoe-size",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-game-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/field-hockey-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-soccer-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-discount-code",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-video-camera-for-baseball-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/pickleball-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-soccer-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-game-recording-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-camera-that-follows-soccer-ball",
+      "status": 200
+    },
+    {
+      "path": "/studio/football-ai-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-camera-for-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-chameleon",
+      "status": 200
+    },
+    {
+      "path": "/studio/govision-pickleball-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-camera-recorder",
+      "status": 200
+    },
+    {
+      "path": "/studio/trace-ai-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/cameras-to-record-soccer-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-that-follows-soccer-ball",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-to-record-football-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/bt-volleyball-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-camera-for-sale",
+      "status": 200
+    },
+    {
+      "path": "/studio/game-streaming-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-football-videography",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-tracker-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-app-for-tennis",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-cameras-for-sale",
+      "status": 200
+    },
+    {
+      "path": "/studio/pixellot-air-price",
+      "status": 200
+    },
+    {
+      "path": "/studio/ice-hockey-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/football-camera-system",
+      "status": 200
+    },
+    {
+      "path": "/studio/cameras-to-record-football-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-sports-camera-for-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-to-record-volleyball-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-robotic-camera-for-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon-kickstarter",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-in-soccer-ball",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-video-camera-for-football",
+      "status": 200
+    },
+    {
+      "path": "/studio/gaming-tripod",
+      "status": 200
+    },
+    {
+      "path": "/studio/good-camera-for-football-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/video-camera-for-football-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon-for-sale",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-falcon-discount-code",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-soccer-training-equipment-for-players",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-automatic-tracking-camera-for-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-discount-codes",
+      "status": 200
+    },
+    {
+      "path": "/studio/softball-camera-system",
+      "status": 200
+    },
+    {
+      "path": "/studio/hockey-skate-sizes-vs-shoes",
+      "status": 200
+    },
+    {
+      "path": "/studio/hockey-helmet-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-football-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/baseball-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/auto-track-cameras-for-skiing",
+      "status": 200
+    },
+    {
+      "path": "/studio/sports-cameras-for-football",
+      "status": 200
+    },
+    {
+      "path": "/studio/trace-basketball-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/american-football-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-coupon-code",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-video-camera-for-football-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/hockey-cameras",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-vs-trace",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-video-camera-for-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/trace-cameras-for-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/football-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/trace-camera-for-sale",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-game-recorder",
+      "status": 200
+    },
+    {
+      "path": "/studio/xbotgo-baseball",
+      "status": 200
+    },
+    {
+      "path": "/studio/football-game-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/camera-for-cricket",
+      "status": 200
+    },
+    {
+      "path": "/studio/pov-soccer-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/buy-xbotgo-falcon-all-in-one-4k-sports-camera-standard",
+      "status": 200
+    },
+    {
+      "path": "/studio/ai-sports-camera-without-subscription",
+      "status": 200
+    },
+    {
+      "path": "/studio/hockey-skate-vs-shoe-size",
+      "status": 200
+    },
+    {
+      "path": "/studio/buy-trace-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/lacrosse-equipment-news",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-ai-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-vs-trace-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-camera-systems",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-hockey-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-hockey",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-camera-for-football",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-beginner-drone-with-4k-camera-and-gps",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-recording-football-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-camera-subscription-cost",
+      "status": 200
+    },
+    {
+      "path": "/studio/soccer-game-camera-recorder",
+      "status": 200
+    },
+    {
+      "path": "/studio/baller-cam-vs-xbotgo",
+      "status": 200
+    },
+    {
+      "path": "/studio/cameras-for-soccer",
+      "status": 200
+    },
+    {
+      "path": "/studio/ice-skate-to-shoe-size",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-camera-for-streaming-baseball-games",
+      "status": 200
+    },
+    {
+      "path": "/studio/trace-vs-xbotgo",
+      "status": 200
+    },
+    {
+      "path": "/studio/nbd-digital-camera-4k-48mp-review",
+      "status": 200
+    },
+    {
+      "path": "/studio/veo-go-subscription",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-soccer-video-camera",
+      "status": 200
+    },
+    {
+      "path": "/studio/are-trace-cameras-waterproof",
+      "status": 200
+    },
+    {
+      "path": "/studio/balltime-ai",
+      "status": 200
+    },
+    {
+      "path": "/studio/volleyball-stats-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/app-for-volleyball-stats",
+      "status": 200
+    },
+    {
+      "path": "/studio/volleyball-stat-apps",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-video-breakdown-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/volleyball-stat-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-video-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-volleyball-stats-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/basketball-film-breakdown-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/volleyball-camera-system",
+      "status": 200
+    },
+    {
+      "path": "/studio/youth-basketball-academies-benefits-all-in-one-sports-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/volleyball-software",
+      "status": 200
+    },
+    {
+      "path": "/studio/volleyball-software-stats",
+      "status": 200
+    },
+    {
+      "path": "/studio/best-softball-shoes",
+      "status": 200
+    },
+    {
+      "path": "/studio/aau-basketball-app",
+      "status": 200
+    },
+    {
+      "path": "/studio/academy-sports-women-s-tennis-shoes",
+      "status": 200
+    },
+    {
+      "path": "/studio/ncaa-team-basketballs",
+      "status": 200
+    },
+    {
+      "path": "/studio/equipment",
+      "status": 200
+    }
+  ]
+}

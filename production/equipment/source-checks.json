@@ -1,0 +1,36 @@
+[
+  {
+    "url": "https://xbotgo.com/products/xbotgo-chameleon-ai-powered-4k-sports-camera-system-phone-mount",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://xbotgo.com/",
+    "status": 200,
+    "resolved": "https://xbotgo.com/"
+  },
+  {
+    "url": "https://www.hudl.com/products/focus/indoor",
+    "status": 200,
+    "resolved": "https://www.hudl.com/products/focus/indoor"
+  },
+  {
+    "url": "https://www.hudl.com/products/sportscode",
+    "status": 200,
+    "resolved": "https://www.hudl.com/products/sportscode"
+  },
+  {
+    "url": "https://www.veo.co/",
+    "status": 200,
+    "resolved": "https://www.veo.com/"
+  },
+  {
+    "url": "https://www.spiideo.com/",
+    "status": 200,
+    "resolved": "https://www.spiideo.com/"
+  },
+  {
+    "url": "https://www.sportsvisio.com/",
+    "status": 200,
+    "resolved": "https://www.sportsvisio.com/"
+  }
+]

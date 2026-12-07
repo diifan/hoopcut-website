@@ -1,0 +1,79 @@
+[
+  {
+    "url": "https://www.veo.com/pricing",
+    "resolved": "https://www.veo.com/pricing",
+    "status": 200,
+    "title": [
+      "Plans &amp; Pricing"
+    ],
+    "links": [
+      "https://www.veo.com/pricing",
+      "https://www.veo.com/en-us/pricing",
+      "https://www.veo.com/es/pricing",
+      "https://www.veo.com/it/pricing",
+      "https://www.veo.com/ja/pricing",
+      "https://www.veo.com/fr/pricing",
+      "https://www.veo.com/de/pricing",
+      "https://www.veo.com/pl/pricing",
+      "/pricing",
+      "/en-us/pricing",
+      "/es/pricing",
+      "/it/pricing"
+    ]
+  },
+  {
+    "url": "https://xbotgo.com/",
+    "resolved": "https://xbotgo.com/",
+    "status": 200,
+    "title": [
+      "XbotGo | 4K AI Sports Camera | Black Friday Deals"
+    ],
+    "links": [
+      "/products/xbotgo-falcon-true-4k-ai-camera-for-team-sports",
+      "/products/xbotgo-chameleon-ai-powered-4k-sports-camera-system-phone-mount",
+      "/products/xbotgo-chameleon-case",
+      "/pages/xbotgo-falcon",
+      "https://partners.time.com/partners/xbotgo/say-goodbye-to-expensive-subscriptions-hello-to-4k-the-all-in-one-xbotgo-falcon/?prx_t=yk8KAAAAAAMz4bA&utm_campaign=229875&prx_ro=s",
+      "https://mashable.com/article/ces-2026-xbotgo-falcon-ai-sports-tracking-camera-without-a-subscription",
+      "/pages/xbotgo-chameleon"
+    ]
+  },
+  {
+    "url": "https://www.hudl.com/",
+    "resolved": "https://www.hudl.com/",
+    "status": 200,
+    "title": [
+      "Hudl \u2022 The leader in sports technology, video analysis &amp; data"
+    ],
+    "links": []
+  },
+  {
+    "url": "https://traceup.com/",
+    "resolved": "https://traceup.com/",
+    "status": 200,
+    "title": [
+      "Trace: The Ultimate Soccer Camera"
+    ],
+    "links": [
+      "/pricing"
+    ]
+  },
+  {
+    "url": "https://www.balltime.com/",
+    "resolved": "https://www.hudl.com/products/assist/volleyball/ai",
+    "status": 200,
+    "title": [
+      "Power Your Team with AI Volleyball Stats for Performance \u2022 Hudl"
+    ],
+    "links": []
+  },
+  {
+    "url": "https://www.pixellot.tv/",
+    "resolved": "https://www.pixellot.tv/",
+    "status": 200,
+    "title": [
+      "AI-Automated Sports Camera, Streaming &amp; Analytics | Pixellot"
+    ],
+    "links": []
+  }
+]
