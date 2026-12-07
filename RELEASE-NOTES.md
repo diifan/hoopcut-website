@@ -1,3 +1,15 @@
+# Native basketball clips — 2026-12-07
+
+Owner approved the functional preview and requested deployment. Only /studio/basketball-editor changes; all other Studio guides keep their existing implementation.
+
+Real flow: browser signed upload to private hoopcut-web-clips storage → isolated hc_web_clips_jobs queue → office Mac pull worker using the existing native Make detector → AVFoundation clips export → signed result download. No tracer or player filtering. Limits: 300 seconds, 512 MiB; ten active admissions, six requests/IP/hour; one native job globally. Worker offline rejects new uploads. Unknown worker outcomes require inspection and never blindly rerun. Results expire in 24 hours.
+
+Validation: staging public HTTPS upload→Mac processing→download passed (3 made-basket clips, 13,415,226 bytes, SHA verified, complete local decode passed); 301-second upload rejected by Mac before analysis. Eight queue tests and seven website proxy assertions passed. Separate production/staging credentials configured; no credentials in frontend. Existing SEO and Tracer worker code/queues unchanged.
+
+Publication is not claimed until deployment READY and formal-domain upload/download verification. Rollback: restore previous website deployment; isolated backend can remain idle without affecting existing endpoints.
+
+---
+
 # Shot Tracer web tool — 2026-11-11
 
 User authorized direct release after verification. PR25 preserves latest main 486237b (HomeCourt tools), comments and attribution. Adds /shot-tracer and mobile/desktop navigation.
