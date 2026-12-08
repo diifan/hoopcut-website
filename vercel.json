@@ -63,6 +63,12 @@
     },
     "api/invite.js": {
       "maxDuration": 10
+    },
+    "api/web-clips.js": {
+      "maxDuration": 30,
+      "regions": [
+        "sin1"
+      ]
     }
   },
   "installCommand": "npm ci",
@@ -82,6 +88,10 @@
     {
       "source": "/invite/:code",
       "destination": "/api/invite?code=:code"
+    },
+    {
+      "source": "/api/commerce-verify",
+      "destination": "/api/web-clips?hcCommerceVerifier=1"
     }
   ]
 }

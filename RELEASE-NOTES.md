@@ -1,3 +1,10 @@
+## 2026-12-08 — Apple verifier runtime compatibility
+
+- Keep the existing 12-function deployment limit: route the verifier through the existing web-clips function with a dedicated authenticated branch; the public clips workflow is unchanged.
+- Add server-authenticated Node endpoint using pinned Apple official library 3.1.0 with online certificate checks, trusted Apple root, fixed HoopCut bundle/App ID and environment-specific credentials. No user-visible purchase bypass or receipt logging.
+- Supabase retains account authentication, validated transaction contracts and atomic order/entitlement persistence. This endpoint only verifies Apple signed data.
+- Reason: actual Edge runtime returns not-implemented crypto errors for real Sandbox transactions. Node crypto and negative verifier/auth tests are required before release; real Sandbox replay remains the final acceptance gate.
+
 ## 2026-12-08 — All Studio routes use native clips
 
 - Connect all 664 Studio routes, including both directories, to one real upload/queue/download controller. Preserve per-route SEO metadata and directory navigation.

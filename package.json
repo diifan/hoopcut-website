@@ -13,6 +13,7 @@
     "test:attribution": "node --test tests/attribution.test.js tests/attribution-delivery.test.js"
   },
   "dependencies": {
+    "@apple/app-store-server-library": "3.1.0",
     "pg": "8.16.3"
   },
   "devDependencies": {
