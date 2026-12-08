@@ -64,7 +64,7 @@
     "api/invite.js": {
       "maxDuration": 10
     },
-    "api/commerce-verify.js": {
+    "api/web-clips.js": {
       "maxDuration": 30,
       "regions": [
         "sin1"
@@ -88,6 +88,10 @@
     {
       "source": "/invite/:code",
       "destination": "/api/invite?code=:code"
+    },
+    {
+      "source": "/api/commerce-verify",
+      "destination": "/api/web-clips?hcCommerceVerifier=1"
     }
   ]
 }

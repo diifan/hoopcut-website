@@ -1,5 +1,7 @@
+import commerceVerifier from '../lib/commerce-verifier.js';
 import {createHmac} from 'node:crypto';
 export default async function handler(req,res){
+ if(req.query?.hcCommerceVerifier==='1')return commerceVerifier(req,res);
  res.setHeader('Content-Type','application/json');res.setHeader('Cache-Control','no-store');
  const fail=(status,error)=>{res.statusCode=status;res.end(JSON.stringify({error}));};
  if(req.method!=='POST')return fail(405,'method_not_allowed');
