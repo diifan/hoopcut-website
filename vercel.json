@@ -63,6 +63,12 @@
     },
     "api/invite.js": {
       "maxDuration": 10
+    },
+    "api/commerce-verify.js": {
+      "maxDuration": 30,
+      "regions": [
+        "sin1"
+      ]
     }
   },
   "installCommand": "npm ci",
