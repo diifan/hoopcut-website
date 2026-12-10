@@ -95,7 +95,7 @@
     },
     {
       "source": "/p/:code",
-      "destination": "/p/index.html"
+      "destination": "/p"
     }
   ]
 }
