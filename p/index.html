@@ -99,22 +99,13 @@
       gap: 12px;
     }
     .app-icon {
-      width: 48px;
-      height: 48px;
+      width: 52px;
+      height: 52px;
       border-radius: 13px;
-      background: linear-gradient(145deg, #ff7a2f, #ff4f1f);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      object-fit: cover;
+      display: block;
       flex-shrink: 0;
       box-shadow: 0 8px 24px rgba(255, 114, 41, 0.35);
-    }
-    .app-icon svg {
-      width: 28px;
-      height: 28px;
-      stroke: #fff6ed;
-      fill: none;
-      stroke-width: 1.9;
     }
     h1 {
       margin: 0;
@@ -279,36 +270,18 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 8px;
-      width: 100%;
-      max-width: 260px;
-      margin-top: 4px;
-    }
-    .gate-cta {
-      width: 100%;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
-      color: var(--ink-dark);
-      font-size: 14.5px;
-      font-weight: 700;
-      text-decoration: none;
-      padding: 11px 16px;
-      border-radius: 999px;
-      box-shadow: 0 10px 24px rgba(255, 150, 82, 0.30);
+      gap: 6px;
+      margin-top: 6px;
     }
     .replay-btn {
-      border: 0;
-      background: transparent;
-      color: var(--muted);
-      font-size: 12.5px;
-      font-weight: 500;
-      padding: 4px 10px;
+      border: 1px solid rgba(255, 224, 194, 0.24);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--ivory);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 16px;
+      border-radius: 999px;
       cursor: pointer;
-      text-decoration: underline;
-      text-underline-offset: 3px;
     }
     .meta-card {
       background: var(--surface);
@@ -469,12 +442,7 @@
       </div>
 
       <div class="hero-head">
-        <div class="app-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24">
-            <circle cx="12" cy="12" r="9.5"></circle>
-            <path d="M2.5 12h19M12 2.5v19M5.2 5.2c3.8 3.8 3.8 9.8 0 13.6M18.8 5.2c-3.8 3.8-3.8 9.8 0 13.6"></path>
-          </svg>
-        </div>
+        <img class="app-icon" src="/assets/icon.png" alt="HoopCut" width="52" height="52">
         <h1>Your game.<br>Your highlights.</h1>
       </div>
 
@@ -494,7 +462,6 @@
           <h2 class="gate-title">See it drop in HoopCut</h2>
           <p id="gateSub" class="gate-sub">Unlock all your highlight clips in HoopCut and export them in seconds.</p>
           <div class="gate-actions">
-            <a id="gateCta" class="gate-cta" href="#">Create my highlights in HoopCut</a>
             <button id="replayBtn" class="replay-btn" type="button">Replay preview</button>
           </div>
         </div>
@@ -552,7 +519,6 @@
       const replayBtn = document.getElementById('replayBtn');
 
       const primaryCta = document.getElementById('primaryCta');
-      const gateCta = document.getElementById('gateCta');
       const openAppLink = document.getElementById('openAppLink');
 
       function extractShareCode() {
@@ -602,7 +568,6 @@
 
       const links = buildLinks(code);
       primaryCta.href = links.oneLink;
-      gateCta.href = links.oneLink;
       openAppLink.href = links.appUrl;
 
       let gateShown = false;
