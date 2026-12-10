@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Your game. Your highlights. — HoopCut</title>
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#0c0d0b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Your teammate shared your game highlights on HoopCut">
+  <meta property="og:description" content="Watch your preview and unlock all your basketball highlights in HoopCut.">
+  <meta property="og:image" content="https://hoopcut.ai/assets/invite/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root {
+      --bg: #0c0d0b;
+      --surface: #171513;
+      --surface-2: #211d1a;
+      --border: rgba(255, 224, 194, 0.12);
+      --ivory: #f6f1e7;
+      --muted: #b9b1a5;
+      --accent-1: #ffc28f;
+      --accent-2: #ff9652;
+      --ink-dark: #211309;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ivory);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      min-height: 100svh;
+      -webkit-font-smoothing: antialiased;
+    }
+    body {
+      background:
+        radial-gradient(120% 55% at 50% -10%, rgba(255, 150, 82, 0.20), transparent 62%),
+        var(--bg);
+    }
+    .shell {
+      max-width: 480px;
+      min-height: 100svh;
+      margin: 0 auto;
+      padding: calc(18px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom));
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      height: 28px;
+      width: auto;
+      display: block;
+    }
+    .domain-pill {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+    }
+    .sharer-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .avatar {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      color: var(--ink-dark);
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .sharer-row strong {
+      color: var(--ivory);
+      font-weight: 600;
+    }
+    .hero-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .app-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      background: linear-gradient(145deg, #ff7a2f, #ff4f1f);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 24px rgba(255, 114, 41, 0.35);
+    }
+    .app-icon svg {
+      width: 28px;
+      height: 28px;
+      stroke: #fff6ed;
+      fill: none;
+      stroke-width: 1.9;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(24px, 6.8vw, 30px);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+    }
+    .player-card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #050505;
+      border: 1px solid var(--border);
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.55);
+      aspect-ratio: 16 / 10;
+    }
+    .player-card video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #000;
+      display: block;
+    }
+    .preview-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(12, 13, 11, 0.72);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ivory);
+    }
+    .preview-badge .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-2);
+    }
+    .mute-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 3;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(12, 13, 11, 0.72);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: var(--ivory);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .center-play {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(12, 13, 11, 0.25);
+      border: 0;
+      width: 100%;
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+    .center-play.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .play-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(255, 162, 97, 0.94);
+      color: var(--ink-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+    .play-circle svg {
+      width: 26px;
+      height: 26px;
+      fill: currentColor;
+      margin-left: 3px;
+    }
+    .progress-track {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.16);
+      z-index: 4;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+      transition: width 0.08s linear;
+    }
+    .gate-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      gap: 10px;
+      background: linear-gradient(180deg, rgba(12, 13, 11, 0.62) 0%, rgba(12, 13, 11, 0.90) 100%);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.26s ease;
+    }
+    .gate-overlay.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .gate-pill {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-1);
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 150, 82, 0.16);
+      border: 1px solid rgba(255, 194, 143, 0.32);
+    }
+    .gate-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--ivory);
+    }
+    .gate-sub {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--muted);
+      max-width: 280px;
+    }
+    .gate-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      max-width: 260px;
+      margin-top: 4px;
+    }
+    .gate-cta {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+      color: var(--ink-dark);
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 11px 16px;
+      border-radius: 999px;
+      box-shadow: 0 10px 24px rgba(255, 150, 82, 0.30);
+    }
+    .replay-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 4px 10px;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .meta-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .meta-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .project-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ivory);
+      overflow-wrap: anywhere;
+    }
+    .player-tag {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-1);
+      background: rgba(255, 150, 82, 0.14);
+      border: 1px solid rgba(255, 194, 143, 0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .meta-desc {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+    .meta-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 2px;
+    }
+    .chip {
+      font-size: 12px;
+      color: var(--ivory);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 10px;
+    }
+    .cta-stack {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .primary-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 56px;
+      border-radius: 28px;
+      background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+      color: var(--ink-dark);
+      font-size: 16.5px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 12px 20px;
+      box-shadow: 0 12px 28px rgba(255, 150, 82, 0.28);
+    }
+    .primary-cta img {
+      width: 19px;
+      height: 19px;
+    }
+    .secondary-open {
+      display: block;
+      text-align: center;
+      color: var(--accent-1);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 10px;
+    }
+    .footnote {
+      margin: 0;
+      text-align: center;
+      font-size: 12px;
+      color: #847d73;
+    }
+    .state-card {
+      margin: auto 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 22px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .state-card h2 {
+      margin: 0;
+      font-size: 20px;
+      color: var(--ivory);
+    }
+    .state-card p {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .spinner {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 3px solid rgba(255, 194, 143, 0.22);
+      border-top-color: var(--accent-2);
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a href="https://hoopcut.ai" aria-label="HoopCut Home">
+        <img class="brand" src="/assets/invite/wordmark.svg" alt="HoopCut">
+      </a>
+      <span class="domain-pill">Player Highlights</span>
+    </header>
+
+    <section id="loadingView" class="state-card">
+      <div class="spinner" aria-hidden="true"></div>
+      <h2>Loading your highlights…</h2>
+      <p>Fetching your teaser clip from the court.</p>
+    </section>
+
+    <section id="errorView" class="state-card hidden">
+      <h2 id="errorTitle">Highlights not available</h2>
+      <p id="errorMessage">This share link may have expired or been removed.</p>
+      <a class="primary-cta" style="width:100%;margin-top:8px" href="https://apps.apple.com/app/id6824860341">
+        <img src="/assets/invite/apple.svg" alt="">
+        Download HoopCut on iOS
+      </a>
+    </section>
+
+    <div id="contentView" class="hidden" style="display:flex;flex-direction:column;gap:16px;flex:1;">
+      <div class="sharer-row">
+        <span id="sharerAvatar" class="avatar">H</span>
+        <span><strong id="sharerName">Your teammate</strong> shared your game clips with you</span>
+      </div>
+
+      <div class="hero-head">
+        <div class="app-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9.5"></circle>
+            <path d="M2.5 12h19M12 2.5v19M5.2 5.2c3.8 3.8 3.8 9.8 0 13.6M18.8 5.2c-3.8 3.8-3.8 9.8 0 13.6"></path>
+          </svg>
+        </div>
+        <h1>Your game.<br>Your highlights.</h1>
+      </div>
+
+      <div class="player-card">
+        <span class="preview-badge"><span class="dot"></span><span id="previewBadgeText">Preview</span></span>
+        <button id="muteBtn" class="mute-btn" type="button">Sound Off</button>
+        <video id="previewVideo" playsinline webkit-playsinline muted preload="auto"></video>
+        <button id="playOverlay" class="center-play" type="button" aria-label="Play preview">
+          <span class="play-circle">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+          </span>
+        </button>
+        <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+
+        <div id="gateOverlay" class="gate-overlay" role="dialog" aria-modal="false">
+          <span class="gate-pill">Cliffhanger</span>
+          <h2 class="gate-title">See it drop in HoopCut</h2>
+          <p id="gateSub" class="gate-sub">Unlock all your highlight clips in HoopCut and export them in seconds.</p>
+          <div class="gate-actions">
+            <a id="gateCta" class="gate-cta" href="#">Create my highlights in HoopCut</a>
+            <button id="replayBtn" class="replay-btn" type="button">Replay preview</button>
+          </div>
+        </div>
+      </div>
+
+      <section class="meta-card">
+        <div class="meta-top">
+          <h2 id="projectTitle" class="project-title">Game Highlights</h2>
+          <span id="playerLabel" class="player-tag">Player</span>
+        </div>
+        <p id="metaDesc" class="meta-desc">Open HoopCut to load all your clips directly into Studio — no re-upload needed.</p>
+        <div class="meta-chips">
+          <span id="clipCountChip" class="chip">Highlights ready</span>
+          <span id="expiryChip" class="chip">Saved for 7 days</span>
+        </div>
+      </section>
+
+      <div class="cta-stack">
+        <a id="primaryCta" class="primary-cta" href="#">
+          <img src="/assets/invite/apple.svg" alt="">
+          Create my highlights in HoopCut
+        </a>
+        <a id="openAppLink" class="secondary-open" href="#">Already have HoopCut? Open app</a>
+        <p class="footnote">HoopCut AI · Automatic basketball makes, tracer &amp; player reels</p>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const API_BASE = 'https://cfskhucnihvnhcxoleaq.supabase.co/functions/v1/player-share/preview';
+      const ONELINK_BASE = 'https://hoopcut.onelink.me/SDN0';
+      const APP_STORE_URL = 'https://apps.apple.com/app/id6824860341';
+
+      const loadingView = document.getElementById('loadingView');
+      const errorView = document.getElementById('errorView');
+      const errorTitle = document.getElementById('errorTitle');
+      const errorMessage = document.getElementById('errorMessage');
+      const contentView = document.getElementById('contentView');
+
+      const sharerAvatar = document.getElementById('sharerAvatar');
+      const sharerNameEl = document.getElementById('sharerName');
+      const projectTitleEl = document.getElementById('projectTitle');
+      const playerLabelEl = document.getElementById('playerLabel');
+      const clipCountChip = document.getElementById('clipCountChip');
+      const expiryChip = document.getElementById('expiryChip');
+      const previewBadgeText = document.getElementById('previewBadgeText');
+      const gateSub = document.getElementById('gateSub');
+
+      const video = document.getElementById('previewVideo');
+      const playOverlay = document.getElementById('playOverlay');
+      const muteBtn = document.getElementById('muteBtn');
+      const progressFill = document.getElementById('progressFill');
+      const gateOverlay = document.getElementById('gateOverlay');
+      const replayBtn = document.getElementById('replayBtn');
+
+      const primaryCta = document.getElementById('primaryCta');
+      const gateCta = document.getElementById('gateCta');
+      const openAppLink = document.getElementById('openAppLink');
+
+      function extractShareCode() {
+        const pathParts = window.location.pathname.split('/').filter(Boolean);
+        if (pathParts.length >= 2 && pathParts[0] === 'p') {
+          return decodeURIComponent(pathParts[1]).trim();
+        }
+        const params = new URLSearchParams(window.location.search);
+        return (params.get('code') || '').trim();
+      }
+
+      function buildLinks(code) {
+        const canonical = 'https://hoopcut.ai/p/' + encodeURIComponent(code);
+        const appUrl = 'hoopcut://share?code=' + encodeURIComponent(code);
+        const oneLink = new URL(ONELINK_BASE);
+        oneLink.searchParams.set('pid', 'player_share');
+        oneLink.searchParams.set('c', 'player_share');
+        oneLink.searchParams.set('deep_link_value', 'player_share');
+        oneLink.searchParams.set('deep_link_sub1', code);
+        oneLink.searchParams.set('af_dp', appUrl);
+        oneLink.searchParams.set('af_web_dp', canonical);
+        oneLink.searchParams.set('af_ios_url', APP_STORE_URL);
+        return { canonical: canonical, appUrl: appUrl, oneLink: oneLink.toString() };
+      }
+
+      function showError(title, msg) {
+        loadingView.classList.add('hidden');
+        contentView.classList.add('hidden');
+        errorTitle.textContent = title;
+        errorMessage.textContent = msg;
+        errorView.classList.remove('hidden');
+      }
+
+      function formatDaysLeft(iso) {
+        if (!iso) return 'Saved for 7 days';
+        const diffMs = new Date(iso).getTime() - Date.now();
+        if (!Number.isFinite(diffMs) || diffMs <= 0) return 'Expiring soon';
+        const days = Math.max(1, Math.ceil(diffMs / 86400000));
+        return days === 1 ? 'Expires in 1 day' : 'Available for ' + days + ' days';
+      }
+
+      const code = extractShareCode();
+      if (!/^[A-Za-z0-9]{10,16}$/.test(code)) {
+        showError('Invalid highlight link', 'Ask your teammate to send a fresh HoopCut link.');
+        return;
+      }
+
+      const links = buildLinks(code);
+      primaryCta.href = links.oneLink;
+      gateCta.href = links.oneLink;
+      openAppLink.href = links.appUrl;
+
+      let gateShown = false;
+      let stopLimit = null;
+
+      function triggerGate() {
+        if (gateShown) return;
+        gateShown = true;
+        video.pause();
+        progressFill.style.width = '100%';
+        playOverlay.classList.add('hidden');
+        gateOverlay.classList.add('visible');
+      }
+
+      function startPlayback(unmute) {
+        gateShown = false;
+        gateOverlay.classList.remove('visible');
+        playOverlay.classList.add('hidden');
+        if (unmute) {
+          video.muted = false;
+          muteBtn.textContent = 'Sound On';
+        }
+        if (video.ended || (Number.isFinite(video.duration) && video.currentTime >= video.duration - 0.15)) {
+          video.currentTime = 0;
+        }
+        const p = video.play();
+        if (p && typeof p.catch === 'function') {
+          p.catch(function () {
+            playOverlay.classList.remove('hidden');
+          });
+        }
+      }
+
+      playOverlay.addEventListener('click', function () {
+        startPlayback(true);
+      });
+
+      replayBtn.addEventListener('click', function () {
+        video.currentTime = 0;
+        startPlayback(false);
+      });
+
+      muteBtn.addEventListener('click', function () {
+        video.muted = !video.muted;
+        muteBtn.textContent = video.muted ? 'Sound Off' : 'Sound On';
+      });
+
+      video.addEventListener('timeupdate', function () {
+        const dur = Number.isFinite(video.duration) && video.duration > 0 ? video.duration : (stopLimit || 1);
+        const cap = stopLimit && stopLimit > 0 ? Math.min(dur, stopLimit) : dur;
+        const pct = Math.min(100, Math.max(0, (video.currentTime / cap) * 100));
+        progressFill.style.width = pct.toFixed(1) + '%';
+        if (cap > 0.3 && video.currentTime >= cap - 0.06) {
+          triggerGate();
+        }
+      });
+
+      video.addEventListener('ended', triggerGate);
+
+      fetch(API_BASE + '?code=' + encodeURIComponent(code), { method: 'GET' })
+        .then(function (res) {
+          return res.json().catch(function () { return {}; }).then(function (data) {
+            return { ok: res.ok, status: res.status, data: data };
+          });
+        })
+        .then(function (result) {
+          if (!result.ok) {
+            if (result.status === 410) {
+              showError('This highlight link has expired', 'Shared clips stay online for 7 days. Ask your teammate to share again from HoopCut.');
+            } else {
+              showError('Highlights not found', 'This link is invalid or no longer available.');
+            }
+            return;
+          }
+          const d = result.data || {};
+          const sharer = d.sharer_name || 'Your teammate';
+          const project = d.project_title || 'Game Highlights';
+          const player = d.player_label || 'Player';
+          const count = Number(d.clip_count) || 1;
+          stopLimit = Number(d.preview_stop_s) > 0 ? Number(d.preview_stop_s) : null;
+
+          document.title = sharer + ' shared your ' + project + ' highlights — HoopCut';
+          sharerAvatar.textContent = sharer.trim().charAt(0).toUpperCase() || 'H';
+          sharerNameEl.textContent = sharer;
+          projectTitleEl.textContent = project;
+          playerLabelEl.textContent = player;
+          previewBadgeText.textContent = 'Clip 1 of ' + count + ' · Preview';
+          clipCountChip.textContent = count === 1 ? '1 highlight clip' : count + ' highlight clips';
+          expiryChip.textContent = formatDaysLeft(d.expires_at);
+          gateSub.textContent = count === 1
+            ? 'Open HoopCut to see the shot fall and edit your highlight.'
+            : 'Open HoopCut to see the shot fall and unlock all ' + count + ' clips.';
+
+          if (d.thumbnail_url) {
+            video.poster = d.thumbnail_url;
+          }
+          if (d.preview_url) {
+            video.src = d.preview_url;
+            video.load();
+          }
+
+          loadingView.classList.add('hidden');
+          contentView.classList.remove('hidden');
+
+          // Try muted autoplay so the suspense clip starts immediately on mobile Safari.
+          const auto = video.play();
+          if (auto && typeof auto.then === 'function') {
+            auto.then(function () {
+              playOverlay.classList.add('hidden');
+            }).catch(function () {
+              playOverlay.classList.remove('hidden');
+            });
+          }
+        })
+        .catch(function () {
+          showError('Could not load highlights', 'Please check your connection and try again.');
+        });
+    })();
+  </script>
+</body>
+</html>

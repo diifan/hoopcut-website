@@ -109,3 +109,7 @@ Export starts the file download directly (buffered Blob reused; signed download 
 ## 2026-12-04 — Invite recipient page
 
 Adds /invite/:code recipient H5, real cover, OG metadata and OneLink invitation parameters. Lookup exposes display name only; visits are bounded/idempotent diagnostic events and never award Pro. Uses isolated hc_pro_test RPCs for current Sandbox rollout. Existing homepage/video routes unchanged. Six Node tests and remote build pass. Preview visually checked at 440x956. New-install attribution still requires real-device validation.
+
+## 2026-12-11 — By Player Teammate Highlight Share H5 (`/p/:code`)
+- Added static H5 landing page `p/index.html` and Vercel rewrite `/p/:code -> /p/index.html` (0 new serverless functions).
+- Streams 7-day temporary suspense preview from `player-share/preview`, freezes before the first ball drops in, and routes teammates via AppsFlyer OneLink (`deep_link_value=player_share`) or `hoopcut://share?code=<code>`.
