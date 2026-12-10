@@ -92,6 +92,10 @@
     {
       "source": "/api/commerce-verify",
       "destination": "/api/web-clips?hcCommerceVerifier=1"
+    },
+    {
+      "source": "/p/:code",
+      "destination": "/p/index.html"
     }
   ]
 }
