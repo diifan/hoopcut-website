@@ -121,7 +121,7 @@
       background: #050505;
       border: 1px solid var(--border);
       box-shadow: 0 22px 48px rgba(0, 0, 0, 0.55);
-      aspect-ratio: 16 / 10;
+      aspect-ratio: 4 / 3;
     }
     .player-card video {
       width: 100%;
@@ -467,18 +467,6 @@
         </div>
       </div>
 
-      <section class="meta-card">
-        <div class="meta-top">
-          <h2 id="projectTitle" class="project-title">Game Highlights</h2>
-          <span id="playerLabel" class="player-tag">Player</span>
-        </div>
-        <p id="metaDesc" class="meta-desc">Open HoopCut to load all your clips directly into Studio — no re-upload needed.</p>
-        <div class="meta-chips">
-          <span id="clipCountChip" class="chip">Highlights ready</span>
-          <span id="expiryChip" class="chip">Saved for 7 days</span>
-        </div>
-      </section>
-
       <div class="cta-stack">
         <a id="primaryCta" class="primary-cta" href="#">
           <img src="/assets/invite/apple.svg" alt="">
@@ -504,10 +492,6 @@
 
       const sharerAvatar = document.getElementById('sharerAvatar');
       const sharerNameEl = document.getElementById('sharerName');
-      const projectTitleEl = document.getElementById('projectTitle');
-      const playerLabelEl = document.getElementById('playerLabel');
-      const clipCountChip = document.getElementById('clipCountChip');
-      const expiryChip = document.getElementById('expiryChip');
       const previewBadgeText = document.getElementById('previewBadgeText');
       const gateSub = document.getElementById('gateSub');
 
@@ -652,11 +636,7 @@
           document.title = sharer + ' shared your ' + project + ' highlights — HoopCut';
           sharerAvatar.textContent = sharer.trim().charAt(0).toUpperCase() || 'H';
           sharerNameEl.textContent = sharer;
-          projectTitleEl.textContent = project;
-          playerLabelEl.textContent = player;
-          previewBadgeText.textContent = 'Clip 1 of ' + count + ' · Preview';
-          clipCountChip.textContent = count === 1 ? '1 highlight clip' : count + ' highlight clips';
-          expiryChip.textContent = formatDaysLeft(d.expires_at);
+          previewBadgeText.textContent = player + ' · Clip 1 of ' + count;
           gateSub.textContent = count === 1
             ? 'Open HoopCut to see the shot fall and edit your highlight.'
             : 'Open HoopCut to see the shot fall and unlock all ' + count + ' clips.';
